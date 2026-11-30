@@ -1,0 +1,99 @@
+# Felder für die Übung „Was liegt in feld[i]?“ (Seite reihen/feld). Je Datensatz: das Feld als Text, der Index i,
+# die Stelle ab 1 gezählt (i + 1), der Wert feld[i], vorher = feld[i - 1] (Fehler: ab 1 gezählt), nachher = feld[i + 1]
+# (Fehler: ein Fach zu weit). Erzeugt und geprüft: wert, vorher, nachher und i sind verschieden.
+- feld: "[14, 19, 10, 16, 18]"
+  i: 1
+  stelle: 2
+  wert: 19
+  vorher: 14
+  nachher: 10
+- feld: "[2, 14, 18, 15, 1]"
+  i: 2
+  stelle: 3
+  wert: 18
+  vorher: 14
+  nachher: 15
+- feld: "[11, 16, 13, 9, 1, 14]"
+  i: 1
+  stelle: 2
+  wert: 16
+  vorher: 11
+  nachher: 13
+- feld: "[14, 12, 6, 2, 11]"
+  i: 3
+  stelle: 4
+  wert: 2
+  vorher: 6
+  nachher: 11
+- feld: "[8, 19, 6, 3, 18, 13]"
+  i: 4
+  stelle: 5
+  wert: 18
+  vorher: 3
+  nachher: 13
+- feld: "[2, 10, 19, 9, 11, 5]"
+  i: 1
+  stelle: 2
+  wert: 10
+  vorher: 2
+  nachher: 19
+- feld: "[8, 6, 13, 3, 14, 18]"
+  i: 2
+  stelle: 3
+  wert: 13
+  vorher: 6
+  nachher: 3
+- feld: "[16, 2, 9, 5, 11]"
+  i: 3
+  stelle: 4
+  wert: 5
+  vorher: 9
+  nachher: 11
+- feld: "[1, 7, 12, 5, 15, 6]"
+  i: 4
+  stelle: 5
+  wert: 15
+  vorher: 5
+  nachher: 6
+- feld: "[19, 16, 10, 5, 9, 17]"
+  i: 3
+  stelle: 4
+  wert: 5
+  vorher: 10
+  nachher: 9
+- feld: "[8, 14, 9, 13, 16, 15]"
+  i: 2
+  stelle: 3
+  wert: 9
+  vorher: 14
+  nachher: 13
+- feld: "[5, 4, 13, 18, 3]"
+  i: 1
+  stelle: 2
+  wert: 4
+  vorher: 5
+  nachher: 13
+- feld: "[5, 3, 4, 10, 18, 19]"
+  i: 3
+  stelle: 4
+  wert: 10
+  vorher: 4
+  nachher: 18
+- feld: "[16, 8, 6, 17, 3, 14]"
+  i: 4
+  stelle: 5
+  wert: 3
+  vorher: 17
+  nachher: 14
+- feld: "[15, 3, 13, 6, 14, 12]"
+  i: 2
+  stelle: 3
+  wert: 13
+  vorher: 3
+  nachher: 6
+- feld: "[19, 4, 2, 11, 9, 5]"
+  i: 3
+  stelle: 4
+  wert: 11
+  vorher: 2
+  nachher: 9

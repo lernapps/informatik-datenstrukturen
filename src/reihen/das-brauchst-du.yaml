@@ -1,0 +1,127 @@
+# yaml-language-server: $schema=../../node_modules/@lernapps/app-templates/runtime/explainer/explainer.v2.schema.json
+title:
+  de: Das brauchst du hier
+  en: What you need here
+description:
+  de: "Kurz wiederholt: Variablen mit Wertzuweisung und die Zählschleife. Die Klasse 9b und die Galerie der Datenstrukturen."
+  en: "A short recap: variables with assignment and the count-controlled loop. Class 9b and the gallery of data structures."
+recap: [informatik/variable, informatik/wiederholung-feste-anzahl]
+blocks:
+  - type: section
+    id: einstieg
+    title:
+      de: Kannst du das schon?
+      en: Can you do this already?
+    blocks:
+      - type: labelled-figure
+        image: images/klasse-9b.svg
+        alt:
+          de: "Acht Personen vor Bücherregalen: eine Lehrerin und sieben Jugendliche. Rechts steht ein Holzkasten voller Karten."
+          en: "Eight people in front of bookshelves: a teacher and seven teenagers. On the right is a wooden box full of cards."
+        caption:
+          de: Die Klasse 9b mit Frau Berg. Die Zahlen gehören zu den Namen darunter.
+          en: Class 9b with Ms Berg. The numbers belong to the names below.
+        labels:
+          - { x: 8, y: 22, text: { de: Frau Berg, en: Ms Berg } }
+          - { x: 19, y: 27, text: { de: Jona, en: Jona } }
+          - { x: 29, y: 27, text: { de: Selin, en: Selin } }
+          - { x: 39, y: 27, text: { de: Mia, en: Mia } }
+          - { x: 50, y: 27, text: { de: Tom, en: Tom } }
+          - { x: 60, y: 27, text: { de: Ben, en: Ben } }
+          - { x: 67, y: 33, text: { de: Ali, en: Ali } }
+          - { x: 88, y: 27, text: { de: Lea, en: Lea } }
+        source:
+          de: "eigene Zeichnung, Oliver Jägle (aus „Datenbanken“)"
+          en: "own drawing, Oliver Jägle (from “Databases”)"
+        licence: CC-BY-4.0
+      - type: text
+        text:
+          de: |
+            Jona, Selin, Mia, Tom, Ben, Ali und Lea sind jetzt 14 und gehen in die Klasse 9b. Frau Berg ist ihre
+            Klassenlehrerin und unterrichtet Informatik. In diesem Kapitel speichert die Klasse Daten in einer Reihe.
+            Dafür brauchst du zwei Dinge aus dem Programmieren. Prüfe dich kurz selbst:
+
+            - **Variablen und Wertzuweisung:** Ich kann in einem Programm Variablen anlegen, ihnen mit einer
+              Wertzuweisung Werte geben und diese Werte ändern. Üben kannst du das in der
+              [Programmierwerkstatt](https://lernapps.net/coding/app/#variable-1).
+            - **Zählschleife:** Ich kann mit einer Wiederholung mit fester Anzahl Anweisungen mehrmals ausführen lassen.
+              Du brauchst sie, weil du mit ihr durch alle Fächer eines Feldes gehst.
+          en: |
+            Jona, Selin, Mia, Tom, Ben, Ali and Lea are now 14 and in class 9b. Ms Berg is their class teacher and
+            teaches computer science. In this chapter the class stores data in a row. For this you need two things from
+            programming. Check yourself quickly:
+
+            - **Variables and assignment:** I can create variables in a program, give them values with an assignment
+              and change these values. You can practise this in the
+              [coding workshop](https://lernapps.net/coding/en/app/#variable-1).
+            - **Count-controlled loop:** I can make instructions run several times with a loop that repeats a fixed
+              number of times. You need it because it lets you go through every locker of an array.
+  - type: section
+    id: beispiel
+    title:
+      de: Ein kleines Programm
+      en: A small program
+    blocks:
+      - type: text
+        text:
+          de: "Zur Erinnerung: zahl = 2 legt die Variable zahl an und gibt ihr den Wert 2. for i in range(3): führt die eingerückten Zeilen darunter mehrmals aus."
+          en: "As a reminder: zahl = 2 creates the variable zahl (German for number) and gives it the value 2. for i in range(3): runs the indented lines below it several times."
+      - type: number
+        id: zahl-am-ende
+        text:
+          de: Welchen Wert hat zahl nach diesem Programm?
+          en: What value does zahl have after this program?
+        material:
+          - type: code
+            language: python
+            code: |
+              zahl = 2
+              for i in range(3):
+                  zahl = zahl + 5
+            caption:
+              de: Ein Programm mit einer Variablen und einer Zählschleife.
+              en: A program with a variable and a count-controlled loop.
+        answer: 17
+        tolerance: 0
+        mistakes:
+          - answer: 7
+            message:
+              de: Das wäre nach einem Durchlauf. Die Schleife läuft dreimal.
+              en: That would be after one run. The loop runs three times.
+          - answer: 15
+            message:
+              de: Du hast den Startwert 2 vergessen. Die 5 kommt dreimal zur 2 dazu.
+              en: You forgot the starting value 2. The 5 is added to the 2 three times.
+          - answer: 22
+            message:
+              de: Das wären vier Durchläufe. range(3) läuft genau dreimal.
+              en: That would be four runs. range(3) runs exactly three times.
+        explanation:
+          de: "2 + 5 + 5 + 5 = 17. Die Wertzuweisung ersetzt den alten Wert jedes Mal durch den neuen."
+          en: "2 + 5 + 5 + 5 = 17. Each assignment replaces the old value with the new one."
+  - type: section
+    id: galerie
+    title:
+      de: Die Galerie bisher
+      en: The gallery so far
+    blocks:
+      - type: figure
+        image: images/galerie-3.svg
+        alt:
+          de: "Vier Bilderrahmen: ein Baum, ein Graph mit Kreisen, ein Hypertext aus drei Seiten mit Pfeilen. Der vierte Rahmen ist leer, mit einem Fragezeichen."
+          en: "Four picture frames: a tree, a graph with cycles, a hypertext of three pages with arrows. The fourth frame is empty, with a question mark."
+        caption:
+          de: "Die Galerie der Datenstrukturen aus Kapitel 1: Baum, Graph und Hypertext. Ein Rahmen ist noch leer."
+          en: "The gallery of data structures from chapter 1: tree, graph and hypertext. One frame is still empty."
+        source:
+          de: eigene Zeichnung, Oliver Jägle
+          en: own drawing, Oliver Jägle
+        licence: CC-BY-4.0
+      - type: text
+        text:
+          de: |
+            Im Baum, im Graphen und im Hypertext findest du ein Element, indem du einem Weg folgst. Was aber, wenn die
+            Daten einfach in einer Reihe stehen, wie Schließfächer im Informatikraum? Das zeigt dir die nächste Seite.
+          en: |
+            In a tree, a graph and a hypertext you find an element by following a path. But what if the data simply
+            stands in a row, like lockers in the computer room? The next page shows you.

@@ -1,0 +1,301 @@
+# yaml-language-server: $schema=../../node_modules/@lernapps/app-templates/runtime/explainer/explainer.v2.schema.json
+title:
+  de: Fächer mit Nummern
+  en: Lockers with numbers
+description:
+  de: "Das Feld (Array): gleichartige Daten in einer Reihe, Element, Index ab 0 und Länge. Lesen und Schreiben mit feld[i]."
+  en: "The array: data of the same kind in a row, element, index from 0 and length. Reading and writing with feld[i]."
+competencies: [feld-array]
+blocks:
+  - type: section
+    id: einstieg
+    title:
+      de: Welche Nummer hat das vierte Fach?
+      en: What number does the fourth locker have?
+    blocks:
+      - type: note
+        title:
+          de: Klassenchat 9b
+          en: Class 9b chat
+        blocks:
+          - type: text
+            text:
+              de: |
+                **Frau Berg:** Im Informatikraum stehen vier neue Schließfächer. Ich habe sie so nummeriert, wie ein
+                Computer zählt.
+
+                **Jona:** Und wie zählt ein Computer?
+
+                **Frau Berg:** Schau auf die Tür des ersten Fachs. Morgen lege ich in jedes Fach einen Zettel mit einer Zahl.
+              en: |
+                **Ms Berg:** There are four new lockers in the computer room. I've numbered them the way a computer
+                counts.
+
+                **Jona:** And how does a computer count?
+
+                **Ms Berg:** Look at the door of the first locker. Tomorrow I'll put a note with a number in each locker.
+      - type: number
+        id: viertes-fach
+        text:
+          de: Auf der Tür des ersten Fachs steht eine 0. Die Nummern gehen der Reihe nach weiter. Welche Nummer hat das vierte Fach?
+          en: The door of the first locker says 0. The numbers go on in order. What number does the fourth locker have?
+        answer: 3
+        tolerance: 0
+        mistakes:
+          - answer: 4
+            message:
+              de: So zählst du ab 1. Hier hat das erste Fach die Nummer 0.
+              en: That is counting from 1. Here the first locker has the number 0.
+        explanation:
+          de: "Die Nummern sind 0, 1, 2 und 3. Das vierte Fach hat die Nummer 3."
+          en: "The numbers are 0, 1, 2 and 3. The fourth locker has the number 3."
+  - type: section
+    id: idee
+    title:
+      de: Feld, Element, Index
+      en: Array, element, index
+    blocks:
+      - type: text
+        text:
+          de: |
+            Auf dieser Seite lernst du, wie ein Computer solche Zahlen in einem **Feld** speichert und wie du jedes
+            Element über seine Nummer findest.
+          en: |
+            On this page you will learn how a computer stores numbers like these in an **array**, and how you find each
+            element by its number.
+      - type: definition
+        term:
+          de: Feld (Array)
+          en: array
+        explanation:
+          de: Ein Feld speichert gleichartige Daten in einer Reihe, zum Beispiel nur Zahlen. Jeder Wert darin heißt Element. Seine Länge steht beim Anlegen fest.
+          en: An array stores data of the same kind in a row, for example only numbers. Each value in it is called an element. Its length is fixed when it is created.
+      - type: definition
+        term:
+          de: Index
+          en: index
+        explanation:
+          de: Der Index ist die Nummer eines Elements im Feld, wie die Nummer eines Fachs. In Python beginnt er bei 0; es gibt Sprachen, die bei 1 zählen.
+          en: The index is the number of an element in the array, like the number of a locker. In Python it starts at 0; some languages count from 1.
+      - type: definition
+        term:
+          de: Länge eines Feldes
+          en: length of an array
+        explanation:
+          de: Die Länge eines Feldes ist die Anzahl seiner Elemente. Vier Fächer sind ein Feld der Länge 4.
+          en: The length of an array is the number of its elements. Four lockers are an array of length 4.
+      - type: labelled-figure
+        image: images/schliessfaecher.svg
+        alt:
+          de: "Vier Schließfächer nebeneinander. Über den Türen stehen die Nummern 0, 1, 2 und 3. In den Fächern liegen Zettel mit den Zahlen 3, 5, 2 und 6."
+          en: "Four lockers side by side. Above the doors are the numbers 0, 1, 2 and 3. Inside the lockers are notes with the numbers 3, 5, 2 and 6."
+        caption:
+          de: Frau Bergs Fächer am nächsten Tag. Die Marken 1 bis 3 zeigen die Teile eines Feldes; die Klammer unten fasst die ganze Reihe.
+          en: Ms Berg's lockers the next day. The marks 1 to 3 show the parts of an array; the bracket at the bottom spans the whole row.
+        labels:
+          - x: 5
+            y: 9
+            text:
+              de: "Index: die Nummer eines Fachs"
+              en: "index: the number of a locker"
+          - x: 23
+            y: 31
+            text:
+              de: "Element: der Wert in einem Fach"
+              en: "element: the value in a locker"
+          - x: 50
+            y: 90
+            text:
+              de: "Feld: die ganze Reihe der Fächer"
+              en: "array: the whole row of lockers"
+        source:
+          de: eigene Zeichnung, Oliver Jägle
+          en: own drawing, Oliver Jägle
+        licence: CC-BY-4.0
+      - type: note
+        title:
+          de: Merke
+          en: Remember
+        blocks:
+          - type: text
+            text:
+              de: |
+                Das letzte Element hat den Index **Länge − 1**, weil der Index bei 0 beginnt. Index und Wert sind
+                verschiedene Dinge: Der Index ist die Hausnummer, der Wert liegt im Fach. Im Fach mit dem Index 0 liegt
+                die 3.
+              en: |
+                The last element has the index **length − 1**, because the index starts at 0. Index and value are
+                different things: the index is the house number, the value is in the locker. The locker with index 0
+                holds the 3.
+  - type: section
+    id: beispiel
+    title:
+      de: Das Feld im Programm
+      en: The array in a program
+    blocks:
+      - type: text
+        text:
+          de: |
+            Auf der nächsten Seite programmierst du in der Werkstatt, einer Lern-App von lernapps.net, in Python. Python
+            nennt das Feld eine Liste. Wir benutzen sie wie ein Feld: gleichartige Werte, Zugriff über den Index. Die
+            Länge bleibt gleich, du änderst nur, was in den Fächern liegt.
+          en: |
+            On the next page you program in Python in the workshop, a learning app on lernapps.net. Python calls an
+            array a list. We use it like an array: values of the same kind, accessed by the index. The length stays the
+            same; you only change what is in the lockers. The array is called feld, the German word for array.
+      - type: code
+        language: python
+        code: |
+          feld = [3, 5, 2, 6]
+          x = feld[1]
+          feld[1] = 9
+        caption:
+          de: "Frau Bergs Fächer als Feld in eckigen Klammern. x = feld[1] liest das Element mit dem Index 1, also ist x danach 5. feld[1] = 9 legt die 9 hinein; danach ist das Feld [3, 9, 2, 6]."
+          en: "Ms Berg's lockers as an array in square brackets. x = feld[1] reads the element with index 1, so x is 5 afterwards. feld[1] = 9 puts the 9 in; after that the array is [3, 9, 2, 6]."
+      - type: single-choice
+        id: index-von-6
+        text:
+          de: "Das Feld ist feld = [3, 5, 2, 6]. Welchen Index hat die 6?"
+          en: "The array is feld = [3, 5, 2, 6]. What index does the 6 have?"
+        options:
+          - text: { de: "3", en: "3" }
+            correct: true
+            info:
+              de: "Vierte Stelle, ab 0 gezählt: Index 3."
+              en: "Fourth place, counting from 0: index 3."
+          - text: { de: "6", en: "6" }
+            correct: false
+            info:
+              de: 6 ist der Wert. Der Index ist die Nummer des Fachs, in dem die 6 liegt.
+              en: 6 is the value. The index is the number of the locker the 6 is in.
+          - text: { de: "4", en: "4" }
+            correct: false
+            info:
+              de: Die 6 ist das vierte Element, wenn man ab 1 zählt. Der Index zählt ab 0.
+              en: The 6 is the fourth element if you count from 1. The index counts from 0.
+        explanation:
+          de: Die 6 ist der Wert im Fach mit dem Index 3.
+          en: The 6 is the value in the locker with index 3.
+      - type: single-choice
+        id: feld-anlegen
+        text:
+          de: Welche Zeile speichert die Zahlen 3, 5, 2 und 6 als Feld?
+          en: Which line stores the numbers 3, 5, 2 and 6 as an array?
+        options:
+          - text: { de: "feld = [3, 5, 2, 6]", en: "feld = [3, 5, 2, 6]" }
+            correct: true
+            info:
+              de: Eckige Klammern, Werte mit Komma getrennt.
+              en: Square brackets, values separated by commas.
+          - text: { de: "feld = (3 5 2 6)", en: "feld = (3 5 2 6)" }
+            correct: false
+            info:
+              de: Ein Feld steht in eckigen Klammern, mit Kommas.
+              en: An array goes in square brackets, with commas.
+          - text: { de: "feld[4] = 3, 5, 2, 6", en: "feld[4] = 3, 5, 2, 6" }
+            correct: false
+            info:
+              de: feld[4] meint ein einzelnes Fach.
+              en: feld[4] means a single locker.
+        explanation:
+          de: "feld = [3, 5, 2, 6] legt ein Feld der Länge 4 an: feld[0] ist 3, feld[3] ist 6."
+          en: "feld = [3, 5, 2, 6] creates an array of length 4: feld[0] is 3, feld[3] is 6."
+  - type: section
+    id: unplugged
+    title:
+      de: Ein Feld aus Schachteln
+      en: An array made of boxes
+    blocks:
+      - type: text
+        text:
+          de: |
+            Baut in der Klasse ein Feld, ohne Rechner. Ihr braucht fünf Schachteln, Zettel und einen Stift.
+
+            1. Stellt die Schachteln in eine Reihe und schreibt die Nummern 0 bis 4 darauf.
+            2. Legt in jede Schachtel einen Zettel mit einer Zahl.
+            3. Eine Person gibt Aufträge, die anderen führen sie aus: „Lies Fach 3.“ – „Leg die 7 in Fach 0.“ Beim
+               Hineinlegen kommt der alte Zettel heraus: Ein Fach hat immer genau einen Wert.
+            4. Fragt euch: Welche Nummer hat die letzte Schachtel? Gibt es ein Fach 5?
+          en: |
+            Build an array in class, without a computer. You need five boxes, notes and a pen.
+
+            1. Put the boxes in a row and write the numbers 0 to 4 on them.
+            2. Put a note with a number in each box.
+            3. One person gives orders, the others carry them out: "Read box 3." – "Put the 7 in box 0." When you put a
+               note in, the old note comes out: a box always holds exactly one value.
+            4. Ask yourselves: what number does the last box have? Is there a box 5?
+  - type: section
+    id: uebung
+    title:
+      de: Übung
+      en: Practice
+    blocks:
+      - type: generated
+        id: wert-lesen
+        given:
+          e: { pick: 1, from: { data: felder } }
+        task:
+          text:
+            de: "Das Feld ist feld = {{e.feld}}. Welcher Wert steht in feld[{{e.i}}]?"
+            en: "The array is feld = {{e.feld}}. What value is in feld[{{e.i}}]?"
+        answer: { value: "e.wert", compare: { number: { format: integer } } }
+        mistakes:
+          - value: "e.vorher"
+            message:
+              de: "Du hast ab 1 gezählt. Der Index {{e.i}} gehört zum {{e.stelle}}. Element von links."
+              en: "You counted from 1. Index {{e.i}} belongs to element number {{e.stelle}} from the left."
+          - value: "e.nachher"
+            message:
+              de: "Du bist ein Fach zu weit gegangen. Das ist feld[{{e.i}} + 1]."
+              en: "You went one locker too far. That is feld[{{e.i}} + 1]."
+          - value: "e.i"
+            message:
+              de: "Das ist der Index. Gefragt ist der Wert."
+              en: "That is the index. The question asks for the value."
+        hint:
+          de: "Zähle die Elemente ab 0: das erste hat den Index 0."
+          en: "Count the elements from 0: the first one has index 0."
+        steps:
+          - de: "Die Indizes beginnen bei 0. Das Element mit dem Index {{e.i}} ist das {{e.stelle}}. Element von links."
+            en: "The indices start at 0. The element with index {{e.i}} is element number {{e.stelle}} from the left."
+          - de: "In feld = {{e.feld}} steht dort die {{answer}}."
+            en: "In feld = {{e.feld}} that is the {{answer}}."
+      - type: number
+        id: letzter-index
+        text:
+          de: "Das Feld ist feld = [7, 1, 4, 8, 2, 9]. Welchen Index hat das letzte Element?"
+          en: "The array is feld = [7, 1, 4, 8, 2, 9]. What index does the last element have?"
+        answer: 5
+        tolerance: 0
+        mistakes:
+          - answer: 6
+            message:
+              de: 6 ist die Länge. Das letzte Element hat den Index Länge − 1.
+              en: 6 is the length. The last element has the index length − 1.
+          - answer: 4
+            message:
+              de: Das ist der Index des vorletzten Elements.
+              en: That is the index of the second to last element.
+          - answer: 9
+            message:
+              de: 9 ist der Wert des letzten Elements. Gefragt ist seine Nummer, der Index.
+              en: 9 is the value of the last element. The question asks for its number, the index.
+        explanation:
+          de: "6 Elemente haben die Indizes 0 bis 5."
+          en: "6 elements have the indices 0 to 5."
+      - type: true-false
+        id: feld-laenger
+        text:
+          de: "Das Feld ist feld = [8, 1, 4]. Nach feld[0] = 7 ist das Feld [7, 8, 1, 4]."
+          en: "The array is feld = [8, 1, 4]. After feld[0] = 7, the array is [7, 8, 1, 4]."
+        answer: false
+        hint:
+          de: "Bekommt das Feld ein neues Fach, oder ändert sich nur, was in Fach 0 liegt?"
+          en: "Does the array get a new locker, or does only what is in locker 0 change?"
+        explanation:
+          de: "feld[0] = 7 ersetzt den Wert im Fach 0: [7, 1, 4], weiter drei Elemente."
+          en: "feld[0] = 7 replaces the value in locker 0: [7, 1, 4], still three elements."
+      - type: text
+        text:
+          de: "Als Nächstes geht die 9b in die Programmierwerkstatt und lässt den Computer durch alle Fächer gehen."
+          en: "Next, class 9b goes to the coding workshop and has the computer go through all the lockers."

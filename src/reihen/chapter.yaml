@@ -1,0 +1,19 @@
+# yaml-language-server: $schema=../../node_modules/@lernapps/app-templates/runtime/explainer/explainer.v2.schema.json
+title:
+  de: "Daten in einer Reihe: das Feld"
+  en: "Data in a row: the array"
+summary:
+  de: Eine Reihe nummerierter Schließfächer wird ein Feld. Der Index ist die Hausnummer des Elements.
+  en: A row of numbered lockers becomes an array. The index is the house number of the element.
+pages: [das-brauchst-du, feld, werkstatt]
+selfAssessment:
+  pages:
+    - exercises:
+        - /reihen/feld/#wert-lesen
+        - /reihen/feld/#wert-lesen
+        - /reihen/feld/#letzter-index
+    - exercises:
+        - /reihen/feld/#index-von-6
+        - /reihen/werkstatt/#summe-lesen
+        - /reihen/werkstatt/#wie-oft
+        - /reihen/werkstatt/#tauschen-ordnen

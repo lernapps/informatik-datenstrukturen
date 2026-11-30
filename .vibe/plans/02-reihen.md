@@ -4,11 +4,11 @@
 # Archetype, as in the app's first plan. Allowed values: explainer, interactive, quiz.
 archetype: explainer
 # Current phase. Allowed values: explore, plan, code, commit.
-phase: plan
+phase: commit
 # prePushFailures: failed pre-push runs of this increment, written by the hook.
 prePushFailures: 0
 # failedChecks: failed rules and runs, written by lernapps check and the hooks.
-failedChecks: {}
+failedChecks: { explainer-readable-without-js: 1 }
 ---
 
 # Increment: reihen
@@ -121,10 +121,11 @@ Auftraggeber ist der Orchestrator (lernapps/apps#509), seine Worte vom 2026-11-3
 - [x] Write "Content method": the guide's patterns, figures and components per slice. Anything new: map it as skill
       `lernapps-explainer-design` says, and say why the guide's patterns do not fit.
 - [x] (skipped: Keine neue Komponente und keine interaktive Übung; die Werkstatt ist coding.) Draw a sketch of each new component or interactive exercise, in `.vibe/sketches/`.
-- [ ] Show the creator, short: goal, new competencies by chapter, slices; in plain words what learners see and do and
+- [x] Show the creator, short: goal, new competencies by chapter, slices; in plain words what learners see and do and
       what is new. At most 2 questions.
-- [ ] **Checkpoint:** confirm the plan and the content method. Stop and wait for an explicit yes. Changes: change
+- [x] **Checkpoint:** confirm the plan and the content method. Stop and wait for an explicit yes. Changes: change
       them, then ask again.
+      Creator: Ja, der Plan für #496 Kap. 2 steht so; Musterseite feld. Die Fehlvorstellungen sind gut gewählt.
 
 ### Content method
 
@@ -185,26 +186,27 @@ Auftraggeber ist der Orchestrator (lernapps/apps#509), seine Worte vom 2026-11-3
 
 ### Tasks
 
-- [ ] `git switch -c increment/<NN>-<short name>` from `main`. Commit this plan on it.
-- [ ] Load skill `lernapps-cli`. Update the app as its section "Update" says. Commit the update alone and fix its
+- [x] `git switch -c increment/<NN>-<short name>` from `main`. Commit this plan on it.
+- [x] Load skill `lernapps-cli`. Update the app as its section "Update" says. Commit the update alone and fix its
       findings before any content. The update replaces the `lernapps-*` skills: read again those you use.
-- [ ] Load skill `lernapps-explainer` and the content guide.
-- [ ] Load skill `lernapps-content-questions`. Read whole, with your file tool:
+- [x] Load skill `lernapps-explainer` and the content guide.
+- [x] Load skill `lernapps-content-questions`. Read whole, with your file tool:
       `.agents/skills/lernapps-explainer/references/blocks.md` and
       `.agents/skills/lernapps-explainer/references/exercises.md`. A foreign language: also
       `references/language-tasks.md` in the same folder. A component in the plan: also `references/components.md`.
-- [ ] Decide whether the app needs `scope`, as "`scope`" in
+- [x] Decide whether the app needs `scope`, as "`scope`" in
       `.agents/skills/lernapps-explainer/references/structure.md` says. Write the choice under "Key decisions".
-- [ ] Musterseite reihen/feld (feld-array): Chat 9b, Schließfächer ab 0, Unplugged mit Schachteln, Feld/Element/Index/Länge, feld[i] lesen und schreiben, Fehlvorstellung ab 1, Übungen (generated, number, matching, true-false); kein Sub-Agent
-- [ ] Wiederholung reihen/das-brauchst-du (recap variable, wiederholung-feste-anzahl): Figuren der 9b, klasse-9b.svg mit Herkunft, Galerie Stand 3; kein Sub-Agent
-- [ ] Seite reihen/werkstatt (feld-array): for i in range(len(feld)) erklären, feld-1 bis feld-4 erklärt und verlinkt (de/en), Code lesen, Tauschen ordnen, feld[len(feld)] als Fehler, Galerie Stand 4, Rückblick; kein Sub-Agent
+- [x] Musterseite reihen/feld (feld-array): Chat 9b, Schließfächer ab 0, Unplugged mit Schachteln, Feld/Element/Index/Länge, feld[i] lesen und schreiben, Fehlvorstellung ab 1, Übungen (generated, number, matching, true-false); kein Sub-Agent
+- [x] Wiederholung reihen/das-brauchst-du (recap variable, wiederholung-feste-anzahl): Figuren der 9b, klasse-9b.svg mit Herkunft, Galerie Stand 3; kein Sub-Agent
+- [x] Seite reihen/werkstatt (feld-array): for i in range(len(feld)) erklären, feld-1 bis feld-4 erklärt und verlinkt (de/en), Code lesen, Tauschen ordnen, feld[len(feld)] als Fehler, Galerie Stand 4, Rückblick; kein Sub-Agent
 <!-- tasks: slices (3 added): one per competency, as written in Plan -->
-- [ ] **Checkpoint:** the pattern page, after the first slice. A slice in a pattern the app already has: show it to
+- [x] **Checkpoint:** the pattern page, after the first slice. A slice in a pattern the app already has: show it to
       the creator and go on. A new pattern: load skill `lernapps-learner-check`, do its learner check, fix what it
       finds, then ask the creator whether the others may follow it, and wait.
-- [ ] Update the content guide so that it describes the app as it is now (`app-content-matches`).
-- [ ] Run `npx --no -- lernapps check` until it passes.
-- [ ] Look at every changed screen, at 360 px and on a desktop, as "Look at the app" of skill `lernapps-cli` says.
+      Creator: Musterseite reihen/feld ist angenommen; das-brauchst-du und werkstatt folgen diesem Muster.
+- [x] Update the content guide so that it describes the app as it is now (`app-content-matches`).
+- [x] Run `npx --no -- lernapps check` until it passes.
+- [x] Look at every changed screen, at 360 px and on a desktop, as "Look at the app" of skill `lernapps-cli` says.
 
 ## Commit
 
@@ -215,9 +217,9 @@ Auftraggeber ist der Orchestrator (lernapps/apps#509), seine Worte vom 2026-11-3
 
 ### Tasks
 
-- [ ] If pages or exercises changed, load skill `lernapps-explainer-self-assessment` and update the self-assessment
+- [x] If pages or exercises changed, load skill `lernapps-explainer-self-assessment` and update the self-assessment
       as it says. Commit.
-- [ ] Load skill `lernapps-github`. Push the branch, open the preview pull request and see its checks to green, as it
+- [x] Load skill `lernapps-github`. Push the branch, open the preview pull request and see its checks to green, as it
       says.
 - [ ] **Checkpoint:** publish. Show what the increment adds and the preview link. Ask whether it may go online. Stop
       and wait for the yes.

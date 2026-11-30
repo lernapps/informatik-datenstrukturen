@@ -6,8 +6,8 @@ description: Use for any content work in this app - researching, writing, extend
 # Content guide of this app
 
 Explainer „Netze und Reihen von Daten“ (lernapps/apps#496, Epic Informatik lernapps/apps#509), `strand:
-informatik/daten`, format 2, Sprachen de und en. Kapitel 1 `netze` (7-8) ist gebaut; Kapitel 2 `reihen` (Feld, 9-10)
-kommt später.
+informatik/daten`, format 2, Sprachen de und en. Kapitel 1 `netze` (7-8, Klasse 7b) und Kapitel 2 `reihen` (Feld,
+9-10, Klasse 9b) sind gebaut.
 
 ## Curriculum
 
@@ -32,7 +32,14 @@ Kapitel 1 `netze` (`src/netze/`):
 - `hypertext` – „Ich kann den Aufbau eines Hypertexts aus Seiten und Verweisen beschreiben und einen einfachen
   Hypertext erstellen.“ Seiten `hypertext.yaml` (beschreiben) und `stadtfuehrer.yaml` (erstellen, mit Quellenangabe).
 
-Kapitel 2 `reihen` (später): Wiederholung `recap: informatik/variable`, Seite `feld` (`feld-array`).
+Kapitel 2 `reihen` (`src/reihen/`, Klasse 9b):
+
+- Wiederholung `das-brauchst-du.yaml`: `recap: [informatik/variable, informatik/wiederholung-feste-anzahl]` –
+  Variable ist `requires` von `feld-array`; mit der Zählschleife geht man durch alle Fächer (feld-1 bis feld-3). `variable` verlinkt auf
+  `coding` `#variable-1`, bis #495 eine Seite dafür hat.
+- `feld-array` – „Ich kann gleichartige Daten in einem Feld (Array) speichern und über den Index auf einzelne Elemente
+  zugreifen.“ Seiten `feld.yaml` (Schließfächer, Feld/Element/Index/Länge, `feld[i]`) und `werkstatt.yaml` (Zählschleife
+  über das Feld, Werkstatt-Aufgaben `feld-1` bis `feld-4`).
 
 Übungs-ids stehen in den Seiten; jede id ist pro Seite eindeutig und bleibt nach der Veröffentlichung.
 
@@ -50,6 +57,12 @@ Kapitel 2 `reihen` (später): Wiederholung `recap: informatik/variable`, Seite `
   Projekt „Stadtführer für die neuen Fünfer“ als Hypertext.
 - Galerie der Datenstrukturen: Bild `galerie-<n>.svg` plus Tabelle „Struktur | Wie finde ich ein Element?“, Stand 1
   auf der Wiederholung, Stand 2 am Ende von `graph`, Stand 3 am Ende von `stadtfuehrer`, Stand 4 (Feld) in Kapitel 2.
+- Kapitel 2: Klasse 9b (alle 14), Chat „Klassenchat 9b“, Frau Berg Klassenlehrerin und Informatik; Figuren auf
+  `reihen/das-brauchst-du` vorgestellt mit `klasse-9b.svg` (Kopie aus informatik-datenbanken). Ort: vier Schließfächer
+  im Informatikraum, nummeriert ab 0, darin Zettel 3, 5, 2, 6 (= `feld = [3, 5, 2, 6]` auf jeder Seite).
+- Werkstatt-Aufträge in nummerierten Schritten: öffnen, Auftrag lesen, Programm schreiben (4 Leerzeichen), „Start“;
+  die Werkstatt prüft mehrere Rätsel (Felder anderer Länge). Links de `https://lernapps.net/coding/app/#feld-n`,
+  en `https://lernapps.net/coding/en/app/#feld-n`.
 - Länge: höchstens 350 Wörter Text je Seite, mindestens vier Übungen je Seite (Wiederholung: eine).
 
 ## Terminology
@@ -69,6 +82,10 @@ Kapitel 2 `reihen` (später): Wiederholung `recap: informatik/variable`, Seite `
 - Im Text der Seiten heißt es nach der Einführung meist „Link“ (so sagen es die Kinder im Chat); „Verweis (Link)“ steht
   beim ersten Auftreten (`graph`, Galerie-Ausblick) und im Glossar.
 - Namen und Ortsnamen (Seeberg, Lindenplatz) bleiben in allen Sprachen gleich.
+- Kapitel 2: Feld (Array), Element, Index (Indizes), Länge; en array, element, index, length. „Python nennt das Feld
+  eine Liste“ / "Python calls an array a list"; Variablenname `feld` bleibt im Code, im Englischen einmal erklärt.
+  Index ab 0, letzter Index Länge − 1; „In Python beginnt er bei 0; es gibt Sprachen, die bei 1 zählen“ (Definition Index), ohne Namen; feste Länge steht in der Definition Feld; `feld[-1]` nicht erwähnen.
+  Der Index ist „die Nummer des Fachs, die Hausnummer des Elements“.
 
 ## Exercise patterns
 
@@ -88,6 +105,13 @@ Kapitel 2 `reihen` (später): Wiederholung `recap: informatik/variable`, Seite `
 - Ordnen: `ordering` eines Klickwegs: `hypertext#klickweg`.
 - Bauen ungerichtet/gerichtet: Komponente `Netzbauer` (`graph#freundesnetz-bauen`, `pfeile#linknetz-bauen`).
 - Hypertext bauen: Komponente `Hypertextbaukasten` (`stadtfuehrer#stadtfuehrer-bauen`).
+
+- Code lesen (Kapitel 2): `code`-Block als `material`, `number` mit Fehlern (letztes Element vergessen, Indizes statt
+  Werte addiert): `werkstatt#summe-lesen`, `werkstatt#wie-oft`, `das-brauchst-du#zahl-am-ende` (reihen).
+- Feld anlegen (speichern): `single-choice` mit Schreibweisen, `feld#feld-anlegen`.
+- `generated` aus Datensatz: `feld#wert-lesen` zieht aus `src/data/felder.yaml` (Feld als Text, i, stelle, wert,
+  vorher, nachher); Fehler: ab 1 gezählt (`vorher`), ein Fach zu weit (`nachher`), Index statt Wert (`i`). Neue Datensätze
+  per Skript prüfen: wert, vorher, nachher und i verschieden; der Index wechselt von Satz zu Satz.
 
 ### Komponenten
 
@@ -114,6 +138,8 @@ Kapitel 2 `reihen` (später): Wiederholung `recap: informatik/variable`, Seite `
   `startseite-de/en.svg` (Seite im Browser mit Linktexten), `galerie-1..3.svg`. Alle eigene Zeichnung, `licence:
   CC-BY-4.0`, `source: eigene Zeichnung, Oliver Jägle`. Unten und rechts bleibt Rand frei, weil die Runtime dort das
   Lizenz-Badge über das Bild legt.
+- Kapitel 2: `schliessfaecher.svg` (vier Fächer, Nummer über der Tür, Zettel im Fach, Klammer unter der Reihe; als
+  `labelled-figure` Index/Element/Feld), `galerie-4.svg`, `klasse-9b.svg` (Kopie, Herkunft im Dateikopf).
 - Komponenten zeichnen im selben Stil, Farben der Bedienelemente nur über `--page-*`.
 - `alt` sagt, was das Bild zeigt; `caption` sagt, worauf man schaut; nie die Lösung einer Aufgabe.
 
@@ -130,7 +156,7 @@ Kapitel 2 `reihen` (später): Wiederholung `recap: informatik/variable`, Seite `
 
 1. Bausteine aus der Karte lesen (`requires`), Wiederholung `das-brauchst-du.yaml` für Voraussetzungen anderer Apps.
 2. Ordner `src/<kapitel>/` mit `chapter.yaml` (title, summary, pages) anlegen, in `src/app.yaml` unter `chapters`
-   eintragen (Kapitel 2: `reihen` nach `netze`).
+   eintragen (Reihenfolge: `netze`, `reihen`).
 3. Seiten nach „Content structure“: Chat-Einstieg, Begriff, unplugged-Anleitung, Bauen, Übung, Galerie Stand n.
 4. Übungen aus den Mustern oben; jede Seite mindestens vier, jeder typische Fehler mit eigenem Hinweis.
    1 bis 3 ihrer Übungen in `selfAssessment` des `chapter.yaml` aufnehmen, wie Skill
@@ -138,6 +164,10 @@ Kapitel 2 `reihen` (später): Wiederholung `recap: informatik/variable`, Seite `
 5. Englisch vollständig mitschreiben; `npx vp build`, `npx --no -- lernapps check`, Commit.
 
 ## Rules learned from mistakes
+
+- Beispielwerte so wählen, dass Index und Wert verschieden sind (sonst besteht „Wert statt Index“ zufällig).
+- Der Chat-Einstieg verrät die Antwort der ersten Übung nicht.
+- Marken einer `labelled-figure` auf das Gemeinte setzen, nicht auf Zahlen, und nicht unten rechts (Lizenz-Badge).
 
 - Weg und Kreis müssen zueinander passen: „von einem Knoten zu einem anderen“ widersprach dem Kreis (Lernenden-Check).
 - Eine Bauaufgabe nach Liste allein ist Abschreiben: daneben eine Frage, die das Netz deutet (Kreis finden).
