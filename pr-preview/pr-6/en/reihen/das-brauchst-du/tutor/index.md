@@ -55,7 +55,7 @@ programming. Check yourself quickly:
   and change these values. You can practise this in the
   [programming workshop](https://lernapps.net/coding/en/app/#variable-1).
 - **Count-controlled loop:** I can make instructions run several times with a loop that repeats a fixed
-  number of times. You need it because every workshop task in this chapter runs with such a loop.
+  number of times. You need it because it lets you go through every locker of an array.
 
 ### A small program
 

@@ -77,14 +77,14 @@ es nicht. feld[len(feld)] ist darum ein Fehler: Das letzte Fach ist feld[len(fel
 In der Programmierwerkstatt schreibst du dein Programm selbst. So gehst du bei jeder Aufgabe vor:
 
 1. Öffne die Aufgabe über ihren Link.
-2. Lies den Auftrag. Er sagt dir in Schritten, was am Ende in den Fächern liegen soll.
+2. Lies den Auftrag. Er sagt dir in Schritten, was am Ende in den Fächern oder in einer Variablen stehen soll.
 3. Schreib das Programm in das Textfeld. Eingerückt wird mit 4 Leerzeichen.
 4. Drück „Start“. Die Werkstatt probiert dein Programm an mehreren Rätseln aus, das sind Felder mit anderen
-   Längen. Es muss bei allen „gelöst“ heißen.
+   Längen und Werten. Es muss bei allen „gelöst“ heißen.
 
 Die vier Aufgaben:
 
-- [Fächer füllen](https://lernapps.net/coding/app/#feld-1): In Fach i soll i · 2 liegen.
+- [Fächer füllen](https://lernapps.net/coding/app/#feld-1): In Fach i soll i mal 2 liegen, im Programm i \* 2.
 - [Die Summe](https://lernapps.net/coding/app/#feld-2): Zähl alle Werte in der Variablen summe zusammen.
 - [Das Größte](https://lernapps.net/coding/app/#feld-3): Merk dir die größte Zahl in groesste.
 - [Tauschen](https://lernapps.net/coding/app/#feld-4): Das erste und das letzte Fach tauschen ihre Zahlen.
@@ -147,7 +147,7 @@ in einer Reihe, und der Index führt dich direkt zum Element.
 - Aufgabe: Das Feld ist feld = [5, 8, 1]. Was passiert bei feld[len(feld)]?
 - Antwortformat: eine Antwort wählen
 - Antworten zur Wahl (✓ richtig, ✗ falsch, mit der Meldung der App):
-  - ✓ Das Programm meldet einen Fehler. – len(feld) ist 3. Die Indizes gehen nur von 0 bis 2, ein Fach 3 gibt es nicht.
+  - ✓ Das Programm meldet einen Fehler. – len(feld) ist 3. Die Indizes gehen nur von 0 bis 2, ein Fach 3 gibt es nicht. Python meldet IndexError.
   - ✗ Es liefert die 1. – Die 1 ist feld[2], das letzte Element. Dafür schreibt man feld[len(feld) - 1].
   - ✗ Es liefert die 3. – 3 ist die Länge, kein Element. Im Feld steht keine 3.
 - Lösung: Das Programm meldet einen Fehler.

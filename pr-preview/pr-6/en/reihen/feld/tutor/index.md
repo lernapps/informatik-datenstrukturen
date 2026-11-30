@@ -59,9 +59,9 @@ counts.
 One structure is still missing from the gallery: data that stands in a row. On this page you will learn how
 a computer stores it in an **array**, and how you find each element by its number.
 
-- **array**: An array stores data of the same kind in a row, for example only numbers. Each value in it is called an element.
+- **array**: An array stores data of the same kind in a row, for example only numbers. Each value in it is called an element. Its length is fixed when it is created.
 
-- **index**: The index is the number of an element in the array, like the number of a locker. It starts at 0.
+- **index**: The index is the number of an element in the array, like the number of a locker. In Python it starts at 0; some languages count from 1.
 
 - **length**: The length of an array is the number of its elements. Ms Berg's array has the length 4.
 
@@ -89,6 +89,8 @@ feld[1] = 9
 
 - Exercise `index-von-5` (below)
 
+- Exercise `feld-anlegen` (below)
+
 ### An array made of boxes
 
 Build an array in class, without a computer. You need five boxes, notes and a pen.
@@ -106,8 +108,6 @@ Build an array in class, without a computer. You need five boxes, notes and a pe
 - Exercise `letzter-index` (below)
 
 - Exercise `feld-laenger` (below)
-
-- Exercise `begriffe-feld` (below)
 
 Next, class 9b goes to the programming workshop and has the computer go through all the lockers.
 
@@ -133,6 +133,18 @@ Next, class 9b goes to the programming workshop and has the computer go through 
 - Explanation: The 5 is the value in the locker with index 1.
 - Link: [../?via=tutor#index-von-5](../?via=tutor#index-von-5)
 
+### Exercise feld-anlegen
+
+- Task: Which line stores the numbers 3, 5, 2 and 6 as an array?
+- Answer format: choose one answer
+- Choices (✓ right, ✗ wrong, with the app's message):
+  - ✓ feld = [3, 5, 2, 6] – Square brackets, values separated by commas.
+  - ✗ feld = (3 5 2 6) – An array goes in square brackets, with commas.
+  - ✗ feld[4] = 3, 5, 2, 6 – feld[4] means a single locker.
+- Solution: feld = [3, 5, 2, 6]
+- Explanation: feld = [3, 5, 2, 6] creates an array of length 4: feld[0] is 3, feld[3] is 6.
+- Link: [../?via=tutor#feld-anlegen](../?via=tutor#feld-anlegen)
+
 ### Exercise wert-lesen
 
 - Task: „The array is feld = {e.feld}. What value is in feld[{e.i}]?“
@@ -144,7 +156,7 @@ Next, class 9b goes to the programming workshop and has the computer go through 
 - Typical mistakes and what the app says:
   - F1: „You counted from 1. Index {e.i} belongs to element number {e.stelle} from the left.“
   - F2: „You went one locker too far. That is feld[{e.i} + 1].“
-  - F3: „That is the index itself. The question asks for the value at that place.“
+  - F3: „That is the index. The question asks for the value.“
 - Link to number n: `../?wert-lesen=n&via=tutor#wert-lesen`
 - Tasks by number: the values for `{…}`, the solution and what the mistakes give. A mistake without a column has no fixed value; the app's message says whether it is there. `{answer}` is the solution.
 
@@ -175,7 +187,7 @@ No. | e.feld | e.i | e.stelle | Solution | F1 | F2 | F3
 - Solution: 5
 - Explanation: 6 elements have the indices 0 to 5.
 - Typical mistakes and what the app says:
-  - 6: 6 is the length of the array. Because the index starts at 0, the last element has the index length − 1.
+  - 6: 6 is the length. The last element has the index length − 1.
   - 4: That is the index of the second to last element.
   - 9: 9 is the value of the last element. The question asks for its number, the index.
 - Link: [../?via=tutor#letzter-index](../?via=tutor#letzter-index)
@@ -188,11 +200,3 @@ No. | e.feld | e.i | e.stelle | Solution | F1 | F2 | F3
 - Explanation: feld[1] = 9 replaces the value in locker 1: [3, 9, 2, 6], still four elements.
 - The app's hint: Does the array get a new locker, or does only what is in locker 1 change?
 - Link: [../?via=tutor#feld-laenger](../?via=tutor#feld-laenger)
-
-### Exercise begriffe-feld
-
-- Task: Match each item about the array [3, 5, 2, 6] to the right answer. One answer is left over.
-- Answer format: match each item on the left with one on the right
-- Solution: the last element – the 6; index of the 3 – number 0; length – 4 elements; last index – number 3
-- Explanation: The 3 is at the front, so it has index 0. The array has 4 elements, so the indices 0 to 3.
-- Link: [../?via=tutor#begriffe-feld](../?via=tutor#begriffe-feld)

@@ -71,14 +71,14 @@ es nicht. feld[len(feld)] ist darum ein Fehler: Das letzte Fach ist feld[len(fel
 <p>In der Programmierwerkstatt schreibst du dein Programm selbst. So gehst du bei jeder Aufgabe vor:</p>
 <ol>
 <li>Öffne die Aufgabe über ihren Link.</li>
-<li>Lies den Auftrag. Er sagt dir in Schritten, was am Ende in den Fächern liegen soll.</li>
+<li>Lies den Auftrag. Er sagt dir in Schritten, was am Ende in den Fächern oder in einer Variablen stehen soll.</li>
 <li>Schreib das Programm in das Textfeld. Eingerückt wird mit 4 Leerzeichen.</li>
 <li>Drück „Start“. Die Werkstatt probiert dein Programm an mehreren Rätseln aus, das sind Felder mit anderen
-Längen. Es muss bei allen „gelöst“ heißen.</li>
+Längen und Werten. Es muss bei allen „gelöst“ heißen.</li>
 </ol>
 <p>Die vier Aufgaben:</p>
 <ul>
-<li><a href="https://lernapps.net/coding/app/#feld-1">Fächer füllen</a>: In Fach i soll i · 2 liegen.</li>
+<li><a href="https://lernapps.net/coding/app/#feld-1">Fächer füllen</a>: In Fach i soll i mal 2 liegen, im Programm i * 2.</li>
 <li><a href="https://lernapps.net/coding/app/#feld-2">Die Summe</a>: Zähl alle Werte in der Variablen summe zusammen.</li>
 <li><a href="https://lernapps.net/coding/app/#feld-3">Das Größte</a>: Merk dir die größte Zahl in groesste.</li>
 <li><a href="https://lernapps.net/coding/app/#feld-4">Tauschen</a>: Das erste und das letzte Fach tauschen ihre Zahlen.</li>
@@ -144,7 +144,7 @@ in einer Reihe, und der Index führt dich direkt zum Element.</p>
 <li>Aufgabe: Das Feld ist feld = [5, 8, 1]. Was passiert bei feld[len(feld)]?</li>
 <li>Antwortformat: eine Antwort wählen</li>
 <li>Antworten zur Wahl (✓ richtig, ✗ falsch, mit der Meldung der App):<ul>
-<li>✓ Das Programm meldet einen Fehler. – len(feld) ist 3. Die Indizes gehen nur von 0 bis 2, ein Fach 3 gibt es nicht.</li>
+<li>✓ Das Programm meldet einen Fehler. – len(feld) ist 3. Die Indizes gehen nur von 0 bis 2, ein Fach 3 gibt es nicht. Python meldet IndexError.</li>
 <li>✗ Es liefert die 1. – Die 1 ist feld[2], das letzte Element. Dafür schreibt man feld[len(feld) - 1].</li>
 <li>✗ Es liefert die 3. – 3 ist die Länge, kein Element. Im Feld steht keine 3.</li>
 </ul>

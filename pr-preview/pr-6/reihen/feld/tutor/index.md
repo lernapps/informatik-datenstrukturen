@@ -59,9 +59,9 @@ Computer zählt.
 In der Galerie fehlt noch eine Struktur: Daten, die in einer Reihe stehen. Auf dieser Seite lernst du, wie
 ein Computer sie in einem **Feld** speichert und wie du jedes Element über seine Nummer findest.
 
-- **Feld (Array)**: Ein Feld speichert gleichartige Daten in einer Reihe, zum Beispiel nur Zahlen. Jeder Wert darin heißt Element.
+- **Feld (Array)**: Ein Feld speichert gleichartige Daten in einer Reihe, zum Beispiel nur Zahlen. Jeder Wert darin heißt Element. Seine Länge steht beim Anlegen fest.
 
-- **Index**: Der Index ist die Nummer eines Elements im Feld, wie die Nummer eines Fachs. Er beginnt bei 0.
+- **Index**: Der Index ist die Nummer eines Elements im Feld, wie die Nummer eines Fachs. In Python beginnt er bei 0; es gibt Sprachen, die bei 1 zählen.
 
 - **Länge**: Die Länge eines Feldes ist die Anzahl seiner Elemente. Frau Bergs Feld hat die Länge 4.
 
@@ -89,6 +89,8 @@ feld[1] = 9
 
 - Aufgabe `index-von-5` (unten)
 
+- Aufgabe `feld-anlegen` (unten)
+
 ### Ein Feld aus Schachteln
 
 Baut in der Klasse ein Feld, ohne Rechner. Ihr braucht fünf Schachteln, Zettel und einen Stift.
@@ -106,8 +108,6 @@ Baut in der Klasse ein Feld, ohne Rechner. Ihr braucht fünf Schachteln, Zettel 
 - Aufgabe `letzter-index` (unten)
 
 - Aufgabe `feld-laenger` (unten)
-
-- Aufgabe `begriffe-feld` (unten)
 
 Als Nächstes geht die 9b in die Programmierwerkstatt und lässt den Computer durch alle Fächer gehen.
 
@@ -133,6 +133,18 @@ Als Nächstes geht die 9b in die Programmierwerkstatt und lässt den Computer du
 - Erklärung: Die 5 ist der Wert im Fach mit dem Index 1.
 - Link: [../?via=tutor#index-von-5](../?via=tutor#index-von-5)
 
+### Aufgabe feld-anlegen
+
+- Aufgabe: Welche Zeile speichert die Zahlen 3, 5, 2 und 6 als Feld?
+- Antwortformat: eine Antwort wählen
+- Antworten zur Wahl (✓ richtig, ✗ falsch, mit der Meldung der App):
+  - ✓ feld = [3, 5, 2, 6] – Eckige Klammern, Werte mit Komma getrennt.
+  - ✗ feld = (3 5 2 6) – Ein Feld steht in eckigen Klammern, mit Kommas.
+  - ✗ feld[4] = 3, 5, 2, 6 – feld[4] meint ein einzelnes Fach.
+- Lösung: feld = [3, 5, 2, 6]
+- Erklärung: feld = [3, 5, 2, 6] legt ein Feld der Länge 4 an: feld[0] ist 3, feld[3] ist 6.
+- Link: [../?via=tutor#feld-anlegen](../?via=tutor#feld-anlegen)
+
 ### Aufgabe wert-lesen
 
 - Aufgabe: „Das Feld ist feld = {e.feld}. Welcher Wert steht in feld[{e.i}]?“
@@ -144,7 +156,7 @@ Als Nächstes geht die 9b in die Programmierwerkstatt und lässt den Computer du
 - Typische Fehler und was die App sagt:
   - F1: „Du hast ab 1 gezählt. Der Index {e.i} gehört zum {e.stelle}. Element von links.“
   - F2: „Du bist ein Fach zu weit gegangen. Das ist feld[{e.i} + 1].“
-  - F3: „Das ist der Index selbst. Gefragt ist der Wert, der an dieser Stelle steht.“
+  - F3: „Das ist der Index. Gefragt ist der Wert.“
 - Link zu Nummer n: `../?wert-lesen=n&via=tutor#wert-lesen`
 - Aufgaben nach Nummer: die Werte für `{…}`, die Lösung und was bei den Fehlern herauskommt. Ein Fehler ohne Spalte hat keinen festen Wert; die Meldung der App sagt, ob er vorliegt. `{answer}` ist die Lösung.
 
@@ -175,7 +187,7 @@ Nr. | e.feld | e.i | e.stelle | Lösung | F1 | F2 | F3
 - Lösung: 5
 - Erklärung: 6 Elemente haben die Indizes 0 bis 5.
 - Typische Fehler und was die App sagt:
-  - 6: 6 ist die Länge des Feldes. Weil der Index bei 0 beginnt, hat das letzte Element den Index Länge − 1.
+  - 6: 6 ist die Länge. Das letzte Element hat den Index Länge − 1.
   - 4: Das ist der Index des vorletzten Elements.
   - 9: 9 ist der Wert des letzten Elements. Gefragt ist seine Nummer, der Index.
 - Link: [../?via=tutor#letzter-index](../?via=tutor#letzter-index)
@@ -188,11 +200,3 @@ Nr. | e.feld | e.i | e.stelle | Lösung | F1 | F2 | F3
 - Erklärung: feld[1] = 9 ersetzt den Wert im Fach 1: [3, 9, 2, 6], weiter vier Elemente.
 - Tipp der App: Bekommt das Feld ein neues Fach, oder ändert sich nur, was in Fach 1 liegt?
 - Link: [../?via=tutor#feld-laenger](../?via=tutor#feld-laenger)
-
-### Aufgabe begriffe-feld
-
-- Aufgabe: Ordne jeder Angabe zum Feld [3, 5, 2, 6] die passende Antwort zu. Eine Antwort bleibt übrig.
-- Antwortformat: jedem Eintrag links den passenden rechts zuordnen
-- Lösung: das letzte Element – die 6; Index der 3 – Nummer 0; Länge – 4 Elemente; letzter Index – Nummer 3
-- Erklärung: Die 3 steht vorn, also hat sie den Index 0. Das Feld hat 4 Elemente, also die Indizes 0 bis 3.
-- Link: [../?via=tutor#begriffe-feld](../?via=tutor#begriffe-feld)

@@ -60,9 +60,9 @@ Computer zählt.</p>
 <p>In der Galerie fehlt noch eine Struktur: Daten, die in einer Reihe stehen. Auf dieser Seite lernst du, wie
 ein Computer sie in einem <strong>Feld</strong> speichert und wie du jedes Element über seine Nummer findest.</p>
 <ul>
-<li><p><strong>Feld (Array)</strong>: Ein Feld speichert gleichartige Daten in einer Reihe, zum Beispiel nur Zahlen. Jeder Wert darin heißt Element.</p>
+<li><p><strong>Feld (Array)</strong>: Ein Feld speichert gleichartige Daten in einer Reihe, zum Beispiel nur Zahlen. Jeder Wert darin heißt Element. Seine Länge steht beim Anlegen fest.</p>
 </li>
-<li><p><strong>Index</strong>: Der Index ist die Nummer eines Elements im Feld, wie die Nummer eines Fachs. Er beginnt bei 0.</p>
+<li><p><strong>Index</strong>: Der Index ist die Nummer eines Elements im Feld, wie die Nummer eines Fachs. In Python beginnt er bei 0; es gibt Sprachen, die bei 1 zählen.</p>
 </li>
 <li><p><strong>Länge</strong>: Die Länge eines Feldes ist die Anzahl seiner Elemente. Frau Bergs Feld hat die Länge 4.</p>
 </li>
@@ -82,7 +82,10 @@ x = feld[1]
 feld[1] = 9
 </code></pre>
 <ul>
-<li>Aufgabe <code>index-von-5</code> (unten)</li>
+<li><p>Aufgabe <code>index-von-5</code> (unten)</p>
+</li>
+<li><p>Aufgabe <code>feld-anlegen</code> (unten)</p>
+</li>
 </ul>
 <h3>Ein Feld aus Schachteln</h3>
 <p>Baut in der Klasse ein Feld, ohne Rechner. Ihr braucht fünf Schachteln, Zettel und einen Stift.</p>
@@ -100,8 +103,6 @@ Hineinlegen kommt der alte Zettel heraus: Ein Fach hat immer genau einen Wert.</
 <li><p>Aufgabe <code>letzter-index</code> (unten)</p>
 </li>
 <li><p>Aufgabe <code>feld-laenger</code> (unten)</p>
-</li>
-<li><p>Aufgabe <code>begriffe-feld</code> (unten)</p>
 </li>
 </ul>
 <p>Als Nächstes geht die 9b in die Programmierwerkstatt und lässt den Computer durch alle Fächer gehen.</p>
@@ -131,6 +132,20 @@ Hineinlegen kommt der alte Zettel heraus: Ein Fach hat immer genau einen Wert.</
 <li>Erklärung: Die 5 ist der Wert im Fach mit dem Index 1.</li>
 <li>Link: <a href="../?via=tutor#index-von-5">../?via=tutor#index-von-5</a></li>
 </ul>
+<h3>Aufgabe feld-anlegen</h3>
+<ul>
+<li>Aufgabe: Welche Zeile speichert die Zahlen 3, 5, 2 und 6 als Feld?</li>
+<li>Antwortformat: eine Antwort wählen</li>
+<li>Antworten zur Wahl (✓ richtig, ✗ falsch, mit der Meldung der App):<ul>
+<li>✓ feld = [3, 5, 2, 6] – Eckige Klammern, Werte mit Komma getrennt.</li>
+<li>✗ feld = (3 5 2 6) – Ein Feld steht in eckigen Klammern, mit Kommas.</li>
+<li>✗ feld[4] = 3, 5, 2, 6 – feld[4] meint ein einzelnes Fach.</li>
+</ul>
+</li>
+<li>Lösung: feld = [3, 5, 2, 6]</li>
+<li>Erklärung: feld = [3, 5, 2, 6] legt ein Feld der Länge 4 an: feld[0] ist 3, feld[3] ist 6.</li>
+<li>Link: <a href="../?via=tutor#feld-anlegen">../?via=tutor#feld-anlegen</a></li>
+</ul>
 <h3>Aufgabe wert-lesen</h3>
 <ul>
 <li>Aufgabe: „Das Feld ist feld = {e.feld}. Welcher Wert steht in feld[{e.i}]?“</li>
@@ -144,7 +159,7 @@ Hineinlegen kommt der alte Zettel heraus: Ein Fach hat immer genau einen Wert.</
 <li>Typische Fehler und was die App sagt:<ul>
 <li>F1: „Du hast ab 1 gezählt. Der Index {e.i} gehört zum {e.stelle}. Element von links.“</li>
 <li>F2: „Du bist ein Fach zu weit gegangen. Das ist feld[{e.i} + 1].“</li>
-<li>F3: „Das ist der Index selbst. Gefragt ist der Wert, der an dieser Stelle steht.“</li>
+<li>F3: „Das ist der Index. Gefragt ist der Wert.“</li>
 </ul>
 </li>
 <li>Link zu Nummer n: <code>../?wert-lesen=n&amp;via=tutor#wert-lesen</code></li>
@@ -175,7 +190,7 @@ Hineinlegen kommt der alte Zettel heraus: Ein Fach hat immer genau einen Wert.</
 <li>Lösung: 5</li>
 <li>Erklärung: 6 Elemente haben die Indizes 0 bis 5.</li>
 <li>Typische Fehler und was die App sagt:<ul>
-<li>6: 6 ist die Länge des Feldes. Weil der Index bei 0 beginnt, hat das letzte Element den Index Länge − 1.</li>
+<li>6: 6 ist die Länge. Das letzte Element hat den Index Länge − 1.</li>
 <li>4: Das ist der Index des vorletzten Elements.</li>
 <li>9: 9 ist der Wert des letzten Elements. Gefragt ist seine Nummer, der Index.</li>
 </ul>
@@ -190,14 +205,6 @@ Hineinlegen kommt der alte Zettel heraus: Ein Fach hat immer genau einen Wert.</
 <li>Erklärung: feld[1] = 9 ersetzt den Wert im Fach 1: [3, 9, 2, 6], weiter vier Elemente.</li>
 <li>Tipp der App: Bekommt das Feld ein neues Fach, oder ändert sich nur, was in Fach 1 liegt?</li>
 <li>Link: <a href="../?via=tutor#feld-laenger">../?via=tutor#feld-laenger</a></li>
-</ul>
-<h3>Aufgabe begriffe-feld</h3>
-<ul>
-<li>Aufgabe: Ordne jeder Angabe zum Feld [3, 5, 2, 6] die passende Antwort zu. Eine Antwort bleibt übrig.</li>
-<li>Antwortformat: jedem Eintrag links den passenden rechts zuordnen</li>
-<li>Lösung: das letzte Element – die 6; Index der 3 – Nummer 0; Länge – 4 Elemente; letzter Index – Nummer 3</li>
-<li>Erklärung: Die 3 steht vorn, also hat sie den Index 0. Das Feld hat 4 Elemente, also die Indizes 0 bis 3.</li>
-<li>Link: <a href="../?via=tutor#begriffe-feld">../?via=tutor#begriffe-feld</a></li>
 </ul>
 </main>
 </body>

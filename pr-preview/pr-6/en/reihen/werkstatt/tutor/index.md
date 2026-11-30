@@ -77,14 +77,14 @@ len(feld). So feld[len(feld)] is an error: the last locker is feld[len(feld) - 1
 In the programming workshop you write your program yourself. This is how you work on each task:
 
 1. Open the task with its link.
-2. Read the task. It tells you in steps what should be in the lockers at the end.
+2. Read the task. It tells you in steps what should be in the lockers or in a variable at the end.
 3. Write the program in the text box. Indent with 4 spaces.
-4. Press “Run”. The workshop tries your program on several puzzles, which are arrays of other lengths. All
+4. Press “Run”. The workshop tries your program on several puzzles, which are arrays with other lengths and values. All
    of them have to say “solved”.
 
 The four tasks:
 
-- [Filling lockers](https://lernapps.net/coding/en/app/#feld-1): locker i should hold i · 2.
+- [Filling lockers](https://lernapps.net/coding/en/app/#feld-1): locker i should hold i times 2, in the program i \* 2.
 - [The sum](https://lernapps.net/coding/en/app/#feld-2): add up all the values in the variable summe.
 - [The largest](https://lernapps.net/coding/en/app/#feld-3): remember the largest number in groesste.
 - [Swapping](https://lernapps.net/coding/en/app/#feld-4): the first and the last locker swap their numbers.
@@ -147,7 +147,7 @@ stands in a row, and the index takes you straight to the element.
 - Task: The array is feld = [5, 8, 1]. What happens with feld[len(feld)]?
 - Answer format: choose one answer
 - Choices (✓ right, ✗ wrong, with the app's message):
-  - ✓ The program reports an error. – len(feld) is 3. The indices only go from 0 to 2; there is no locker 3.
+  - ✓ The program reports an error. – len(feld) is 3. The indices only go from 0 to 2; there is no locker 3. Python reports IndexError.
   - ✗ It gives the 1. – The 1 is feld[2], the last element. For that you write feld[len(feld) - 1].
   - ✗ It gives the 3. – 3 is the length, not an element. There is no 3 in the array.
 - Solution: The program reports an error.

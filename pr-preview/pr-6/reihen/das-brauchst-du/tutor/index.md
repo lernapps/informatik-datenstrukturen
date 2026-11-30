@@ -55,7 +55,7 @@ Dafür brauchst du zwei Dinge aus dem Programmieren. Prüfe dich kurz selbst:
   Wertzuweisung Werte geben und diese Werte ändern. Üben kannst du das in der
   [Programmierwerkstatt](https://lernapps.net/coding/app/#variable-1).
 - **Zählschleife:** Ich kann mit einer Wiederholung mit fester Anzahl Anweisungen mehrmals ausführen lassen.
-  Du brauchst sie, weil jede Aufgabe der Werkstatt in diesem Kapitel mit einer Zählschleife läuft.
+  Du brauchst sie, weil du mit ihr durch alle Fächer eines Feldes gehst.
 
 ### Ein kleines Programm
 

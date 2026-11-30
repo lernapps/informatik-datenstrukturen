@@ -60,9 +60,9 @@ counts.</p>
 <p>One structure is still missing from the gallery: data that stands in a row. On this page you will learn how
 a computer stores it in an <strong>array</strong>, and how you find each element by its number.</p>
 <ul>
-<li><p><strong>array</strong>: An array stores data of the same kind in a row, for example only numbers. Each value in it is called an element.</p>
+<li><p><strong>array</strong>: An array stores data of the same kind in a row, for example only numbers. Each value in it is called an element. Its length is fixed when it is created.</p>
 </li>
-<li><p><strong>index</strong>: The index is the number of an element in the array, like the number of a locker. It starts at 0.</p>
+<li><p><strong>index</strong>: The index is the number of an element in the array, like the number of a locker. In Python it starts at 0; some languages count from 1.</p>
 </li>
 <li><p><strong>length</strong>: The length of an array is the number of its elements. Ms Berg&#39;s array has the length 4.</p>
 </li>
@@ -82,7 +82,10 @@ x = feld[1]
 feld[1] = 9
 </code></pre>
 <ul>
-<li>Exercise <code>index-von-5</code> (below)</li>
+<li><p>Exercise <code>index-von-5</code> (below)</p>
+</li>
+<li><p>Exercise <code>feld-anlegen</code> (below)</p>
+</li>
 </ul>
 <h3>An array made of boxes</h3>
 <p>Build an array in class, without a computer. You need five boxes, notes and a pen.</p>
@@ -100,8 +103,6 @@ note in, the old note comes out: a box always holds exactly one value.</li>
 <li><p>Exercise <code>letzter-index</code> (below)</p>
 </li>
 <li><p>Exercise <code>feld-laenger</code> (below)</p>
-</li>
-<li><p>Exercise <code>begriffe-feld</code> (below)</p>
 </li>
 </ul>
 <p>Next, class 9b goes to the programming workshop and has the computer go through all the lockers.</p>
@@ -131,6 +132,20 @@ note in, the old note comes out: a box always holds exactly one value.</li>
 <li>Explanation: The 5 is the value in the locker with index 1.</li>
 <li>Link: <a href="../?via=tutor#index-von-5">../?via=tutor#index-von-5</a></li>
 </ul>
+<h3>Exercise feld-anlegen</h3>
+<ul>
+<li>Task: Which line stores the numbers 3, 5, 2 and 6 as an array?</li>
+<li>Answer format: choose one answer</li>
+<li>Choices (✓ right, ✗ wrong, with the app&#39;s message):<ul>
+<li>✓ feld = [3, 5, 2, 6] – Square brackets, values separated by commas.</li>
+<li>✗ feld = (3 5 2 6) – An array goes in square brackets, with commas.</li>
+<li>✗ feld[4] = 3, 5, 2, 6 – feld[4] means a single locker.</li>
+</ul>
+</li>
+<li>Solution: feld = [3, 5, 2, 6]</li>
+<li>Explanation: feld = [3, 5, 2, 6] creates an array of length 4: feld[0] is 3, feld[3] is 6.</li>
+<li>Link: <a href="../?via=tutor#feld-anlegen">../?via=tutor#feld-anlegen</a></li>
+</ul>
 <h3>Exercise wert-lesen</h3>
 <ul>
 <li>Task: „The array is feld = {e.feld}. What value is in feld[{e.i}]?“</li>
@@ -144,7 +159,7 @@ note in, the old note comes out: a box always holds exactly one value.</li>
 <li>Typical mistakes and what the app says:<ul>
 <li>F1: „You counted from 1. Index {e.i} belongs to element number {e.stelle} from the left.“</li>
 <li>F2: „You went one locker too far. That is feld[{e.i} + 1].“</li>
-<li>F3: „That is the index itself. The question asks for the value at that place.“</li>
+<li>F3: „That is the index. The question asks for the value.“</li>
 </ul>
 </li>
 <li>Link to number n: <code>../?wert-lesen=n&amp;via=tutor#wert-lesen</code></li>
@@ -175,7 +190,7 @@ note in, the old note comes out: a box always holds exactly one value.</li>
 <li>Solution: 5</li>
 <li>Explanation: 6 elements have the indices 0 to 5.</li>
 <li>Typical mistakes and what the app says:<ul>
-<li>6: 6 is the length of the array. Because the index starts at 0, the last element has the index length − 1.</li>
+<li>6: 6 is the length. The last element has the index length − 1.</li>
 <li>4: That is the index of the second to last element.</li>
 <li>9: 9 is the value of the last element. The question asks for its number, the index.</li>
 </ul>
@@ -190,14 +205,6 @@ note in, the old note comes out: a box always holds exactly one value.</li>
 <li>Explanation: feld[1] = 9 replaces the value in locker 1: [3, 9, 2, 6], still four elements.</li>
 <li>The app&#39;s hint: Does the array get a new locker, or does only what is in locker 1 change?</li>
 <li>Link: <a href="../?via=tutor#feld-laenger">../?via=tutor#feld-laenger</a></li>
-</ul>
-<h3>Exercise begriffe-feld</h3>
-<ul>
-<li>Task: Match each item about the array [3, 5, 2, 6] to the right answer. One answer is left over.</li>
-<li>Answer format: match each item on the left with one on the right</li>
-<li>Solution: the last element – the 6; index of the 3 – number 0; length – 4 elements; last index – number 3</li>
-<li>Explanation: The 3 is at the front, so it has index 0. The array has 4 elements, so the indices 0 to 3.</li>
-<li>Link: <a href="../?via=tutor#begriffe-feld">../?via=tutor#begriffe-feld</a></li>
 </ul>
 </main>
 </body>

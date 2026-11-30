@@ -14,7 +14,7 @@
     <meta name="robots" content="noindex" />
   </head>
   <body>
-    <p class="explainer-diff-banner" role="status"><strong>Changes view: preview of this version against the base</strong> (base 64a45c1) <button type="button" class="explainer-diff-toggle" data-off="View without marks" data-on="View with marks" hidden>View without marks</button></p>
+    <p class="explainer-diff-banner" role="status"><strong>Changes view: preview of this version against the base</strong> (base a7b2d4f) <button type="button" class="explainer-diff-toggle" data-off="View without marks" data-on="View with marks" hidden>View without marks</button></p>
 <aside class="explainer-diff-bar" aria-labelledby="diff-bar-title">
 <h2 id="diff-bar-title">Changes</h2>
 <div class="explainer-diff-counts" aria-label="Changes on this page"></div>
@@ -130,18 +130,18 @@ len(feld). So feld[len(feld)] is an error: the last locker is feld[len(feld) - 1
 </section>
 <section class="explainer-section">
 <h2 id="werkstatt">In the programming workshop</h2>
-<div class="explainer-block" data-block="werkstatt/1" data-block-id="a04542e2" data-block-type="text" data-block-order="8">
+<div class="explainer-block" data-block="werkstatt/1" data-block-id="b7324573" data-block-type="text" data-block-order="8">
 <div class="block-text"><p>In the programming workshop you write your program yourself. This is how you work on each task:</p>
 <ol>
 <li>Open the task with its link.</li>
-<li>Read the task. It tells you in steps what should be in the lockers at the end.</li>
+<li>Read the task. It tells you in steps what should be in the lockers or in a variable at the end.</li>
 <li>Write the program in the text box. Indent with 4 spaces.</li>
-<li>Press “Run”. The workshop tries your program on several puzzles, which are arrays of other lengths. All
+<li>Press “Run”. The workshop tries your program on several puzzles, which are arrays with other lengths and values. All
 of them have to say “solved”.</li>
 </ol>
 <p>The four tasks:</p>
 <ul>
-<li><a href="https://lernapps.net/coding/en/app/#feld-1" rel="noopener">Filling lockers</a>: locker i should hold i · 2.</li>
+<li><a href="https://lernapps.net/coding/en/app/#feld-1" rel="noopener">Filling lockers</a>: locker i should hold i times 2, in the program i * 2.</li>
 <li><a href="https://lernapps.net/coding/en/app/#feld-2" rel="noopener">The sum</a>: add up all the values in the variable summe.</li>
 <li><a href="https://lernapps.net/coding/en/app/#feld-3" rel="noopener">The largest</a>: remember the largest number in groesste.</li>
 <li><a href="https://lernapps.net/coding/en/app/#feld-4" rel="noopener">Swapping</a>: the first and the last locker swap their numbers.</li>
@@ -208,7 +208,7 @@ summe = <span class="hljs-number">0</span>
 <script type="application/json" class="explainer-exercise-data">{"kind":"question","lang":"en","question":{"id":"tauschen-ordnen","text":"The first and the last locker should swap their numbers. Put the lines in the right order.","explanation":"First you remember the number from locker 0, otherwise it is gone once you overwrite it. Then the last number moves to the front and merk to the back.","links":[],"hint":"What happens to the number from locker 0 if you put something else in first?","type":"ordering","items":["merk = feld[0]","feld[0] = feld[len(feld) - 1]","feld[len(feld) - 1] = merk"]},"rendered":{}}</script>
 </div>
 </div>
-<div class="explainer-block" data-block="uebung/3" data-block-id="37aad2f1" data-block-type="single-choice" data-block-order="11">
+<div class="explainer-block" data-block="uebung/3" data-block-id="f2d01efa" data-block-type="single-choice" data-block-order="11">
 <div class="explainer-exercise explainer-question" id="zu-weit">
 <p class="explainer-exercise-label">Exercise</p>
 <div class="question" id="frage-zu-weit" data-id="zu-weit" data-type="single-choice">
@@ -222,7 +222,7 @@ summe = <span class="hljs-number">0</span>
 <div class="question-feedback-row"><div class="question-feedback" role="status"></div></div>
 <div class="question-reveal" hidden>
 <ul class="question-infos">
-<li class="question-info question-info-right" data-option="0"><p class="question-info-head"><strong>The program reports an error.</strong> <span class="question-badge question-badge-right">right answer</span></p><p>len(feld) is 3. The indices only go from 0 to 2; there is no locker 3.</p></li>
+<li class="question-info question-info-right" data-option="0"><p class="question-info-head"><strong>The program reports an error.</strong> <span class="question-badge question-badge-right">right answer</span></p><p>len(feld) is 3. The indices only go from 0 to 2; there is no locker 3. Python reports IndexError.</p></li>
 <li class="question-info" data-option="1"><p class="question-info-head"><strong>It gives the 1.</strong></p><p>The 1 is feld[2], the last element. For that you write feld[len(feld) - 1].</p></li>
 <li class="question-info" data-option="2"><p class="question-info-head"><strong>It gives the 3.</strong></p><p>3 is the length, not an element. There is no 3 in the array.</p></li>
 </ul>
@@ -233,13 +233,13 @@ summe = <span class="hljs-number">0</span>
 </div>
 <details class="explainer-solution"><summary>Solution</summary>
 <ul class="question-infos">
-<li class="question-info question-info-right" data-option="0"><p class="question-info-head"><strong>The program reports an error.</strong> <span class="question-badge question-badge-right">right answer</span></p><p>len(feld) is 3. The indices only go from 0 to 2; there is no locker 3.</p></li>
+<li class="question-info question-info-right" data-option="0"><p class="question-info-head"><strong>The program reports an error.</strong> <span class="question-badge question-badge-right">right answer</span></p><p>len(feld) is 3. The indices only go from 0 to 2; there is no locker 3. Python reports IndexError.</p></li>
 <li class="question-info" data-option="1"><p class="question-info-head"><strong>It gives the 1.</strong></p><p>The 1 is feld[2], the last element. For that you write feld[len(feld) - 1].</p></li>
 <li class="question-info" data-option="2"><p class="question-info-head"><strong>It gives the 3.</strong></p><p>3 is the length, not an element. There is no 3 in the array.</p></li>
 </ul>
 <p class="question-explanation">An array of length 3 has the indices 0, 1 and 2. Reading feld[len(feld)] reaches one locker too far.</p>
 </details>
-<script type="application/json" class="explainer-exercise-data">{"kind":"question","lang":"en","question":{"id":"zu-weit","text":"The array is feld = [5, 8, 1]. What happens with feld[len(feld)]?","explanation":"An array of length 3 has the indices 0, 1 and 2. Reading feld[len(feld)] reaches one locker too far.","links":[],"type":"single-choice","options":[{"text":"The program reports an error.","correct":true,"info":"len(feld) is 3. The indices only go from 0 to 2; there is no locker 3."},{"text":"It gives the 1.","correct":false,"info":"The 1 is feld[2], the last element. For that you write feld[len(feld) - 1]."},{"text":"It gives the 3.","correct":false,"info":"3 is the length, not an element. There is no 3 in the array."}]},"rendered":{}}</script>
+<script type="application/json" class="explainer-exercise-data">{"kind":"question","lang":"en","question":{"id":"zu-weit","text":"The array is feld = [5, 8, 1]. What happens with feld[len(feld)]?","explanation":"An array of length 3 has the indices 0, 1 and 2. Reading feld[len(feld)] reaches one locker too far.","links":[],"type":"single-choice","options":[{"text":"The program reports an error.","correct":true,"info":"len(feld) is 3. The indices only go from 0 to 2; there is no locker 3. Python reports IndexError."},{"text":"It gives the 1.","correct":false,"info":"The 1 is feld[2], the last element. For that you write feld[len(feld) - 1]."},{"text":"It gives the 3.","correct":false,"info":"3 is the length, not an element. There is no 3 in the array."}]},"rendered":{}}</script>
 </div>
 </div>
 </section>
@@ -297,7 +297,7 @@ stands in a row, and the index takes you straight to the element.</p></div>
 <span class="explainer-feedback-local">Kept in this browser only</span>
 <button type="button" class="explainer-feedback-off">End</button>
 </div>
-<script type="application/json" class="explainer-feedback-data">{"storage":"informatik-datenstrukturen","app":"Networks and rows of data","root":"../../../en/","repository":"lernapps/informatik-datenstrukturen","revision":"64a45c1","page":{"title":"Going through every locker","order":7}}</script>
+<script type="application/json" class="explainer-feedback-data">{"storage":"informatik-datenstrukturen","app":"Networks and rows of data","root":"../../../en/","repository":"lernapps/informatik-datenstrukturen","revision":"a7b2d4f","page":{"title":"Going through every locker","order":7}}</script>
 </aside>
 </template>
 <footer class="page-footer"><p>An explainer on lernapps.net · <a href="https://lernapps.net/imprint/">Imprint</a> · <a href="https://lernapps.net/privacy/">Privacy</a></p></footer>

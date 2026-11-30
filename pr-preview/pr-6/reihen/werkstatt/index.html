@@ -14,7 +14,7 @@
     <meta name="robots" content="noindex" />
   </head>
   <body>
-    <p class="explainer-diff-banner" role="status"><strong>Änderungsansicht: Vorschau dieser Version gegen die Basis</strong> (Basis 64a45c1) <button type="button" class="explainer-diff-toggle" data-off="Ohne Markierung ansehen" data-on="Mit Markierung ansehen" hidden>Ohne Markierung ansehen</button></p>
+    <p class="explainer-diff-banner" role="status"><strong>Änderungsansicht: Vorschau dieser Version gegen die Basis</strong> (Basis a7b2d4f) <button type="button" class="explainer-diff-toggle" data-off="Ohne Markierung ansehen" data-on="Mit Markierung ansehen" hidden>Ohne Markierung ansehen</button></p>
 <aside class="explainer-diff-bar" aria-labelledby="diff-bar-title">
 <h2 id="diff-bar-title">Änderungen</h2>
 <div class="explainer-diff-counts" aria-label="Änderungen dieser Seite"></div>
@@ -130,18 +130,18 @@ es nicht. feld[len(feld)] ist darum ein Fehler: Das letzte Fach ist feld[len(fel
 </section>
 <section class="explainer-section">
 <h2 id="werkstatt">In der Programmierwerkstatt</h2>
-<div class="explainer-block" data-block="werkstatt/1" data-block-id="a04542e2" data-block-type="text" data-block-order="8">
+<div class="explainer-block" data-block="werkstatt/1" data-block-id="b7324573" data-block-type="text" data-block-order="8">
 <div class="block-text"><p>In der Programmierwerkstatt schreibst du dein Programm selbst. So gehst du bei jeder Aufgabe vor:</p>
 <ol>
 <li>Öffne die Aufgabe über ihren Link.</li>
-<li>Lies den Auftrag. Er sagt dir in Schritten, was am Ende in den Fächern liegen soll.</li>
+<li>Lies den Auftrag. Er sagt dir in Schritten, was am Ende in den Fächern oder in einer Variablen stehen soll.</li>
 <li>Schreib das Programm in das Textfeld. Eingerückt wird mit 4 Leerzeichen.</li>
 <li>Drück „Start“. Die Werkstatt probiert dein Programm an mehreren Rätseln aus, das sind Felder mit anderen
-Längen. Es muss bei allen „gelöst“ heißen.</li>
+Längen und Werten. Es muss bei allen „gelöst“ heißen.</li>
 </ol>
 <p>Die vier Aufgaben:</p>
 <ul>
-<li><a href="https://lernapps.net/coding/app/#feld-1" rel="noopener">Fächer füllen</a>: In Fach i soll i · 2 liegen.</li>
+<li><a href="https://lernapps.net/coding/app/#feld-1" rel="noopener">Fächer füllen</a>: In Fach i soll i mal 2 liegen, im Programm i * 2.</li>
 <li><a href="https://lernapps.net/coding/app/#feld-2" rel="noopener">Die Summe</a>: Zähl alle Werte in der Variablen summe zusammen.</li>
 <li><a href="https://lernapps.net/coding/app/#feld-3" rel="noopener">Das Größte</a>: Merk dir die größte Zahl in groesste.</li>
 <li><a href="https://lernapps.net/coding/app/#feld-4" rel="noopener">Tauschen</a>: Das erste und das letzte Fach tauschen ihre Zahlen.</li>
@@ -208,7 +208,7 @@ summe = <span class="hljs-number">0</span>
 <script type="application/json" class="explainer-exercise-data">{"kind":"question","lang":"de","question":{"id":"tauschen-ordnen","text":"Das erste und das letzte Fach sollen ihre Zahlen tauschen. Bring die Zeilen in die richtige Reihenfolge.","explanation":"Zuerst merkst du dir die Zahl aus Fach 0, sonst ist sie nach dem Überschreiben weg. Dann kommt die letzte Zahl nach vorn und merk nach hinten.","links":[],"hint":"Was passiert mit der Zahl aus Fach 0, wenn du zuerst etwas anderes hineinlegst?","type":"ordering","items":["merk = feld[0]","feld[0] = feld[len(feld) - 1]","feld[len(feld) - 1] = merk"]},"rendered":{}}</script>
 </div>
 </div>
-<div class="explainer-block" data-block="uebung/3" data-block-id="37aad2f1" data-block-type="single-choice" data-block-order="11">
+<div class="explainer-block" data-block="uebung/3" data-block-id="f2d01efa" data-block-type="single-choice" data-block-order="11">
 <div class="explainer-exercise explainer-question" id="zu-weit">
 <p class="explainer-exercise-label">Aufgabe</p>
 <div class="question" id="frage-zu-weit" data-id="zu-weit" data-type="single-choice">
@@ -222,7 +222,7 @@ summe = <span class="hljs-number">0</span>
 <div class="question-feedback-row"><div class="question-feedback" role="status"></div></div>
 <div class="question-reveal" hidden>
 <ul class="question-infos">
-<li class="question-info question-info-right" data-option="0"><p class="question-info-head"><strong>Das Programm meldet einen Fehler.</strong> <span class="question-badge question-badge-right">richtige Antwort</span></p><p>len(feld) ist 3. Die Indizes gehen nur von 0 bis 2, ein Fach 3 gibt es nicht.</p></li>
+<li class="question-info question-info-right" data-option="0"><p class="question-info-head"><strong>Das Programm meldet einen Fehler.</strong> <span class="question-badge question-badge-right">richtige Antwort</span></p><p>len(feld) ist 3. Die Indizes gehen nur von 0 bis 2, ein Fach 3 gibt es nicht. Python meldet IndexError.</p></li>
 <li class="question-info" data-option="1"><p class="question-info-head"><strong>Es liefert die 1.</strong></p><p>Die 1 ist feld[2], das letzte Element. Dafür schreibt man feld[len(feld) - 1].</p></li>
 <li class="question-info" data-option="2"><p class="question-info-head"><strong>Es liefert die 3.</strong></p><p>3 ist die Länge, kein Element. Im Feld steht keine 3.</p></li>
 </ul>
@@ -233,13 +233,13 @@ summe = <span class="hljs-number">0</span>
 </div>
 <details class="explainer-solution"><summary>Lösung</summary>
 <ul class="question-infos">
-<li class="question-info question-info-right" data-option="0"><p class="question-info-head"><strong>Das Programm meldet einen Fehler.</strong> <span class="question-badge question-badge-right">richtige Antwort</span></p><p>len(feld) ist 3. Die Indizes gehen nur von 0 bis 2, ein Fach 3 gibt es nicht.</p></li>
+<li class="question-info question-info-right" data-option="0"><p class="question-info-head"><strong>Das Programm meldet einen Fehler.</strong> <span class="question-badge question-badge-right">richtige Antwort</span></p><p>len(feld) ist 3. Die Indizes gehen nur von 0 bis 2, ein Fach 3 gibt es nicht. Python meldet IndexError.</p></li>
 <li class="question-info" data-option="1"><p class="question-info-head"><strong>Es liefert die 1.</strong></p><p>Die 1 ist feld[2], das letzte Element. Dafür schreibt man feld[len(feld) - 1].</p></li>
 <li class="question-info" data-option="2"><p class="question-info-head"><strong>Es liefert die 3.</strong></p><p>3 ist die Länge, kein Element. Im Feld steht keine 3.</p></li>
 </ul>
 <p class="question-explanation">Ein Feld der Länge 3 hat die Indizes 0, 1 und 2. Wer feld[len(feld)] liest, greift ein Fach zu weit.</p>
 </details>
-<script type="application/json" class="explainer-exercise-data">{"kind":"question","lang":"de","question":{"id":"zu-weit","text":"Das Feld ist feld = [5, 8, 1]. Was passiert bei feld[len(feld)]?","explanation":"Ein Feld der Länge 3 hat die Indizes 0, 1 und 2. Wer feld[len(feld)] liest, greift ein Fach zu weit.","links":[],"type":"single-choice","options":[{"text":"Das Programm meldet einen Fehler.","correct":true,"info":"len(feld) ist 3. Die Indizes gehen nur von 0 bis 2, ein Fach 3 gibt es nicht."},{"text":"Es liefert die 1.","correct":false,"info":"Die 1 ist feld[2], das letzte Element. Dafür schreibt man feld[len(feld) - 1]."},{"text":"Es liefert die 3.","correct":false,"info":"3 ist die Länge, kein Element. Im Feld steht keine 3."}]},"rendered":{}}</script>
+<script type="application/json" class="explainer-exercise-data">{"kind":"question","lang":"de","question":{"id":"zu-weit","text":"Das Feld ist feld = [5, 8, 1]. Was passiert bei feld[len(feld)]?","explanation":"Ein Feld der Länge 3 hat die Indizes 0, 1 und 2. Wer feld[len(feld)] liest, greift ein Fach zu weit.","links":[],"type":"single-choice","options":[{"text":"Das Programm meldet einen Fehler.","correct":true,"info":"len(feld) ist 3. Die Indizes gehen nur von 0 bis 2, ein Fach 3 gibt es nicht. Python meldet IndexError."},{"text":"Es liefert die 1.","correct":false,"info":"Die 1 ist feld[2], das letzte Element. Dafür schreibt man feld[len(feld) - 1]."},{"text":"Es liefert die 3.","correct":false,"info":"3 ist die Länge, kein Element. Im Feld steht keine 3."}]},"rendered":{}}</script>
 </div>
 </div>
 </section>
@@ -297,7 +297,7 @@ in einer Reihe, und der Index führt dich direkt zum Element.</p></div>
 <span class="explainer-feedback-local">Nur in diesem Browser gespeichert</span>
 <button type="button" class="explainer-feedback-off">Beenden</button>
 </div>
-<script type="application/json" class="explainer-feedback-data">{"storage":"informatik-datenstrukturen","app":"Netze und Reihen von Daten","root":"../../","repository":"lernapps/informatik-datenstrukturen","revision":"64a45c1","page":{"title":"Durch alle Fächer gehen","order":7}}</script>
+<script type="application/json" class="explainer-feedback-data">{"storage":"informatik-datenstrukturen","app":"Netze und Reihen von Daten","root":"../../","repository":"lernapps/informatik-datenstrukturen","revision":"a7b2d4f","page":{"title":"Durch alle Fächer gehen","order":7}}</script>
 </aside>
 </template>
 <footer class="page-footer"><p>Eine Erklär-App auf lernapps.net · <a href="https://lernapps.net/imprint/">Impressum</a> · <a href="https://lernapps.net/privacy/">Datenschutz</a></p></footer>

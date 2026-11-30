@@ -71,14 +71,14 @@ len(feld). So feld[len(feld)] is an error: the last locker is feld[len(feld) - 1
 <p>In the programming workshop you write your program yourself. This is how you work on each task:</p>
 <ol>
 <li>Open the task with its link.</li>
-<li>Read the task. It tells you in steps what should be in the lockers at the end.</li>
+<li>Read the task. It tells you in steps what should be in the lockers or in a variable at the end.</li>
 <li>Write the program in the text box. Indent with 4 spaces.</li>
-<li>Press “Run”. The workshop tries your program on several puzzles, which are arrays of other lengths. All
+<li>Press “Run”. The workshop tries your program on several puzzles, which are arrays with other lengths and values. All
 of them have to say “solved”.</li>
 </ol>
 <p>The four tasks:</p>
 <ul>
-<li><a href="https://lernapps.net/coding/en/app/#feld-1">Filling lockers</a>: locker i should hold i · 2.</li>
+<li><a href="https://lernapps.net/coding/en/app/#feld-1">Filling lockers</a>: locker i should hold i times 2, in the program i * 2.</li>
 <li><a href="https://lernapps.net/coding/en/app/#feld-2">The sum</a>: add up all the values in the variable summe.</li>
 <li><a href="https://lernapps.net/coding/en/app/#feld-3">The largest</a>: remember the largest number in groesste.</li>
 <li><a href="https://lernapps.net/coding/en/app/#feld-4">Swapping</a>: the first and the last locker swap their numbers.</li>
@@ -144,7 +144,7 @@ stands in a row, and the index takes you straight to the element.</p>
 <li>Task: The array is feld = [5, 8, 1]. What happens with feld[len(feld)]?</li>
 <li>Answer format: choose one answer</li>
 <li>Choices (✓ right, ✗ wrong, with the app&#39;s message):<ul>
-<li>✓ The program reports an error. – len(feld) is 3. The indices only go from 0 to 2; there is no locker 3.</li>
+<li>✓ The program reports an error. – len(feld) is 3. The indices only go from 0 to 2; there is no locker 3. Python reports IndexError.</li>
 <li>✗ It gives the 1. – The 1 is feld[2], the last element. For that you write feld[len(feld) - 1].</li>
 <li>✗ It gives the 3. – 3 is the length, not an element. There is no 3 in the array.</li>
 </ul>
