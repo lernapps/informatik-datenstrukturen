@@ -238,16 +238,30 @@ Auftraggeber ist der Orchestrator (lernapps/apps#509), seine Worte vom 2026-11-3
 
 ## Retrospective
 
-<!-- At the end of Commit. Facts, short, no names. Read by review and evals. -->
-
 ### Phases reached
 
-<!-- Last phase completed, checkpoints passed. E.g. "commit; confirmed, published". -->
+commit; Recherche, Plan, Musterseite und Veröffentlichen bestätigt; PR #6 gemergt (812dffc), Katalogeintrag beim
+Orchestrator.
 
 ### Creator turns after the plan
 
-<!-- Number of creator messages after the confirmation, topic of each. Target: at most 3. -->
+3: Ja zur Musterseite (mit Hinweis auf nummerierte Werkstatt-Schritte und app-templates 0.33.1), Nachricht zum Merge
+des Plan-PR, Ja zum Veröffentlichen.
 
 ### Where I had to guess
 
-<!-- Each gap in plan, skills, content guide, messages or answers, and your choice. "None" if none. -->
+- `wiederholung-feste-anzahl` in die Sammel-Wiederholung, obwohl die Karte nur `variable` verlangt (vom Orchestrator
+  bestätigt).
+- Die Welt „Feld“ in `coding` hat nur „Start“ mit Rätseln, kein „Prüfen“: die Schritte auf der Seite folgen der
+  Werkstatt, nicht der Vorgabe.
+- Feld-3 braucht `if`, das weder Karte noch Kapitel verlangen: ein erklärender Satz statt einer eigenen Wiederholung.
+
+### Lessons (für andere Sessions)
+
+- Den Fachprüfer schon im Plan nach Kernbegriffen fragen hat Runden gespart; trotzdem fand er „speichern“ zu dünn
+  geübt – Bausteinsätze mit zwei Verben (speichern und zugreifen) beide üben.
+- Der Lernende löst Werkstatt-Aufgaben am besten selbst (Chromium mit HTTPS_PROXY): so fiel auf, dass `print` und
+  `if` in der Werkstatt anders sind als auf der Seite.
+- Beispiele auf der Seite verraten leicht die nächste Übung (Bildunterschrift, Merke, Code-Kommentar): nach jedem
+  Text die folgende Übung gegenlesen.
+- Bei `lernapps update` blieb app-templates zurück; Version prüfen und von Hand heben.
