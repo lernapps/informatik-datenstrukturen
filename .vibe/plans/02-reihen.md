@@ -196,8 +196,8 @@ Auftraggeber ist der Orchestrator (lernapps/apps#509), seine Worte vom 2026-11-3
       `references/language-tasks.md` in the same folder. A component in the plan: also `references/components.md`.
 - [x] Decide whether the app needs `scope`, as "`scope`" in
       `.agents/skills/lernapps-explainer/references/structure.md` says. Write the choice under "Key decisions".
-- [ ] Musterseite reihen/feld (feld-array): Chat 9b, Schließfächer ab 0, Unplugged mit Schachteln, Feld/Element/Index/Länge, feld[i] lesen und schreiben, Fehlvorstellung ab 1, Übungen (generated, number, matching, true-false); kein Sub-Agent
-- [ ] Wiederholung reihen/das-brauchst-du (recap variable, wiederholung-feste-anzahl): Figuren der 9b, klasse-9b.svg mit Herkunft, Galerie Stand 3; kein Sub-Agent
+- [x] Musterseite reihen/feld (feld-array): Chat 9b, Schließfächer ab 0, Unplugged mit Schachteln, Feld/Element/Index/Länge, feld[i] lesen und schreiben, Fehlvorstellung ab 1, Übungen (generated, number, matching, true-false); kein Sub-Agent
+- [x] Wiederholung reihen/das-brauchst-du (recap variable, wiederholung-feste-anzahl): Figuren der 9b, klasse-9b.svg mit Herkunft, Galerie Stand 3; kein Sub-Agent
 - [ ] Seite reihen/werkstatt (feld-array): for i in range(len(feld)) erklären, feld-1 bis feld-4 erklärt und verlinkt (de/en), Code lesen, Tauschen ordnen, feld[len(feld)] als Fehler, Galerie Stand 4, Rückblick; kein Sub-Agent
 <!-- tasks: slices (3 added): one per competency, as written in Plan -->
 - [ ] **Checkpoint:** the pattern page, after the first slice. A slice in a pattern the app already has: show it to
