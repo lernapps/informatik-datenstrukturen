@@ -35,7 +35,7 @@ Kapitel 1 `netze` (`src/netze/`):
 Kapitel 2 `reihen` (`src/reihen/`, Klasse 9b):
 
 - Wiederholung `das-brauchst-du.yaml`: `recap: [informatik/variable, informatik/wiederholung-feste-anzahl]` –
-  Variable ist `requires` von `feld-array`; die Zählschleife braucht jede Werkstatt-Aufgabe. `variable` verlinkt auf
+  Variable ist `requires` von `feld-array`; mit der Zählschleife geht man durch alle Fächer (feld-1 bis feld-3). `variable` verlinkt auf
   `coding` `#variable-1`, bis #495 eine Seite dafür hat.
 - `feld-array` – „Ich kann gleichartige Daten in einem Feld (Array) speichern und über den Index auf einzelne Elemente
   zugreifen.“ Seiten `feld.yaml` (Schließfächer, Feld/Element/Index/Länge, `feld[i]`) und `werkstatt.yaml` (Zählschleife
@@ -84,7 +84,7 @@ Kapitel 2 `reihen` (`src/reihen/`, Klasse 9b):
 - Namen und Ortsnamen (Seeberg, Lindenplatz) bleiben in allen Sprachen gleich.
 - Kapitel 2: Feld (Array), Element, Index (Indizes), Länge; en array, element, index, length. „Python nennt das Feld
   eine Liste“ / "Python calls an array a list"; Variablenname `feld` bleibt im Code, im Englischen einmal erklärt.
-  Index ab 0, letzter Index Länge − 1; „Es gibt Sprachen, die bei 1 zählen“ ohne Namen; `feld[-1]` nicht erwähnen.
+  Index ab 0, letzter Index Länge − 1; „In Python beginnt er bei 0; es gibt Sprachen, die bei 1 zählen“ (Definition Index), ohne Namen; feste Länge steht in der Definition Feld; `feld[-1]` nicht erwähnen.
   Der Index ist „die Nummer des Fachs, die Hausnummer des Elements“.
 
 ## Exercise patterns
@@ -108,6 +108,7 @@ Kapitel 2 `reihen` (`src/reihen/`, Klasse 9b):
 
 - Code lesen (Kapitel 2): `code`-Block als `material`, `number` mit Fehlern (letztes Element vergessen, Indizes statt
   Werte addiert): `werkstatt#summe-lesen`, `werkstatt#wie-oft`, `das-brauchst-du#zahl-am-ende` (reihen).
+- Feld anlegen (speichern): `single-choice` mit Schreibweisen, `feld#feld-anlegen`.
 - `generated` aus Datensatz: `feld#wert-lesen` zieht aus `src/data/felder.yaml` (Feld als Text, i, stelle, wert,
   vorher, nachher); Fehler: ab 1 gezählt (`vorher`), ein Fach zu weit (`nachher`), Index statt Wert (`i`). Neue Datensätze
   per Skript prüfen: wert, vorher, nachher und i verschieden; der Index wechselt von Satz zu Satz.

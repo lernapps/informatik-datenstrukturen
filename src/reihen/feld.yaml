@@ -68,15 +68,15 @@ blocks:
           de: Feld (Array)
           en: array
         explanation:
-          de: Ein Feld speichert gleichartige Daten in einer Reihe, zum Beispiel nur Zahlen. Jeder Wert darin heißt Element.
-          en: An array stores data of the same kind in a row, for example only numbers. Each value in it is called an element.
+          de: Ein Feld speichert gleichartige Daten in einer Reihe, zum Beispiel nur Zahlen. Jeder Wert darin heißt Element. Seine Länge steht beim Anlegen fest.
+          en: An array stores data of the same kind in a row, for example only numbers. Each value in it is called an element. Its length is fixed when it is created.
       - type: definition
         term:
           de: Index
           en: index
         explanation:
-          de: Der Index ist die Nummer eines Elements im Feld, wie die Nummer eines Fachs. Er beginnt bei 0.
-          en: The index is the number of an element in the array, like the number of a locker. It starts at 0.
+          de: Der Index ist die Nummer eines Elements im Feld, wie die Nummer eines Fachs. In Python beginnt er bei 0; es gibt Sprachen, die bei 1 zählen.
+          en: The index is the number of an element in the array, like the number of a locker. In Python it starts at 0; some languages count from 1.
       - type: definition
         term:
           de: Länge
@@ -176,6 +176,30 @@ blocks:
         explanation:
           de: Die 5 ist der Wert im Fach mit dem Index 1.
           en: The 5 is the value in the locker with index 1.
+      - type: single-choice
+        id: feld-anlegen
+        text:
+          de: Welche Zeile speichert die Zahlen 3, 5, 2 und 6 als Feld?
+          en: Which line stores the numbers 3, 5, 2 and 6 as an array?
+        options:
+          - text: { de: "feld = [3, 5, 2, 6]", en: "feld = [3, 5, 2, 6]" }
+            correct: true
+            info:
+              de: Eckige Klammern, Werte mit Komma getrennt.
+              en: Square brackets, values separated by commas.
+          - text: { de: "feld = (3 5 2 6)", en: "feld = (3 5 2 6)" }
+            correct: false
+            info:
+              de: Ein Feld steht in eckigen Klammern, mit Kommas.
+              en: An array goes in square brackets, with commas.
+          - text: { de: "feld[4] = 3, 5, 2, 6", en: "feld[4] = 3, 5, 2, 6" }
+            correct: false
+            info:
+              de: feld[4] meint ein einzelnes Fach.
+              en: feld[4] means a single locker.
+        explanation:
+          de: "feld = [3, 5, 2, 6] legt ein Feld der Länge 4 an: feld[0] ist 3, feld[3] ist 6."
+          en: "feld = [3, 5, 2, 6] creates an array of length 4: feld[0] is 3, feld[3] is 6."
   - type: section
     id: unplugged
     title:
@@ -226,8 +250,8 @@ blocks:
               en: "You went one locker too far. That is feld[{{e.i}} + 1]."
           - value: "e.i"
             message:
-              de: "Das ist der Index selbst. Gefragt ist der Wert, der an dieser Stelle steht."
-              en: "That is the index itself. The question asks for the value at that place."
+              de: "Das ist der Index. Gefragt ist der Wert."
+              en: "That is the index. The question asks for the value."
         hint:
           de: "Zähle die Elemente ab 0: das erste hat den Index 0."
           en: "Count the elements from 0: the first one has index 0."
@@ -246,8 +270,8 @@ blocks:
         mistakes:
           - answer: 6
             message:
-              de: 6 ist die Länge des Feldes. Weil der Index bei 0 beginnt, hat das letzte Element den Index Länge − 1.
-              en: 6 is the length of the array. Because the index starts at 0, the last element has the index length − 1.
+              de: 6 ist die Länge. Das letzte Element hat den Index Länge − 1.
+              en: 6 is the length. The last element has the index length − 1.
           - answer: 4
             message:
               de: Das ist der Index des vorletzten Elements.
@@ -271,25 +295,6 @@ blocks:
         explanation:
           de: "feld[1] = 9 ersetzt den Wert im Fach 1: [3, 9, 2, 6], weiter vier Elemente."
           en: "feld[1] = 9 replaces the value in locker 1: [3, 9, 2, 6], still four elements."
-      - type: matching
-        id: begriffe-feld
-        text:
-          de: "Ordne jeder Angabe zum Feld [3, 5, 2, 6] die passende Antwort zu. Eine Antwort bleibt übrig."
-          en: "Match each item about the array [3, 5, 2, 6] to the right answer. One answer is left over."
-        pairs:
-          - left: { de: das letzte Element, en: the last element }
-            right: { de: die 6, en: the 6 }
-          - left: { de: Index der 3, en: index of the 3 }
-            right: { de: Nummer 0, en: number 0 }
-          - left: { de: Länge, en: length }
-            right: { de: "4 Elemente", en: "4 elements" }
-          - left: { de: letzter Index, en: last index }
-            right: { de: Nummer 3, en: number 3 }
-        distractors:
-          - { de: Nummer 4, en: number 4 }
-        explanation:
-          de: "Die 3 steht vorn, also hat sie den Index 0. Das Feld hat 4 Elemente, also die Indizes 0 bis 3."
-          en: "The 3 is at the front, so it has index 0. The array has 4 elements, so the indices 0 to 3."
       - type: text
         text:
           de: "Als Nächstes geht die 9b in die Programmierwerkstatt und lässt den Computer durch alle Fächer gehen."

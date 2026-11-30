@@ -45,7 +45,7 @@ blocks:
               Wertzuweisung Werte geben und diese Werte ändern. Üben kannst du das in der
               [Programmierwerkstatt](https://lernapps.net/coding/app/#variable-1).
             - **Zählschleife:** Ich kann mit einer Wiederholung mit fester Anzahl Anweisungen mehrmals ausführen lassen.
-              Du brauchst sie, weil jede Aufgabe der Werkstatt in diesem Kapitel mit einer Zählschleife läuft.
+              Du brauchst sie, weil du mit ihr durch alle Fächer eines Feldes gehst.
           en: |
             Jona, Selin, Mia, Tom, Ben, Ali and Lea are now 14 and in class 9b. Ms Berg is their class teacher and
             teaches computer science. In this chapter the class stores data in a row. For this you need two things from
@@ -55,7 +55,7 @@ blocks:
               and change these values. You can practise this in the
               [programming workshop](https://lernapps.net/coding/en/app/#variable-1).
             - **Count-controlled loop:** I can make instructions run several times with a loop that repeats a fixed
-              number of times. You need it because every workshop task in this chapter runs with such a loop.
+              number of times. You need it because it lets you go through every locker of an array.
   - type: section
     id: beispiel
     title:

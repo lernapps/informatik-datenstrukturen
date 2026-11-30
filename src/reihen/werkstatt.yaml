@@ -101,14 +101,14 @@ blocks:
             In der Programmierwerkstatt schreibst du dein Programm selbst. So gehst du bei jeder Aufgabe vor:
 
             1. Öffne die Aufgabe über ihren Link.
-            2. Lies den Auftrag. Er sagt dir in Schritten, was am Ende in den Fächern liegen soll.
+            2. Lies den Auftrag. Er sagt dir in Schritten, was am Ende in den Fächern oder in einer Variablen stehen soll.
             3. Schreib das Programm in das Textfeld. Eingerückt wird mit 4 Leerzeichen.
             4. Drück „Start“. Die Werkstatt probiert dein Programm an mehreren Rätseln aus, das sind Felder mit anderen
-               Längen. Es muss bei allen „gelöst“ heißen.
+               Längen und Werten. Es muss bei allen „gelöst“ heißen.
 
             Die vier Aufgaben:
 
-            - [Fächer füllen](https://lernapps.net/coding/app/#feld-1): In Fach i soll i · 2 liegen.
+            - [Fächer füllen](https://lernapps.net/coding/app/#feld-1): In Fach i soll i mal 2 liegen, im Programm i \* 2.
             - [Die Summe](https://lernapps.net/coding/app/#feld-2): Zähl alle Werte in der Variablen summe zusammen.
             - [Das Größte](https://lernapps.net/coding/app/#feld-3): Merk dir die größte Zahl in groesste.
             - [Tauschen](https://lernapps.net/coding/app/#feld-4): Das erste und das letzte Fach tauschen ihre Zahlen.
@@ -116,14 +116,14 @@ blocks:
             In the programming workshop you write your program yourself. This is how you work on each task:
 
             1. Open the task with its link.
-            2. Read the task. It tells you in steps what should be in the lockers at the end.
+            2. Read the task. It tells you in steps what should be in the lockers or in a variable at the end.
             3. Write the program in the text box. Indent with 4 spaces.
-            4. Press “Run”. The workshop tries your program on several puzzles, which are arrays of other lengths. All
+            4. Press “Run”. The workshop tries your program on several puzzles, which are arrays with other lengths and values. All
                of them have to say “solved”.
 
             The four tasks:
 
-            - [Filling lockers](https://lernapps.net/coding/en/app/#feld-1): locker i should hold i · 2.
+            - [Filling lockers](https://lernapps.net/coding/en/app/#feld-1): locker i should hold i times 2, in the program i \* 2.
             - [The sum](https://lernapps.net/coding/en/app/#feld-2): add up all the values in the variable summe.
             - [The largest](https://lernapps.net/coding/en/app/#feld-3): remember the largest number in groesste.
             - [Swapping](https://lernapps.net/coding/en/app/#feld-4): the first and the last locker swap their numbers.
@@ -189,8 +189,8 @@ blocks:
               en: The program reports an error.
             correct: true
             info:
-              de: len(feld) ist 3. Die Indizes gehen nur von 0 bis 2, ein Fach 3 gibt es nicht.
-              en: len(feld) is 3. The indices only go from 0 to 2; there is no locker 3.
+              de: len(feld) ist 3. Die Indizes gehen nur von 0 bis 2, ein Fach 3 gibt es nicht. Python meldet IndexError.
+              en: len(feld) is 3. The indices only go from 0 to 2; there is no locker 3. Python reports IndexError.
           - text:
               de: Es liefert die 1.
               en: It gives the 1.
