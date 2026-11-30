@@ -17,4 +17,4 @@ intro:
     computer. For ages 12 to 14. A second chapter about data in a row will follow later.
 languages: [de, en]
 tasks: { start: first }
-chapters: [netze]
+chapters: [netze, reihen]
