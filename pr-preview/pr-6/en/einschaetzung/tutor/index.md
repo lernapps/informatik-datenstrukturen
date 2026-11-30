@@ -69,7 +69,7 @@ If the address of this page names `bedarf=`, each section it names holds, severa
 - A11: exercise wert-lesen of the page “Lockers with numbers”
 - A12: exercise wert-lesen of the page “Lockers with numbers”
 - A13: exercise letzter-index of the page “Lockers with numbers” (always the same task, on its page too: right may be remembered)
-- A14: exercise index-von-5 of the page “Lockers with numbers” (always the same task, on its page too: right may be remembered)
+- A14: exercise index-von-6 of the page “Lockers with numbers” (always the same task, on its page too: right may be remembered)
 - A15: exercise summe-lesen of the page “Going through every locker” (always the same task, on its page too: right may be remembered)
 - A16: exercise wie-oft of the page “Going through every locker” (always the same task, on its page too: right may be remembered)
 - A17: exercise tauschen-ordnen of the page “Going through every locker” (always the same task, on its page too: right may be remembered)

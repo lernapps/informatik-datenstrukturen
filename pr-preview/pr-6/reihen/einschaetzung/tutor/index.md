@@ -59,7 +59,7 @@ Nennt die Adresse dieser Seite `bedarf=`, gilt jeder Abschnitt, den sie nennt, m
 - A1: Aufgabe wert-lesen der Seite „Fächer mit Nummern“
 - A2: Aufgabe wert-lesen der Seite „Fächer mit Nummern“
 - A3: Aufgabe letzter-index der Seite „Fächer mit Nummern“ (immer dieselbe Aufgabe, auch auf der Seite: richtig kann gemerkt sein)
-- A4: Aufgabe index-von-5 der Seite „Fächer mit Nummern“ (immer dieselbe Aufgabe, auch auf der Seite: richtig kann gemerkt sein)
+- A4: Aufgabe index-von-6 der Seite „Fächer mit Nummern“ (immer dieselbe Aufgabe, auch auf der Seite: richtig kann gemerkt sein)
 - A5: Aufgabe summe-lesen der Seite „Durch alle Fächer gehen“ (immer dieselbe Aufgabe, auch auf der Seite: richtig kann gemerkt sein)
 - A6: Aufgabe wie-oft der Seite „Durch alle Fächer gehen“ (immer dieselbe Aufgabe, auch auf der Seite: richtig kann gemerkt sein)
 - A7: Aufgabe tauschen-ordnen der Seite „Durch alle Fächer gehen“ (immer dieselbe Aufgabe, auch auf der Seite: richtig kann gemerkt sein)

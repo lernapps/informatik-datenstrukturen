@@ -56,14 +56,14 @@ counts.
 
 ### Array, element, index
 
-One structure is still missing from the gallery: data that stands in a row. On this page you will learn how
-a computer stores it in an **array**, and how you find each element by its number.
+On this page you will learn how a computer stores numbers like these in an **array**, and how you find each
+element by its number.
 
 - **array**: An array stores data of the same kind in a row, for example only numbers. Each value in it is called an element. Its length is fixed when it is created.
 
 - **index**: The index is the number of an element in the array, like the number of a locker. In Python it starts at 0; some languages count from 1.
 
-- **length**: The length of an array is the number of its elements. Ms Berg's array has the length 4.
+- **length of an array**: The length of an array is the number of its elements. Four lockers are an array of length 4.
 
 Picture: Four lockers side by side. Above the doors are the numbers 0, 1, 2 and 3. Inside the lockers are notes with the numbers 3, 5, 2 and 6. Caption: Ms Berg's lockers the next day. The marks 1 to 3 show the parts of an array; the bracket at the bottom spans the whole row. Labels: 1 index: the number of a locker, 2 element: the value in a locker, 3 array: the whole row of lockers
 
@@ -87,7 +87,7 @@ x = feld[1]
 feld[1] = 9
 ```
 
-- Exercise `index-von-5` (below)
+- Exercise `index-von-6` (below)
 
 - Exercise `feld-anlegen` (below)
 
@@ -109,7 +109,7 @@ Build an array in class, without a computer. You need five boxes, notes and a pe
 
 - Exercise `feld-laenger` (below)
 
-Next, class 9b goes to the programming workshop and has the computer go through all the lockers.
+Next, class 9b goes to the coding workshop and has the computer go through all the lockers.
 
 ### Exercise viertes-fach
 
@@ -121,17 +121,17 @@ Next, class 9b goes to the programming workshop and has the computer go through 
   - 4: That is counting from 1. Here the first locker has the number 0.
 - Link: [../?via=tutor#viertes-fach](../?via=tutor#viertes-fach)
 
-### Exercise index-von-5
+### Exercise index-von-6
 
-- Task: The array is feld = [3, 5, 2, 6]. What index does the 5 have?
+- Task: The array is feld = [3, 5, 2, 6]. What index does the 6 have?
 - Answer format: choose one answer
 - Choices (✓ right, ✗ wrong, with the app's message):
-  - ✓ 1 – Second place, counting from 0: index 1.
-  - ✗ 5 – 5 is the value. The index is the number of the locker the 5 is in.
-  - ✗ 2 – The 5 is the second element if you count from 1. The index counts from 0.
-- Solution: 1
-- Explanation: The 5 is the value in the locker with index 1.
-- Link: [../?via=tutor#index-von-5](../?via=tutor#index-von-5)
+  - ✓ 3 – Fourth place, counting from 0: index 3.
+  - ✗ 6 – 6 is the value. The index is the number of the locker the 6 is in.
+  - ✗ 4 – The 6 is the fourth element if you count from 1. The index counts from 0.
+- Solution: 3
+- Explanation: The 6 is the value in the locker with index 3.
+- Link: [../?via=tutor#index-von-6](../?via=tutor#index-von-6)
 
 ### Exercise feld-anlegen
 
@@ -194,9 +194,9 @@ No. | e.feld | e.i | e.stelle | Solution | F1 | F2 | F3
 
 ### Exercise feld-laenger
 
-- Task: The array is feld = [3, 5, 2, 6]. After feld[1] = 9, the array has five elements.
+- Task: The array is feld = [8, 1, 4]. After feld[0] = 7, the array is [7, 8, 1, 4].
 - Answer format: choose “true” or “false”
 - Solution: The statement is false.
-- Explanation: feld[1] = 9 replaces the value in locker 1: [3, 9, 2, 6], still four elements.
-- The app's hint: Does the array get a new locker, or does only what is in locker 1 change?
+- Explanation: feld[0] = 7 replaces the value in locker 0: [7, 1, 4], still three elements.
+- The app's hint: Does the array get a new locker, or does only what is in locker 0 change?
 - Link: [../?via=tutor#feld-laenger](../?via=tutor#feld-laenger)

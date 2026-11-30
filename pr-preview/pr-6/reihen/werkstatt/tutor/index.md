@@ -49,28 +49,28 @@ Ein Feld mit einer Zählschleife durchlaufen: len(feld) und for i in range(len(f
 
 **Selin:** Woher weiß das Programm, wie viele Fächer es gibt?
 
-**Frau Berg:** Es fragt nach der Länge des Feldes.
+**Frau Berg:** Es fragt nach der Länge des Feldes. Probieren wir es mit einem Feld aus fünf Fächern.
 
-len(feld) ist die Länge des Feldes. Die Schleife lässt i nacheinander die Werte 0, 1, 2 … bis Länge − 1 annehmen, also genau alle Indizes. print zeigt den Wert an.:
+Ein Programm, das in jedes Fach eins mehr legt. len(feld) ist die Länge des Feldes.:
 
 ```python
 feld = [4, 9, 2, 7, 5]
 for i in range(len(feld)):
-    print(feld[i])
+    feld[i] = feld[i] + 1
 ```
 
 - Aufgabe `wie-oft` (unten)
 
 ### Die Schleife über ein Feld
 
-Auf der Seite davor hast du einzelne Elemente mit feld[i] gelesen. Auf dieser Seite gehst du mit einer
-Zählschleife durch **alle** Elemente. Das klappt für jede Länge, weil die Schleife len(feld) benutzt statt
-einer festen Zahl.
+Auf der Seite davor hast du mit feld[i] auf ein einzelnes Element zugegriffen. Auf dieser Seite gehst du mit
+einer Zählschleife durch **alle** Elemente. for i in range(len(feld)) lässt i nacheinander die Werte 0, 1, 2 …
+bis Länge − 1 annehmen, also genau alle Indizes. Das klappt für jede Länge, weil die Schleife len(feld)
+benutzt statt einer festen Zahl.
 
 **Merke: Merke**
 
-for i in range(len(feld)) geht durch die Indizes 0 bis Länge − 1. Ein Fach mit dem Index len(feld) gibt
-es nicht. feld[len(feld)] ist darum ein Fehler: Das letzte Fach ist feld[len(feld) - 1].
+Ein Fach mit dem Index len(feld) gibt es nicht. Das letzte Fach ist feld[len(feld) - 1].
 
 ### In der Programmierwerkstatt
 
@@ -78,16 +78,17 @@ In der Programmierwerkstatt schreibst du dein Programm selbst. So gehst du bei j
 
 1. Öffne die Aufgabe über ihren Link.
 2. Lies den Auftrag. Er sagt dir in Schritten, was am Ende in den Fächern oder in einer Variablen stehen soll.
-3. Schreib das Programm in das Textfeld. Eingerückt wird mit 4 Leerzeichen.
+3. Schreib das Programm in das Textfeld. Eingerückte Zeilen gehören zur Schleife; nach Enter rückt die Werkstatt
+   selbst ein.
 4. Drück „Start“. Die Werkstatt probiert dein Programm an mehreren Rätseln aus, das sind Felder mit anderen
    Längen und Werten. Es muss bei allen „gelöst“ heißen.
 
 Die vier Aufgaben:
 
 - [Fächer füllen](https://lernapps.net/coding/app/#feld-1): In Fach i soll i mal 2 liegen, im Programm i \* 2.
-- [Die Summe](https://lernapps.net/coding/app/#feld-2): Zähl alle Werte in der Variablen summe zusammen.
-- [Das Größte](https://lernapps.net/coding/app/#feld-3): Merk dir die größte Zahl in groesste.
-- [Tauschen](https://lernapps.net/coding/app/#feld-4): Das erste und das letzte Fach tauschen ihre Zahlen.
+- [Die Summe](https://lernapps.net/coding/app/#feld-2): Zähl alle Werte in der Variablen summe zusammen (Summe).
+- [Das Größte](https://lernapps.net/coding/app/#feld-3): Merk dir die größte Zahl in der Variablen groesste. Mit if feld[i] > groesste: prüfst du, ob ein Fach eine größere Zahl hat.
+- [Tauschen](https://lernapps.net/coding/app/#feld-4): Das erste und das letzte Fach tauschen ihre Zahlen; die Variable merk merkt sich eine Zahl.
 
 ### Übung
 

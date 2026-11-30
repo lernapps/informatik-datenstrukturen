@@ -56,14 +56,14 @@ Computer zählt.
 
 ### Feld, Element, Index
 
-In der Galerie fehlt noch eine Struktur: Daten, die in einer Reihe stehen. Auf dieser Seite lernst du, wie
-ein Computer sie in einem **Feld** speichert und wie du jedes Element über seine Nummer findest.
+Auf dieser Seite lernst du, wie ein Computer solche Zahlen in einem **Feld** speichert und wie du jedes
+Element über seine Nummer findest.
 
 - **Feld (Array)**: Ein Feld speichert gleichartige Daten in einer Reihe, zum Beispiel nur Zahlen. Jeder Wert darin heißt Element. Seine Länge steht beim Anlegen fest.
 
 - **Index**: Der Index ist die Nummer eines Elements im Feld, wie die Nummer eines Fachs. In Python beginnt er bei 0; es gibt Sprachen, die bei 1 zählen.
 
-- **Länge**: Die Länge eines Feldes ist die Anzahl seiner Elemente. Frau Bergs Feld hat die Länge 4.
+- **Länge eines Feldes**: Die Länge eines Feldes ist die Anzahl seiner Elemente. Vier Fächer sind ein Feld der Länge 4.
 
 Bild: Vier Schließfächer nebeneinander. Über den Türen stehen die Nummern 0, 1, 2 und 3. In den Fächern liegen Zettel mit den Zahlen 3, 5, 2 und 6. Bildunterschrift: Frau Bergs Fächer am nächsten Tag. Die Marken 1 bis 3 zeigen die Teile eines Feldes; die Klammer unten fasst die ganze Reihe. Beschriftungen: 1 Index: die Nummer eines Fachs, 2 Element: der Wert in einem Fach, 3 Feld: die ganze Reihe der Fächer
 
@@ -87,7 +87,7 @@ x = feld[1]
 feld[1] = 9
 ```
 
-- Aufgabe `index-von-5` (unten)
+- Aufgabe `index-von-6` (unten)
 
 - Aufgabe `feld-anlegen` (unten)
 
@@ -121,17 +121,17 @@ Als Nächstes geht die 9b in die Programmierwerkstatt und lässt den Computer du
   - 4: So zählst du ab 1. Hier hat das erste Fach die Nummer 0.
 - Link: [../?via=tutor#viertes-fach](../?via=tutor#viertes-fach)
 
-### Aufgabe index-von-5
+### Aufgabe index-von-6
 
-- Aufgabe: Das Feld ist feld = [3, 5, 2, 6]. Welchen Index hat die 5?
+- Aufgabe: Das Feld ist feld = [3, 5, 2, 6]. Welchen Index hat die 6?
 - Antwortformat: eine Antwort wählen
 - Antworten zur Wahl (✓ richtig, ✗ falsch, mit der Meldung der App):
-  - ✓ 1 – Zweite Stelle, ab 0 gezählt: Index 1.
-  - ✗ 5 – 5 ist der Wert. Der Index ist die Nummer des Fachs, in dem die 5 liegt.
-  - ✗ 2 – Die 5 ist das zweite Element, wenn man ab 1 zählt. Der Index zählt ab 0.
-- Lösung: 1
-- Erklärung: Die 5 ist der Wert im Fach mit dem Index 1.
-- Link: [../?via=tutor#index-von-5](../?via=tutor#index-von-5)
+  - ✓ 3 – Vierte Stelle, ab 0 gezählt: Index 3.
+  - ✗ 6 – 6 ist der Wert. Der Index ist die Nummer des Fachs, in dem die 6 liegt.
+  - ✗ 4 – Die 6 ist das vierte Element, wenn man ab 1 zählt. Der Index zählt ab 0.
+- Lösung: 3
+- Erklärung: Die 6 ist der Wert im Fach mit dem Index 3.
+- Link: [../?via=tutor#index-von-6](../?via=tutor#index-von-6)
 
 ### Aufgabe feld-anlegen
 
@@ -194,9 +194,9 @@ Nr. | e.feld | e.i | e.stelle | Lösung | F1 | F2 | F3
 
 ### Aufgabe feld-laenger
 
-- Aufgabe: Das Feld ist feld = [3, 5, 2, 6]. Nach feld[1] = 9 hat das Feld fünf Elemente.
+- Aufgabe: Das Feld ist feld = [8, 1, 4]. Nach feld[0] = 7 ist das Feld [7, 8, 1, 4].
 - Antwortformat: „Stimmt“ oder „Stimmt nicht“ wählen
 - Lösung: Die Aussage stimmt nicht.
-- Erklärung: feld[1] = 9 ersetzt den Wert im Fach 1: [3, 9, 2, 6], weiter vier Elemente.
-- Tipp der App: Bekommt das Feld ein neues Fach, oder ändert sich nur, was in Fach 1 liegt?
+- Erklärung: feld[0] = 7 ersetzt den Wert im Fach 0: [7, 1, 4], weiter drei Elemente.
+- Tipp der App: Bekommt das Feld ein neues Fach, oder ändert sich nur, was in Fach 0 liegt?
 - Link: [../?via=tutor#feld-laenger](../?via=tutor#feld-laenger)

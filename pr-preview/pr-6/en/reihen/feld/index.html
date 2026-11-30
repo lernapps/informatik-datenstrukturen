@@ -14,7 +14,7 @@
     <meta name="robots" content="noindex" />
   </head>
   <body>
-    <p class="explainer-diff-banner" role="status"><strong>Changes view: preview of this version against the base</strong> (base a7b2d4f) <button type="button" class="explainer-diff-toggle" data-off="View without marks" data-on="View with marks" hidden>View without marks</button></p>
+    <p class="explainer-diff-banner" role="status"><strong>Changes view: preview of this version against the base</strong> (base 1ea915a) <button type="button" class="explainer-diff-toggle" data-off="View without marks" data-on="View with marks" hidden>View without marks</button></p>
 <aside class="explainer-diff-bar" aria-labelledby="diff-bar-title">
 <h2 id="diff-bar-title">Changes</h2>
 <div class="explainer-diff-counts" aria-label="Changes on this page"></div>
@@ -63,7 +63,7 @@
 </details>
 <p class="explainer-tutor-bar" hidden><button type="button" class="explainer-tutor-go"></button></p>
 <p class="explainer-tutor-status" role="status" aria-live="polite"></p>
-<script type="application/json" class="explainer-tutor-prompt">{"start":"Load ⟦base⟧reihen/feld/tutor/⟦query⟧ and be my tutor.","base":"⟦base⟧","query":"⟦query⟧","root":"../../../en/","storage":"informatik-datenstrukturen","page":{"id":"feld","title":"Lockers with numbers","exercises":[{"id":"viertes-fach","section":"einstieg","numbered":false},{"id":"index-von-5","section":"beispiel","numbered":false},{"id":"feld-anlegen","section":"beispiel","numbered":false},{"id":"wert-lesen","section":"uebung","numbered":true},{"id":"letzter-index","section":"uebung","numbered":false},{"id":"feld-laenger","section":"uebung","numbered":false}],"sections":["einstieg","idee","beispiel","unplugged","uebung"]},"tutor":"reihen/feld/tutor/","markdown":"reihen/feld/tutor/index.md","ways":[{"name":"Claude","url":"https://claude.ai/new?q={prompt}"},{"name":"ChatGPT","url":"https://chatgpt.com/?q={prompt}"},{"name":"Mistral Vibe","url":"https://chat.mistral.ai/chat?q={prompt}","paste":true}],"placeholder":"I need help with a learning unit. I will tell you in a moment what it is about.","go":"Learn with {name}","done":"✓ Copied – now paste it into {name}","copy":"Copy the text","copied":"The prompt is copied. Paste it into the chat of your AI assistant.","failed":"Copying did not work. Try again."}</script>
+<script type="application/json" class="explainer-tutor-prompt">{"start":"Load ⟦base⟧reihen/feld/tutor/⟦query⟧ and be my tutor.","base":"⟦base⟧","query":"⟦query⟧","root":"../../../en/","storage":"informatik-datenstrukturen","page":{"id":"feld","title":"Lockers with numbers","exercises":[{"id":"viertes-fach","section":"einstieg","numbered":false},{"id":"index-von-6","section":"beispiel","numbered":false},{"id":"feld-anlegen","section":"beispiel","numbered":false},{"id":"wert-lesen","section":"uebung","numbered":true},{"id":"letzter-index","section":"uebung","numbered":false},{"id":"feld-laenger","section":"uebung","numbered":false}],"sections":["einstieg","idee","beispiel","unplugged","uebung"]},"tutor":"reihen/feld/tutor/","markdown":"reihen/feld/tutor/index.md","ways":[{"name":"Claude","url":"https://claude.ai/new?q={prompt}"},{"name":"ChatGPT","url":"https://chatgpt.com/?q={prompt}"},{"name":"Mistral Vibe","url":"https://chat.mistral.ai/chat?q={prompt}","paste":true}],"placeholder":"I need help with a learning unit. I will tell you in a moment what it is about.","go":"Learn with {name}","done":"✓ Copied – now paste it into {name}","copy":"Copy the text","copied":"The prompt is copied. Paste it into the chat of your AI assistant.","failed":"Copying did not work. Try again."}</script>
 </div>
 </div>
 <div class="explainer-diff-page-note" data-diff="added"><span class="explainer-diff-chip" data-diff="added">New page</span></div>
@@ -108,9 +108,9 @@ counts.</p>
 </section>
 <section class="explainer-section">
 <h2 id="idee">Array, element, index</h2>
-<div class="explainer-block" data-block="idee/1" data-block-id="54bd090e" data-block-type="text" data-block-order="4">
-<div class="block-text"><p>One structure is still missing from the gallery: data that stands in a row. On this page you will learn how
-a computer stores it in an <strong>array</strong>, and how you find each element by its number.</p></div>
+<div class="explainer-block" data-block="idee/1" data-block-id="0ae67dff" data-block-type="text" data-block-order="4">
+<div class="block-text"><p>On this page you will learn how a computer stores numbers like these in an <strong>array</strong>, and how you find each
+element by its number.</p></div>
 </div>
 <div class="explainer-block" data-block="idee/2" data-block-id="e13c735f" data-block-type="definition" data-block-order="5">
 <dl class="explainer-definition"><dt><dfn id="begriff-feld-array"><a href="../../../en/glossar/#feld-array">array</a></dfn></dt><dd><p>An array stores data of the same kind in a row, for example only numbers. Each value in it is called an element. Its length is fixed when it is created.</p></dd></dl>
@@ -118,11 +118,11 @@ a computer stores it in an <strong>array</strong>, and how you find each element
 <div class="explainer-block" data-block="idee/3" data-block-id="fcfcee78" data-block-type="definition" data-block-order="6">
 <dl class="explainer-definition"><dt><dfn id="begriff-index"><a href="../../../en/glossar/#index">index</a></dfn></dt><dd><p>The index is the number of an element in the array, like the number of a locker. In Python it starts at 0; some languages count from 1.</p></dd></dl>
 </div>
-<div class="explainer-block" data-block="idee/4" data-block-id="cc8ee75e" data-block-type="definition" data-block-order="7">
-<dl class="explainer-definition"><dt><dfn id="begriff-laenge"><a href="../../../en/glossar/#laenge">length</a></dfn></dt><dd><p>The length of an array is the number of its elements. Ms Berg&#39;s array has the length 4.</p></dd></dl>
+<div class="explainer-block" data-block="idee/4" data-block-id="8cb57eac" data-block-type="definition" data-block-order="7">
+<dl class="explainer-definition"><dt><dfn id="begriff-laenge-eines-feldes"><a href="../../../en/glossar/#laenge-eines-feldes">length of an array</a></dfn></dt><dd><p>The length of an array is the number of its elements. Four lockers are an array of length 4.</p></dd></dl>
 </div>
-<div class="explainer-block" data-block="idee/5" data-block-id="7561071e" data-block-type="labelled-figure" data-block-order="8">
-<figure class="block-figure block-labelled"><div class="block-labelled-image block-labelled-fill"><img src="../../../images/schliessfaecher.svg" alt="Four lockers side by side. Above the doors are the numbers 0, 1, 2 and 3. Inside the lockers are notes with the numbers 3, 5, 2 and 6." loading="lazy" decoding="async"><span class="block-marker" style="left: 45%; top: 9%" aria-hidden="true">1</span><span class="block-marker" style="left: 68%; top: 66%" aria-hidden="true">2</span><span class="block-marker" style="left: 50%; top: 90%" aria-hidden="true">3</span><span class="block-credit" tabindex="0" role="img" data-info="Source: own drawing, Oliver Jägle. Licence: CC-BY-4.0." aria-label="Source: own drawing, Oliver Jägle. Licence: CC-BY-4.0.">© CC-BY-4.0</span></div><ol class="block-legend"><li>index: the number of a locker</li><li>element: the value in a locker</li><li>array: the whole row of lockers</li></ol><figcaption><p>Ms Berg&#39;s lockers the next day. The marks 1 to 3 show the parts of an array; the bracket at the bottom spans the whole row.</p></figcaption></figure>
+<div class="explainer-block" data-block="idee/5" data-block-id="f2d7a77e" data-block-type="labelled-figure" data-block-order="8">
+<figure class="block-figure block-labelled"><div class="block-labelled-image block-labelled-fill"><img src="../../../images/schliessfaecher.svg" alt="Four lockers side by side. Above the doors are the numbers 0, 1, 2 and 3. Inside the lockers are notes with the numbers 3, 5, 2 and 6." loading="lazy" decoding="async"><span class="block-marker" style="left: 5%; top: 9%" aria-hidden="true">1</span><span class="block-marker" style="left: 23%; top: 31%" aria-hidden="true">2</span><span class="block-marker" style="left: 50%; top: 90%" aria-hidden="true">3</span><span class="block-credit" tabindex="0" role="img" data-info="Source: own drawing, Oliver Jägle. Licence: CC-BY-4.0." aria-label="Source: own drawing, Oliver Jägle. Licence: CC-BY-4.0.">© CC-BY-4.0</span></div><ol class="block-legend"><li>index: the number of a locker</li><li>element: the value in a locker</li><li>array: the whole row of lockers</li></ol><figcaption><p>Ms Berg&#39;s lockers the next day. The marks 1 to 3 show the parts of an array; the bracket at the bottom spans the whole row.</p></figcaption></figure>
 </div>
 <div class="explainer-block" data-block="idee/6" data-block-id="f21aa0a3" data-block-type="note" data-block-order="9">
 <div class="explainer-box explainer-note">
@@ -148,38 +148,38 @@ x = feld[<span class="hljs-number">1</span>]
 feld[<span class="hljs-number">1</span>] = <span class="hljs-number">9</span>
 </code></pre><figcaption>Ms Berg's lockers as an array in square brackets. x = feld[1] reads the element with index 1, so x is 5 afterwards. feld[1] = 9 puts the 9 in; after that the array is [3, 9, 2, 6].</figcaption></figure>
 </div>
-<div class="explainer-block" data-block="beispiel/3" data-block-id="6d5ef406" data-block-type="single-choice" data-block-order="13">
-<div class="explainer-exercise explainer-question" id="index-von-5">
+<div class="explainer-block" data-block="beispiel/3" data-block-id="5edf7746" data-block-type="single-choice" data-block-order="13">
+<div class="explainer-exercise explainer-question" id="index-von-6">
 <p class="explainer-exercise-label">Exercise</p>
-<div class="question" id="frage-index-von-5" data-id="index-von-5" data-type="single-choice">
+<div class="question" id="frage-index-von-6" data-id="index-von-6" data-type="single-choice">
 <form class="question-form" novalidate>
 <fieldset>
-<legend class="question-text">The array is feld = [3, 5, 2, 6]. What index does the 5 have?</legend>
-<label class="question-option"><input type="radio" name="frage-index-von-5" value="0"> <span>1</span></label>
-<label class="question-option"><input type="radio" name="frage-index-von-5" value="1"> <span>5</span></label>
-<label class="question-option"><input type="radio" name="frage-index-von-5" value="2"> <span>2</span></label>
+<legend class="question-text">The array is feld = [3, 5, 2, 6]. What index does the 6 have?</legend>
+<label class="question-option"><input type="radio" name="frage-index-von-6" value="0"> <span>3</span></label>
+<label class="question-option"><input type="radio" name="frage-index-von-6" value="1"> <span>6</span></label>
+<label class="question-option"><input type="radio" name="frage-index-von-6" value="2"> <span>4</span></label>
 </fieldset>
 <div class="question-feedback-row"><div class="question-feedback" role="status"></div></div>
 <div class="question-reveal" hidden>
 <ul class="question-infos">
-<li class="question-info question-info-right" data-option="0"><p class="question-info-head"><strong>1</strong> <span class="question-badge question-badge-right">right answer</span></p><p>Second place, counting from 0: index 1.</p></li>
-<li class="question-info" data-option="1"><p class="question-info-head"><strong>5</strong></p><p>5 is the value. The index is the number of the locker the 5 is in.</p></li>
-<li class="question-info" data-option="2"><p class="question-info-head"><strong>2</strong></p><p>The 5 is the second element if you count from 1. The index counts from 0.</p></li>
+<li class="question-info question-info-right" data-option="0"><p class="question-info-head"><strong>3</strong> <span class="question-badge question-badge-right">right answer</span></p><p>Fourth place, counting from 0: index 3.</p></li>
+<li class="question-info" data-option="1"><p class="question-info-head"><strong>6</strong></p><p>6 is the value. The index is the number of the locker the 6 is in.</p></li>
+<li class="question-info" data-option="2"><p class="question-info-head"><strong>4</strong></p><p>The 6 is the fourth element if you count from 1. The index counts from 0.</p></li>
 </ul>
-<p class="question-explanation">The 5 is the value in the locker with index 1.</p>
+<p class="question-explanation">The 6 is the value in the locker with index 3.</p>
 </div>
 <p class="question-actions" hidden><button type="submit" class="question-check">Check</button></p>
 </form>
 </div>
 <details class="explainer-solution"><summary>Solution</summary>
 <ul class="question-infos">
-<li class="question-info question-info-right" data-option="0"><p class="question-info-head"><strong>1</strong> <span class="question-badge question-badge-right">right answer</span></p><p>Second place, counting from 0: index 1.</p></li>
-<li class="question-info" data-option="1"><p class="question-info-head"><strong>5</strong></p><p>5 is the value. The index is the number of the locker the 5 is in.</p></li>
-<li class="question-info" data-option="2"><p class="question-info-head"><strong>2</strong></p><p>The 5 is the second element if you count from 1. The index counts from 0.</p></li>
+<li class="question-info question-info-right" data-option="0"><p class="question-info-head"><strong>3</strong> <span class="question-badge question-badge-right">right answer</span></p><p>Fourth place, counting from 0: index 3.</p></li>
+<li class="question-info" data-option="1"><p class="question-info-head"><strong>6</strong></p><p>6 is the value. The index is the number of the locker the 6 is in.</p></li>
+<li class="question-info" data-option="2"><p class="question-info-head"><strong>4</strong></p><p>The 6 is the fourth element if you count from 1. The index counts from 0.</p></li>
 </ul>
-<p class="question-explanation">The 5 is the value in the locker with index 1.</p>
+<p class="question-explanation">The 6 is the value in the locker with index 3.</p>
 </details>
-<script type="application/json" class="explainer-exercise-data">{"kind":"question","lang":"en","question":{"id":"index-von-5","text":"The array is feld = [3, 5, 2, 6]. What index does the 5 have?","explanation":"The 5 is the value in the locker with index 1.","links":[],"type":"single-choice","options":[{"text":"1","correct":true,"info":"Second place, counting from 0: index 1."},{"text":"5","correct":false,"info":"5 is the value. The index is the number of the locker the 5 is in."},{"text":"2","correct":false,"info":"The 5 is the second element if you count from 1. The index counts from 0."}]},"rendered":{}}</script>
+<script type="application/json" class="explainer-exercise-data">{"kind":"question","lang":"en","question":{"id":"index-von-6","text":"The array is feld = [3, 5, 2, 6]. What index does the 6 have?","explanation":"The 6 is the value in the locker with index 3.","links":[],"type":"single-choice","options":[{"text":"3","correct":true,"info":"Fourth place, counting from 0: index 3."},{"text":"6","correct":false,"info":"6 is the value. The index is the number of the locker the 6 is in."},{"text":"4","correct":false,"info":"The 6 is the fourth element if you count from 1. The index counts from 0."}]},"rendered":{}}</script>
 </div>
 </div>
 <div class="explainer-block" data-block="beispiel/4" data-block-id="17f0a7a0" data-block-type="single-choice" data-block-order="14">
@@ -267,33 +267,33 @@ note in, the old note comes out: a box always holds exactly one value.</li>
 <script type="application/json" class="explainer-exercise-data">{"kind":"question","lang":"en","question":{"id":"letzter-index","text":"The array is feld = [7, 1, 4, 8, 2, 9]. What index does the last element have?","explanation":"6 elements have the indices 0 to 5.","links":[],"type":"number","answer":5,"tolerance":0,"mistakes":[{"answer":6,"message":"6 is the length. The last element has the index length − 1."},{"answer":4,"message":"That is the index of the second to last element."},{"answer":9,"message":"9 is the value of the last element. The question asks for its number, the index."}]},"rendered":{}}</script>
 </div>
 </div>
-<div class="explainer-block" data-block="uebung/3" data-block-id="61447398" data-block-type="true-false" data-block-order="18">
+<div class="explainer-block" data-block="uebung/3" data-block-id="afee191d" data-block-type="true-false" data-block-order="18">
 <div class="explainer-exercise explainer-question" id="feld-laenger">
 <p class="explainer-exercise-label">Exercise</p>
 <div class="question" id="frage-feld-laenger" data-id="feld-laenger" data-type="true-false">
 <form class="question-form" novalidate>
 <fieldset>
-<legend class="question-text">The array is feld = [3, 5, 2, 6]. After feld[1] = 9, the array has five elements.</legend>
+<legend class="question-text">The array is feld = [8, 1, 4]. After feld[0] = 7, the array is [7, 8, 1, 4].</legend>
 <label class="question-option"><input type="radio" name="frage-feld-laenger" value="true"> <span>True</span></label>
 <label class="question-option"><input type="radio" name="frage-feld-laenger" value="false"> <span>False</span></label>
 </fieldset>
 <div class="question-feedback-row"><div class="question-feedback" role="status"></div></div>
 <div class="question-reveal" hidden>
 <p><strong>Right answer:</strong> The statement is false.</p>
-<p class="question-explanation">feld[1] = 9 replaces the value in locker 1: [3, 9, 2, 6], still four elements.</p>
+<p class="question-explanation">feld[0] = 7 replaces the value in locker 0: [7, 1, 4], still three elements.</p>
 </div>
 <p class="question-actions" hidden><button type="submit" class="question-check">Check</button></p>
 </form>
 </div>
 <details class="explainer-solution"><summary>Solution</summary>
 <p><strong>Right answer:</strong> The statement is false.</p>
-<p class="question-explanation">feld[1] = 9 replaces the value in locker 1: [3, 9, 2, 6], still four elements.</p>
+<p class="question-explanation">feld[0] = 7 replaces the value in locker 0: [7, 1, 4], still three elements.</p>
 </details>
-<script type="application/json" class="explainer-exercise-data">{"kind":"question","lang":"en","question":{"id":"feld-laenger","text":"The array is feld = [3, 5, 2, 6]. After feld[1] = 9, the array has five elements.","explanation":"feld[1] = 9 replaces the value in locker 1: [3, 9, 2, 6], still four elements.","links":[],"hint":"Does the array get a new locker, or does only what is in locker 1 change?","type":"true-false","answer":false},"rendered":{}}</script>
+<script type="application/json" class="explainer-exercise-data">{"kind":"question","lang":"en","question":{"id":"feld-laenger","text":"The array is feld = [8, 1, 4]. After feld[0] = 7, the array is [7, 8, 1, 4].","explanation":"feld[0] = 7 replaces the value in locker 0: [7, 1, 4], still three elements.","links":[],"hint":"Does the array get a new locker, or does only what is in locker 0 change?","type":"true-false","answer":false},"rendered":{}}</script>
 </div>
 </div>
-<div class="explainer-block" data-block="uebung/4" data-block-id="62877c86" data-block-type="text" data-block-order="19">
-<div class="block-text"><p>Next, class 9b goes to the programming workshop and has the computer go through all the lockers.</p></div>
+<div class="explainer-block" data-block="uebung/4" data-block-id="c66d326b" data-block-type="text" data-block-order="19">
+<div class="block-text"><p>Next, class 9b goes to the coding workshop and has the computer go through all the lockers.</p></div>
 </div>
 </section>
 <p class="explainer-feedback-invite" hidden><span>Found a mistake or have an idea for this app?</span> <button type="button" class="explainer-feedback-switch">Give feedback on “Networks and rows of data”</button></p>
@@ -337,7 +337,7 @@ note in, the old note comes out: a box always holds exactly one value.</li>
 <span class="explainer-feedback-local">Kept in this browser only</span>
 <button type="button" class="explainer-feedback-off">End</button>
 </div>
-<script type="application/json" class="explainer-feedback-data">{"storage":"informatik-datenstrukturen","app":"Networks and rows of data","root":"../../../en/","repository":"lernapps/informatik-datenstrukturen","revision":"a7b2d4f","page":{"title":"Lockers with numbers","order":6}}</script>
+<script type="application/json" class="explainer-feedback-data">{"storage":"informatik-datenstrukturen","app":"Networks and rows of data","root":"../../../en/","repository":"lernapps/informatik-datenstrukturen","revision":"1ea915a","page":{"title":"Lockers with numbers","order":6}}</script>
 </aside>
 </template>
 <footer class="page-footer"><p>An explainer on lernapps.net · <a href="https://lernapps.net/imprint/">Imprint</a> · <a href="https://lernapps.net/privacy/">Privacy</a></p></footer>

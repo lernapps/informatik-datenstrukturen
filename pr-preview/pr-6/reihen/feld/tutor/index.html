@@ -57,14 +57,14 @@ Computer zählt.</p>
 <li>Aufgabe <code>viertes-fach</code> (unten)</li>
 </ul>
 <h3>Feld, Element, Index</h3>
-<p>In der Galerie fehlt noch eine Struktur: Daten, die in einer Reihe stehen. Auf dieser Seite lernst du, wie
-ein Computer sie in einem <strong>Feld</strong> speichert und wie du jedes Element über seine Nummer findest.</p>
+<p>Auf dieser Seite lernst du, wie ein Computer solche Zahlen in einem <strong>Feld</strong> speichert und wie du jedes
+Element über seine Nummer findest.</p>
 <ul>
 <li><p><strong>Feld (Array)</strong>: Ein Feld speichert gleichartige Daten in einer Reihe, zum Beispiel nur Zahlen. Jeder Wert darin heißt Element. Seine Länge steht beim Anlegen fest.</p>
 </li>
 <li><p><strong>Index</strong>: Der Index ist die Nummer eines Elements im Feld, wie die Nummer eines Fachs. In Python beginnt er bei 0; es gibt Sprachen, die bei 1 zählen.</p>
 </li>
-<li><p><strong>Länge</strong>: Die Länge eines Feldes ist die Anzahl seiner Elemente. Frau Bergs Feld hat die Länge 4.</p>
+<li><p><strong>Länge eines Feldes</strong>: Die Länge eines Feldes ist die Anzahl seiner Elemente. Vier Fächer sind ein Feld der Länge 4.</p>
 </li>
 </ul>
 <p>Bild: Vier Schließfächer nebeneinander. Über den Türen stehen die Nummern 0, 1, 2 und 3. In den Fächern liegen Zettel mit den Zahlen 3, 5, 2 und 6. Bildunterschrift: Frau Bergs Fächer am nächsten Tag. Die Marken 1 bis 3 zeigen die Teile eines Feldes; die Klammer unten fasst die ganze Reihe. Beschriftungen: 1 Index: die Nummer eines Fachs, 2 Element: der Wert in einem Fach, 3 Feld: die ganze Reihe der Fächer</p>
@@ -82,7 +82,7 @@ x = feld[1]
 feld[1] = 9
 </code></pre>
 <ul>
-<li><p>Aufgabe <code>index-von-5</code> (unten)</p>
+<li><p>Aufgabe <code>index-von-6</code> (unten)</p>
 </li>
 <li><p>Aufgabe <code>feld-anlegen</code> (unten)</p>
 </li>
@@ -118,19 +118,19 @@ Hineinlegen kommt der alte Zettel heraus: Ein Fach hat immer genau einen Wert.</
 </li>
 <li>Link: <a href="../?via=tutor#viertes-fach">../?via=tutor#viertes-fach</a></li>
 </ul>
-<h3>Aufgabe index-von-5</h3>
+<h3>Aufgabe index-von-6</h3>
 <ul>
-<li>Aufgabe: Das Feld ist feld = [3, 5, 2, 6]. Welchen Index hat die 5?</li>
+<li>Aufgabe: Das Feld ist feld = [3, 5, 2, 6]. Welchen Index hat die 6?</li>
 <li>Antwortformat: eine Antwort wählen</li>
 <li>Antworten zur Wahl (✓ richtig, ✗ falsch, mit der Meldung der App):<ul>
-<li>✓ 1 – Zweite Stelle, ab 0 gezählt: Index 1.</li>
-<li>✗ 5 – 5 ist der Wert. Der Index ist die Nummer des Fachs, in dem die 5 liegt.</li>
-<li>✗ 2 – Die 5 ist das zweite Element, wenn man ab 1 zählt. Der Index zählt ab 0.</li>
+<li>✓ 3 – Vierte Stelle, ab 0 gezählt: Index 3.</li>
+<li>✗ 6 – 6 ist der Wert. Der Index ist die Nummer des Fachs, in dem die 6 liegt.</li>
+<li>✗ 4 – Die 6 ist das vierte Element, wenn man ab 1 zählt. Der Index zählt ab 0.</li>
 </ul>
 </li>
-<li>Lösung: 1</li>
-<li>Erklärung: Die 5 ist der Wert im Fach mit dem Index 1.</li>
-<li>Link: <a href="../?via=tutor#index-von-5">../?via=tutor#index-von-5</a></li>
+<li>Lösung: 3</li>
+<li>Erklärung: Die 6 ist der Wert im Fach mit dem Index 3.</li>
+<li>Link: <a href="../?via=tutor#index-von-6">../?via=tutor#index-von-6</a></li>
 </ul>
 <h3>Aufgabe feld-anlegen</h3>
 <ul>
@@ -199,11 +199,11 @@ Hineinlegen kommt der alte Zettel heraus: Ein Fach hat immer genau einen Wert.</
 </ul>
 <h3>Aufgabe feld-laenger</h3>
 <ul>
-<li>Aufgabe: Das Feld ist feld = [3, 5, 2, 6]. Nach feld[1] = 9 hat das Feld fünf Elemente.</li>
+<li>Aufgabe: Das Feld ist feld = [8, 1, 4]. Nach feld[0] = 7 ist das Feld [7, 8, 1, 4].</li>
 <li>Antwortformat: „Stimmt“ oder „Stimmt nicht“ wählen</li>
 <li>Lösung: Die Aussage stimmt nicht.</li>
-<li>Erklärung: feld[1] = 9 ersetzt den Wert im Fach 1: [3, 9, 2, 6], weiter vier Elemente.</li>
-<li>Tipp der App: Bekommt das Feld ein neues Fach, oder ändert sich nur, was in Fach 1 liegt?</li>
+<li>Erklärung: feld[0] = 7 ersetzt den Wert im Fach 0: [7, 1, 4], weiter drei Elemente.</li>
+<li>Tipp der App: Bekommt das Feld ein neues Fach, oder ändert sich nur, was in Fach 0 liegt?</li>
 <li>Link: <a href="../?via=tutor#feld-laenger">../?via=tutor#feld-laenger</a></li>
 </ul>
 </main>

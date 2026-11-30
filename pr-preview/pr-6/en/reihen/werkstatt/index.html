@@ -7,14 +7,14 @@
     <link rel="modulepreload" crossorigin href="../../../assets/tasks-CBGadfPz-g2Z2Af0S.js">
     <link rel="stylesheet" crossorigin href="../../../assets/index-BwO9kFvM.css">
     <title>Going through every locker – Networks and rows of data</title>
-    <meta name="description" content="Going through an array with a count-controlled loop: len(feld) and for i in range(len(feld)). Four tasks in the programming workshop." />
+    <meta name="description" content="Going through an array with a count-controlled loop: len(feld) and for i in range(len(feld)). Four tasks in the coding workshop." />
     <meta name="lernapps-archetype" content="explainer" />
     <link rel="alternate" hreflang="de" href="../../../reihen/werkstatt/" />
     <link rel="alternate" hreflang="en" href="../../../en/reihen/werkstatt/" />
     <meta name="robots" content="noindex" />
   </head>
   <body>
-    <p class="explainer-diff-banner" role="status"><strong>Changes view: preview of this version against the base</strong> (base a7b2d4f) <button type="button" class="explainer-diff-toggle" data-off="View without marks" data-on="View with marks" hidden>View without marks</button></p>
+    <p class="explainer-diff-banner" role="status"><strong>Changes view: preview of this version against the base</strong> (base 1ea915a) <button type="button" class="explainer-diff-toggle" data-off="View without marks" data-on="View with marks" hidden>View without marks</button></p>
 <aside class="explainer-diff-bar" aria-labelledby="diff-bar-title">
 <h2 id="diff-bar-title">Changes</h2>
 <div class="explainer-diff-counts" aria-label="Changes on this page"></div>
@@ -67,24 +67,24 @@
 </div>
 </div>
 <div class="explainer-diff-page-note" data-diff="added"><span class="explainer-diff-chip" data-diff="added">New page</span></div>
-<nav class="explainer-toc" aria-label="On this page"><p class="explainer-toc-title">On this page</p><ol><li><a href="#einstieg">How often does the loop run?</a></li><li><a href="#idee">The loop over an array</a></li><li><a href="#werkstatt">In the programming workshop</a></li><li><a href="#uebung">Practice</a></li><li><a href="#galerie">The gallery is complete</a></li></ol></nav>
+<nav class="explainer-toc" aria-label="On this page"><p class="explainer-toc-title">On this page</p><ol><li><a href="#einstieg">How often does the loop run?</a></li><li><a href="#idee">The loop over an array</a></li><li><a href="#werkstatt">In the coding workshop</a></li><li><a href="#uebung">Practice</a></li><li><a href="#galerie">The gallery is complete</a></li></ol></nav>
 <section class="explainer-section">
 <h2 id="einstieg">How often does the loop run?</h2>
-<div class="explainer-block" data-block="einstieg/1" data-block-id="d70c6c25" data-block-type="note" data-block-order="1">
+<div class="explainer-block" data-block="einstieg/1" data-block-id="83832236" data-block-type="note" data-block-order="1">
 <div class="explainer-box explainer-note">
 <h3 class="explainer-box-title">Class 9b chat</h3>
-<div class="explainer-block" data-block="einstieg/1/1" data-block-id="0aea497a" data-block-type="text" data-block-order="2">
+<div class="explainer-block" data-block="einstieg/1/1" data-block-id="013222ff" data-block-type="text" data-block-order="2">
 <div class="block-text"><p><strong>Ms Berg:</strong> Today we&#39;ll have the computer go through every locker, however many there are.</p>
 <p><strong>Selin:</strong> How does the program know how many lockers there are?</p>
-<p><strong>Ms Berg:</strong> It asks for the length of the array.</p></div>
+<p><strong>Ms Berg:</strong> It asks for the length of the array. Let&#39;s try it with an array of five lockers.</p></div>
 </div>
 </div>
 </div>
-<div class="explainer-block" data-block="einstieg/2" data-block-id="eff4e22b" data-block-type="code" data-block-order="3">
+<div class="explainer-block" data-block="einstieg/2" data-block-id="c95a6d3a" data-block-type="code" data-block-order="3">
 <figure class="block-code"><pre role="region" aria-label="Code in python" tabindex="0"><code class="hljs language-python">feld = [<span class="hljs-number">4</span>, <span class="hljs-number">9</span>, <span class="hljs-number">2</span>, <span class="hljs-number">7</span>, <span class="hljs-number">5</span>]
 <span class="hljs-keyword">for</span> i <span class="hljs-keyword">in</span> <span class="hljs-built_in">range</span>(<span class="hljs-built_in">len</span>(feld)):
-    <span class="hljs-built_in">print</span>(feld[i])
-</code></pre><figcaption>len(feld) is the length of the array. The loop makes i take the values 0, 1, 2 … up to length − 1, which is exactly every index. print shows the value.</figcaption></figure>
+    feld[i] = feld[i] + <span class="hljs-number">1</span>
+</code></pre><figcaption>A program that puts one more into each locker. len(feld) is the length of the array.</figcaption></figure>
 </div>
 <div class="explainer-block" data-block="einstieg/3" data-block-id="0c3261d4" data-block-type="number" data-block-order="4">
 <div class="explainer-exercise explainer-question" id="wie-oft">
@@ -113,38 +113,39 @@
 </section>
 <section class="explainer-section">
 <h2 id="idee">The loop over an array</h2>
-<div class="explainer-block" data-block="idee/1" data-block-id="cbb890c1" data-block-type="text" data-block-order="5">
-<div class="block-text"><p>On the page before, you read single elements with feld[i]. On this page you go through <strong>all</strong> elements
-with a count-controlled loop. This works for any length, because the loop uses len(feld) instead of a fixed
-number.</p></div>
+<div class="explainer-block" data-block="idee/1" data-block-id="ba496f58" data-block-type="text" data-block-order="5">
+<div class="block-text"><p>On the page before, you used feld[i] to reach a single element. On this page you go through <strong>all</strong>
+elements with a count-controlled loop. for i in range(len(feld)) makes i take the values 0, 1, 2 … up to
+length − 1, which is exactly every index. This works for any length, because the loop uses len(feld) instead
+of a fixed number.</p></div>
 </div>
-<div class="explainer-block" data-block="idee/2" data-block-id="783b0ec4" data-block-type="note" data-block-order="6">
+<div class="explainer-block" data-block="idee/2" data-block-id="3932698e" data-block-type="note" data-block-order="6">
 <div class="explainer-box explainer-note">
 <h3 class="explainer-box-title">Remember</h3>
-<div class="explainer-block" data-block="idee/2/1" data-block-id="000cacee" data-block-type="text" data-block-order="7">
-<div class="block-text"><p>for i in range(len(feld)) goes through the indices 0 to length − 1. There is no locker with the index
-len(feld). So feld[len(feld)] is an error: the last locker is feld[len(feld) - 1].</p></div>
+<div class="explainer-block" data-block="idee/2/1" data-block-id="2c2976a1" data-block-type="text" data-block-order="7">
+<div class="block-text"><p>There is no locker with the index len(feld). The last locker is feld[len(feld) - 1].</p></div>
 </div>
 </div>
 </div>
 </section>
 <section class="explainer-section">
-<h2 id="werkstatt">In the programming workshop</h2>
-<div class="explainer-block" data-block="werkstatt/1" data-block-id="b7324573" data-block-type="text" data-block-order="8">
-<div class="block-text"><p>In the programming workshop you write your program yourself. This is how you work on each task:</p>
+<h2 id="werkstatt">In the coding workshop</h2>
+<div class="explainer-block" data-block="werkstatt/1" data-block-id="9c82aec1" data-block-type="text" data-block-order="8">
+<div class="block-text"><p>In the coding workshop you write your program yourself. This is how you work on each task:</p>
 <ol>
 <li>Open the task with its link.</li>
 <li>Read the task. It tells you in steps what should be in the lockers or in a variable at the end.</li>
-<li>Write the program in the text box. Indent with 4 spaces.</li>
+<li>Write the program in the text box. Indented lines belong to the loop; after Enter the workshop indents for
+you.</li>
 <li>Press “Run”. The workshop tries your program on several puzzles, which are arrays with other lengths and values. All
 of them have to say “solved”.</li>
 </ol>
 <p>The four tasks:</p>
 <ul>
 <li><a href="https://lernapps.net/coding/en/app/#feld-1" rel="noopener">Filling lockers</a>: locker i should hold i times 2, in the program i * 2.</li>
-<li><a href="https://lernapps.net/coding/en/app/#feld-2" rel="noopener">The sum</a>: add up all the values in the variable summe.</li>
-<li><a href="https://lernapps.net/coding/en/app/#feld-3" rel="noopener">The largest</a>: remember the largest number in groesste.</li>
-<li><a href="https://lernapps.net/coding/en/app/#feld-4" rel="noopener">Swapping</a>: the first and the last locker swap their numbers.</li>
+<li><a href="https://lernapps.net/coding/en/app/#feld-2" rel="noopener">The sum</a>: add up all the values in the variable summe (German for sum).</li>
+<li><a href="https://lernapps.net/coding/en/app/#feld-3" rel="noopener">The largest</a>: remember the largest number in the variable groesste (largest). With if feld[i] &gt; groesste: you check whether a locker holds a larger number.</li>
+<li><a href="https://lernapps.net/coding/en/app/#feld-4" rel="noopener">Swapping</a>: the first and the last locker swap their numbers; the variable merk (remember) keeps one number.</li>
 </ul></div>
 </div>
 </section>
@@ -297,7 +298,7 @@ stands in a row, and the index takes you straight to the element.</p></div>
 <span class="explainer-feedback-local">Kept in this browser only</span>
 <button type="button" class="explainer-feedback-off">End</button>
 </div>
-<script type="application/json" class="explainer-feedback-data">{"storage":"informatik-datenstrukturen","app":"Networks and rows of data","root":"../../../en/","repository":"lernapps/informatik-datenstrukturen","revision":"a7b2d4f","page":{"title":"Going through every locker","order":7}}</script>
+<script type="application/json" class="explainer-feedback-data">{"storage":"informatik-datenstrukturen","app":"Networks and rows of data","root":"../../../en/","repository":"lernapps/informatik-datenstrukturen","revision":"1ea915a","page":{"title":"Going through every locker","order":7}}</script>
 </aside>
 </template>
 <footer class="page-footer"><p>An explainer on lernapps.net · <a href="https://lernapps.net/imprint/">Imprint</a> · <a href="https://lernapps.net/privacy/">Privacy</a></p></footer>

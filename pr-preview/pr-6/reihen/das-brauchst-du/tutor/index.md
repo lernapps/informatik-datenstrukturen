@@ -59,13 +59,7 @@ Dafür brauchst du zwei Dinge aus dem Programmieren. Prüfe dich kurz selbst:
 
 ### Ein kleines Programm
 
-zahl = 2 legt die Variable zahl an und gibt ihr den Wert 2. Die Zählschleife führt die eingerückte Zeile dreimal aus; jedes Mal wird zahl um 5 größer.:
-
-```python
-zahl = 2
-for i in range(3):
-    zahl = zahl + 5
-```
+Zur Erinnerung: zahl = 2 legt die Variable zahl an und gibt ihr den Wert 2. for i in range(3): führt die eingerückten Zeilen darunter mehrmals aus.
 
 - Aufgabe `zahl-am-ende` (unten)
 
@@ -74,11 +68,11 @@ for i in range(3):
 Bild: Vier Bilderrahmen: ein Baum, ein Graph mit Kreisen, ein Hypertext aus drei Seiten mit Pfeilen. Der vierte Rahmen ist leer, mit einem Fragezeichen. Bildunterschrift: Die Galerie der Datenstrukturen aus Kapitel 1: Baum, Graph und Hypertext. Ein Rahmen ist noch leer.
 
 Im Baum, im Graphen und im Hypertext findest du ein Element, indem du einem Weg folgst. Was aber, wenn die
-Daten einfach in einer Reihe stehen, wie Schließfächer im Flur? Das zeigt dir die nächste Seite.
+Daten einfach in einer Reihe stehen, wie Schließfächer im Informatikraum? Das zeigt dir die nächste Seite.
 
 ### Aufgabe zahl-am-ende
 
-- Aufgabe: Welchen Wert hat zahl nach diesem Programm? zahl = 2, dann dreimal zahl = zahl + 5.
+- Aufgabe: Welchen Wert hat zahl nach diesem Programm?
 - Antwortformat: eine Zahl eintippen
 - Lösung: 17
 - Erklärung: 2 + 5 + 5 + 5 = 17. Die Wertzuweisung ersetzt den alten Wert jedes Mal durch den neuen.

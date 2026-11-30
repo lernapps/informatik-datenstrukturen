@@ -39,7 +39,7 @@ If the address of this page names `bedarf=`, each section it names holds, severa
 
 ## Context: the page “Going through every locker”
 
-Going through an array with a count-controlled loop: len(feld) and for i in range(len(feld)). Four tasks in the programming workshop.
+Going through an array with a count-controlled loop: len(feld) and for i in range(len(feld)). Four tasks in the coding workshop.
 
 ### How often does the loop run?
 
@@ -49,45 +49,46 @@ Going through an array with a count-controlled loop: len(feld) and for i in rang
 
 **Selin:** How does the program know how many lockers there are?
 
-**Ms Berg:** It asks for the length of the array.
+**Ms Berg:** It asks for the length of the array. Let's try it with an array of five lockers.
 
-len(feld) is the length of the array. The loop makes i take the values 0, 1, 2 … up to length − 1, which is exactly every index. print shows the value.:
+A program that puts one more into each locker. len(feld) is the length of the array.:
 
 ```python
 feld = [4, 9, 2, 7, 5]
 for i in range(len(feld)):
-    print(feld[i])
+    feld[i] = feld[i] + 1
 ```
 
 - Exercise `wie-oft` (below)
 
 ### The loop over an array
 
-On the page before, you read single elements with feld[i]. On this page you go through **all** elements
-with a count-controlled loop. This works for any length, because the loop uses len(feld) instead of a fixed
-number.
+On the page before, you used feld[i] to reach a single element. On this page you go through **all**
+elements with a count-controlled loop. for i in range(len(feld)) makes i take the values 0, 1, 2 … up to
+length − 1, which is exactly every index. This works for any length, because the loop uses len(feld) instead
+of a fixed number.
 
 **Remember: Remember**
 
-for i in range(len(feld)) goes through the indices 0 to length − 1. There is no locker with the index
-len(feld). So feld[len(feld)] is an error: the last locker is feld[len(feld) - 1].
+There is no locker with the index len(feld). The last locker is feld[len(feld) - 1].
 
-### In the programming workshop
+### In the coding workshop
 
-In the programming workshop you write your program yourself. This is how you work on each task:
+In the coding workshop you write your program yourself. This is how you work on each task:
 
 1. Open the task with its link.
 2. Read the task. It tells you in steps what should be in the lockers or in a variable at the end.
-3. Write the program in the text box. Indent with 4 spaces.
+3. Write the program in the text box. Indented lines belong to the loop; after Enter the workshop indents for
+   you.
 4. Press “Run”. The workshop tries your program on several puzzles, which are arrays with other lengths and values. All
    of them have to say “solved”.
 
 The four tasks:
 
 - [Filling lockers](https://lernapps.net/coding/en/app/#feld-1): locker i should hold i times 2, in the program i \* 2.
-- [The sum](https://lernapps.net/coding/en/app/#feld-2): add up all the values in the variable summe.
-- [The largest](https://lernapps.net/coding/en/app/#feld-3): remember the largest number in groesste.
-- [Swapping](https://lernapps.net/coding/en/app/#feld-4): the first and the last locker swap their numbers.
+- [The sum](https://lernapps.net/coding/en/app/#feld-2): add up all the values in the variable summe (German for sum).
+- [The largest](https://lernapps.net/coding/en/app/#feld-3): remember the largest number in the variable groesste (largest). With if feld[i] > groesste: you check whether a locker holds a larger number.
+- [Swapping](https://lernapps.net/coding/en/app/#feld-4): the first and the last locker swap their numbers; the variable merk (remember) keeps one number.
 
 ### Practice
 

@@ -57,14 +57,14 @@ counts.</p>
 <li>Exercise <code>viertes-fach</code> (below)</li>
 </ul>
 <h3>Array, element, index</h3>
-<p>One structure is still missing from the gallery: data that stands in a row. On this page you will learn how
-a computer stores it in an <strong>array</strong>, and how you find each element by its number.</p>
+<p>On this page you will learn how a computer stores numbers like these in an <strong>array</strong>, and how you find each
+element by its number.</p>
 <ul>
 <li><p><strong>array</strong>: An array stores data of the same kind in a row, for example only numbers. Each value in it is called an element. Its length is fixed when it is created.</p>
 </li>
 <li><p><strong>index</strong>: The index is the number of an element in the array, like the number of a locker. In Python it starts at 0; some languages count from 1.</p>
 </li>
-<li><p><strong>length</strong>: The length of an array is the number of its elements. Ms Berg&#39;s array has the length 4.</p>
+<li><p><strong>length of an array</strong>: The length of an array is the number of its elements. Four lockers are an array of length 4.</p>
 </li>
 </ul>
 <p>Picture: Four lockers side by side. Above the doors are the numbers 0, 1, 2 and 3. Inside the lockers are notes with the numbers 3, 5, 2 and 6. Caption: Ms Berg&#39;s lockers the next day. The marks 1 to 3 show the parts of an array; the bracket at the bottom spans the whole row. Labels: 1 index: the number of a locker, 2 element: the value in a locker, 3 array: the whole row of lockers</p>
@@ -82,7 +82,7 @@ x = feld[1]
 feld[1] = 9
 </code></pre>
 <ul>
-<li><p>Exercise <code>index-von-5</code> (below)</p>
+<li><p>Exercise <code>index-von-6</code> (below)</p>
 </li>
 <li><p>Exercise <code>feld-anlegen</code> (below)</p>
 </li>
@@ -105,7 +105,7 @@ note in, the old note comes out: a box always holds exactly one value.</li>
 <li><p>Exercise <code>feld-laenger</code> (below)</p>
 </li>
 </ul>
-<p>Next, class 9b goes to the programming workshop and has the computer go through all the lockers.</p>
+<p>Next, class 9b goes to the coding workshop and has the computer go through all the lockers.</p>
 <h3>Exercise viertes-fach</h3>
 <ul>
 <li>Task: The door of the first locker says 0. The numbers go on in order. What number does the fourth locker have?</li>
@@ -118,19 +118,19 @@ note in, the old note comes out: a box always holds exactly one value.</li>
 </li>
 <li>Link: <a href="../?via=tutor#viertes-fach">../?via=tutor#viertes-fach</a></li>
 </ul>
-<h3>Exercise index-von-5</h3>
+<h3>Exercise index-von-6</h3>
 <ul>
-<li>Task: The array is feld = [3, 5, 2, 6]. What index does the 5 have?</li>
+<li>Task: The array is feld = [3, 5, 2, 6]. What index does the 6 have?</li>
 <li>Answer format: choose one answer</li>
 <li>Choices (✓ right, ✗ wrong, with the app&#39;s message):<ul>
-<li>✓ 1 – Second place, counting from 0: index 1.</li>
-<li>✗ 5 – 5 is the value. The index is the number of the locker the 5 is in.</li>
-<li>✗ 2 – The 5 is the second element if you count from 1. The index counts from 0.</li>
+<li>✓ 3 – Fourth place, counting from 0: index 3.</li>
+<li>✗ 6 – 6 is the value. The index is the number of the locker the 6 is in.</li>
+<li>✗ 4 – The 6 is the fourth element if you count from 1. The index counts from 0.</li>
 </ul>
 </li>
-<li>Solution: 1</li>
-<li>Explanation: The 5 is the value in the locker with index 1.</li>
-<li>Link: <a href="../?via=tutor#index-von-5">../?via=tutor#index-von-5</a></li>
+<li>Solution: 3</li>
+<li>Explanation: The 6 is the value in the locker with index 3.</li>
+<li>Link: <a href="../?via=tutor#index-von-6">../?via=tutor#index-von-6</a></li>
 </ul>
 <h3>Exercise feld-anlegen</h3>
 <ul>
@@ -199,11 +199,11 @@ note in, the old note comes out: a box always holds exactly one value.</li>
 </ul>
 <h3>Exercise feld-laenger</h3>
 <ul>
-<li>Task: The array is feld = [3, 5, 2, 6]. After feld[1] = 9, the array has five elements.</li>
+<li>Task: The array is feld = [8, 1, 4]. After feld[0] = 7, the array is [7, 8, 1, 4].</li>
 <li>Answer format: choose “true” or “false”</li>
 <li>Solution: The statement is false.</li>
-<li>Explanation: feld[1] = 9 replaces the value in locker 1: [3, 9, 2, 6], still four elements.</li>
-<li>The app&#39;s hint: Does the array get a new locker, or does only what is in locker 1 change?</li>
+<li>Explanation: feld[0] = 7 replaces the value in locker 0: [7, 1, 4], still three elements.</li>
+<li>The app&#39;s hint: Does the array get a new locker, or does only what is in locker 0 change?</li>
 <li>Link: <a href="../?via=tutor#feld-laenger">../?via=tutor#feld-laenger</a></li>
 </ul>
 </main>

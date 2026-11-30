@@ -14,7 +14,7 @@
     <meta name="robots" content="noindex" />
   </head>
   <body>
-    <p class="explainer-diff-banner" role="status"><strong>Changes view: preview of this version against the base</strong> (base a7b2d4f) <button type="button" class="explainer-diff-toggle" data-off="View without marks" data-on="View with marks" hidden>View without marks</button></p>
+    <p class="explainer-diff-banner" role="status"><strong>Changes view: preview of this version against the base</strong> (base 1ea915a) <button type="button" class="explainer-diff-toggle" data-off="View without marks" data-on="View with marks" hidden>View without marks</button></p>
 <aside class="explainer-diff-bar" aria-labelledby="diff-bar-title">
 <h2 id="diff-bar-title">Changes</h2>
 <div class="explainer-diff-counts" aria-label="Changes on this page"></div>
@@ -78,14 +78,14 @@
 <div class="explainer-block" data-block="einstieg/1" data-block-id="28c2f6ed" data-block-type="labelled-figure" data-block-order="1">
 <figure class="block-figure block-labelled"><div class="block-labelled-image block-labelled-fill"><img src="../../../images/klasse-9b.svg" alt="Eight people in front of bookshelves: a teacher and seven teenagers. On the right is a wooden box full of cards." loading="lazy" decoding="async"><span class="block-marker" style="left: 8%; top: 22%" aria-hidden="true">1</span><span class="block-marker" style="left: 19%; top: 27%" aria-hidden="true">2</span><span class="block-marker" style="left: 29%; top: 27%" aria-hidden="true">3</span><span class="block-marker" style="left: 39%; top: 27%" aria-hidden="true">4</span><span class="block-marker" style="left: 50%; top: 27%" aria-hidden="true">5</span><span class="block-marker" style="left: 60%; top: 27%" aria-hidden="true">6</span><span class="block-marker" style="left: 67%; top: 33%" aria-hidden="true">7</span><span class="block-marker" style="left: 88%; top: 27%" aria-hidden="true">8</span><span class="block-credit" tabindex="0" role="img" data-info="Source: own drawing, Oliver Jägle (from “Databases”). Licence: CC-BY-4.0." aria-label="Source: own drawing, Oliver Jägle (from “Databases”). Licence: CC-BY-4.0.">© CC-BY-4.0</span></div><ol class="block-legend"><li>Ms Berg</li><li>Jona</li><li>Selin</li><li>Mia</li><li>Tom</li><li>Ben</li><li>Ali</li><li>Lea</li></ol><figcaption><p>Class 9b with Ms Berg. The numbers belong to the names below.</p></figcaption></figure>
 </div>
-<div class="explainer-block" data-block="einstieg/2" data-block-id="ce21fadd" data-block-type="text" data-block-order="2">
+<div class="explainer-block" data-block="einstieg/2" data-block-id="2e75cf6c" data-block-type="text" data-block-order="2">
 <div class="block-text"><p>Jona, Selin, Mia, Tom, Ben, Ali and Lea are now 14 and in class 9b. Ms Berg is their class teacher and
 teaches computer science. In this chapter the class stores data in a row. For this you need two things from
 programming. Check yourself quickly:</p>
 <ul>
 <li><strong>Variables and assignment:</strong> I can create variables in a program, give them values with an assignment
 and change these values. You can practise this in the
-<a href="https://lernapps.net/coding/en/app/#variable-1" rel="noopener">programming workshop</a>.</li>
+<a href="https://lernapps.net/coding/en/app/#variable-1" rel="noopener">coding workshop</a>.</li>
 <li><strong>Count-controlled loop:</strong> I can make instructions run several times with a loop that repeats a fixed
 number of times. You need it because it lets you go through every locker of an array.</li>
 </ul></div>
@@ -93,19 +93,20 @@ number of times. You need it because it lets you go through every locker of an a
 </section>
 <section class="explainer-section">
 <h2 id="beispiel">A small program</h2>
-<div class="explainer-block" data-block="beispiel/1" data-block-id="9fd85982" data-block-type="code" data-block-order="3">
-<figure class="block-code"><pre role="region" aria-label="Code in python" tabindex="0"><code class="hljs language-python">zahl = <span class="hljs-number">2</span>
-<span class="hljs-keyword">for</span> i <span class="hljs-keyword">in</span> <span class="hljs-built_in">range</span>(<span class="hljs-number">3</span>):
-    zahl = zahl + <span class="hljs-number">5</span>
-</code></pre><figcaption>zahl = 2 creates the variable zahl (German for number) and gives it the value 2. The loop runs the indented line three times; each time zahl grows by 5.</figcaption></figure>
+<div class="explainer-block" data-block="beispiel/1" data-block-id="805ec37d" data-block-type="text" data-block-order="3">
+<div class="block-text"><p>As a reminder: zahl = 2 creates the variable zahl (German for number) and gives it the value 2. for i in range(3): runs the indented lines below it several times.</p></div>
 </div>
-<div class="explainer-block" data-block="beispiel/2" data-block-id="fcffbcf4" data-block-type="number" data-block-order="4">
+<div class="explainer-block" data-block="beispiel/2" data-block-id="c5095a28" data-block-type="number" data-block-order="4">
 <div class="explainer-exercise explainer-question" id="zahl-am-ende">
 <p class="explainer-exercise-label">Exercise</p>
 <div class="question" id="frage-zahl-am-ende" data-id="zahl-am-ende" data-type="number">
 <form class="question-form" novalidate>
 <fieldset>
-<legend class="question-text">What value does zahl have after this program? zahl = 2, then three times zahl = zahl + 5.</legend>
+<legend class="question-text">What value does zahl have after this program?</legend>
+<div class="question-material"><figure class="block-code"><pre role="region" aria-label="Code in python" tabindex="0"><code class="hljs language-python">zahl = <span class="hljs-number">2</span>
+<span class="hljs-keyword">for</span> i <span class="hljs-keyword">in</span> <span class="hljs-built_in">range</span>(<span class="hljs-number">3</span>):
+    zahl = zahl + <span class="hljs-number">5</span>
+</code></pre><figcaption>A program with a variable and a count-controlled loop.</figcaption></figure></div>
 <label class="question-number">Your answer <input type="text" inputmode="decimal" autocomplete="off" name="frage-zahl-am-ende">  </label>
 </fieldset>
 <div class="question-feedback-row"><div class="question-feedback" role="status"></div></div>
@@ -120,7 +121,7 @@ number of times. You need it because it lets you go through every locker of an a
 <p><strong>Right answer:</strong> 17</p>
 <p class="question-explanation">2 + 5 + 5 + 5 = 17. Each assignment replaces the old value with the new one.</p>
 </details>
-<script type="application/json" class="explainer-exercise-data">{"kind":"question","lang":"en","question":{"id":"zahl-am-ende","text":"What value does zahl have after this program? zahl = 2, then three times zahl = zahl + 5.","explanation":"2 + 5 + 5 + 5 = 17. Each assignment replaces the old value with the new one.","links":[],"type":"number","answer":17,"tolerance":0,"mistakes":[{"answer":7,"message":"That would be after one run. The loop runs three times."},{"answer":15,"message":"You forgot the starting value 2. The 5 is added to the 2 three times."},{"answer":22,"message":"That would be four runs. range(3) runs exactly three times."}]},"rendered":{}}</script>
+<script type="application/json" class="explainer-exercise-data">{"kind":"question","lang":"en","question":{"id":"zahl-am-ende","text":"What value does zahl have after this program?","explanation":"2 + 5 + 5 + 5 = 17. Each assignment replaces the old value with the new one.","links":[],"material":[{"type":"code","language":"python","code":"zahl = 2\nfor i in range(3):\n    zahl = zahl + 5\n","caption":"A program with a variable and a count-controlled loop."}],"type":"number","answer":17,"tolerance":0,"mistakes":[{"answer":7,"message":"That would be after one run. The loop runs three times."},{"answer":15,"message":"You forgot the starting value 2. The 5 is added to the 2 three times."},{"answer":22,"message":"That would be four runs. range(3) runs exactly three times."}]},"rendered":{}}</script>
 </div>
 </div>
 </section>
@@ -129,9 +130,9 @@ number of times. You need it because it lets you go through every locker of an a
 <div class="explainer-block" data-block="galerie/1" data-block-id="3217ab61" data-block-type="figure" data-block-order="5">
 <figure class="block-figure"><div class="block-image-credit block-image-fill"><img src="../../../images/galerie-3.svg" alt="Four picture frames: a tree, a graph with cycles, a hypertext of three pages with arrows. The fourth frame is empty, with a question mark." loading="lazy" decoding="async"><span class="block-credit" tabindex="0" role="img" data-info="Source: own drawing, Oliver Jägle. Licence: CC-BY-4.0." aria-label="Source: own drawing, Oliver Jägle. Licence: CC-BY-4.0.">© CC-BY-4.0</span></div><figcaption><p>The gallery of data structures from chapter 1: tree, graph and hypertext. One frame is still empty.</p></figcaption></figure>
 </div>
-<div class="explainer-block" data-block="galerie/2" data-block-id="76b65ab0" data-block-type="text" data-block-order="6">
+<div class="explainer-block" data-block="galerie/2" data-block-id="ff4f6479" data-block-type="text" data-block-order="6">
 <div class="block-text"><p>In a tree, a graph and a hypertext you find an element by following a path. But what if the data simply
-stands in a row, like lockers in a corridor? The next page shows you.</p></div>
+stands in a row, like lockers in the computer room? The next page shows you.</p></div>
 </div>
 </section>
 <p class="explainer-feedback-invite" hidden><span>Found a mistake or have an idea for this app?</span> <button type="button" class="explainer-feedback-switch">Give feedback on “Networks and rows of data”</button></p>
@@ -175,7 +176,7 @@ stands in a row, like lockers in a corridor? The next page shows you.</p></div>
 <span class="explainer-feedback-local">Kept in this browser only</span>
 <button type="button" class="explainer-feedback-off">End</button>
 </div>
-<script type="application/json" class="explainer-feedback-data">{"storage":"informatik-datenstrukturen","app":"Networks and rows of data","root":"../../../en/","repository":"lernapps/informatik-datenstrukturen","revision":"a7b2d4f","page":{"title":"What you need here","order":5}}</script>
+<script type="application/json" class="explainer-feedback-data">{"storage":"informatik-datenstrukturen","app":"Networks and rows of data","root":"../../../en/","repository":"lernapps/informatik-datenstrukturen","revision":"1ea915a","page":{"title":"What you need here","order":5}}</script>
 </aside>
 </template>
 <footer class="page-footer"><p>An explainer on lernapps.net · <a href="https://lernapps.net/imprint/">Imprint</a> · <a href="https://lernapps.net/privacy/">Privacy</a></p></footer>

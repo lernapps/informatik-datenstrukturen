@@ -53,19 +53,13 @@ programming. Check yourself quickly:
 
 - **Variables and assignment:** I can create variables in a program, give them values with an assignment
   and change these values. You can practise this in the
-  [programming workshop](https://lernapps.net/coding/en/app/#variable-1).
+  [coding workshop](https://lernapps.net/coding/en/app/#variable-1).
 - **Count-controlled loop:** I can make instructions run several times with a loop that repeats a fixed
   number of times. You need it because it lets you go through every locker of an array.
 
 ### A small program
 
-zahl = 2 creates the variable zahl (German for number) and gives it the value 2. The loop runs the indented line three times; each time zahl grows by 5.:
-
-```python
-zahl = 2
-for i in range(3):
-    zahl = zahl + 5
-```
+As a reminder: zahl = 2 creates the variable zahl (German for number) and gives it the value 2. for i in range(3): runs the indented lines below it several times.
 
 - Exercise `zahl-am-ende` (below)
 
@@ -74,11 +68,11 @@ for i in range(3):
 Picture: Four picture frames: a tree, a graph with cycles, a hypertext of three pages with arrows. The fourth frame is empty, with a question mark. Caption: The gallery of data structures from chapter 1: tree, graph and hypertext. One frame is still empty.
 
 In a tree, a graph and a hypertext you find an element by following a path. But what if the data simply
-stands in a row, like lockers in a corridor? The next page shows you.
+stands in a row, like lockers in the computer room? The next page shows you.
 
 ### Exercise zahl-am-ende
 
-- Task: What value does zahl have after this program? zahl = 2, then three times zahl = zahl + 5.
+- Task: What value does zahl have after this program?
 - Answer format: type a number
 - Solution: 17
 - Explanation: 2 + 5 + 5 + 5 = 17. Each assignment replaces the old value with the new one.

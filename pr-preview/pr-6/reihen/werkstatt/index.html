@@ -14,7 +14,7 @@
     <meta name="robots" content="noindex" />
   </head>
   <body>
-    <p class="explainer-diff-banner" role="status"><strong>Änderungsansicht: Vorschau dieser Version gegen die Basis</strong> (Basis a7b2d4f) <button type="button" class="explainer-diff-toggle" data-off="Ohne Markierung ansehen" data-on="Mit Markierung ansehen" hidden>Ohne Markierung ansehen</button></p>
+    <p class="explainer-diff-banner" role="status"><strong>Änderungsansicht: Vorschau dieser Version gegen die Basis</strong> (Basis 1ea915a) <button type="button" class="explainer-diff-toggle" data-off="Ohne Markierung ansehen" data-on="Mit Markierung ansehen" hidden>Ohne Markierung ansehen</button></p>
 <aside class="explainer-diff-bar" aria-labelledby="diff-bar-title">
 <h2 id="diff-bar-title">Änderungen</h2>
 <div class="explainer-diff-counts" aria-label="Änderungen dieser Seite"></div>
@@ -70,21 +70,21 @@
 <nav class="explainer-toc" aria-label="Auf dieser Seite"><p class="explainer-toc-title">Auf dieser Seite</p><ol><li><a href="#einstieg">Wie oft läuft die Schleife?</a></li><li><a href="#idee">Die Schleife über ein Feld</a></li><li><a href="#werkstatt">In der Programmierwerkstatt</a></li><li><a href="#uebung">Übung</a></li><li><a href="#galerie">Die Galerie ist voll</a></li></ol></nav>
 <section class="explainer-section">
 <h2 id="einstieg">Wie oft läuft die Schleife?</h2>
-<div class="explainer-block" data-block="einstieg/1" data-block-id="d70c6c25" data-block-type="note" data-block-order="1">
+<div class="explainer-block" data-block="einstieg/1" data-block-id="83832236" data-block-type="note" data-block-order="1">
 <div class="explainer-box explainer-note">
 <h3 class="explainer-box-title">Klassenchat 9b</h3>
-<div class="explainer-block" data-block="einstieg/1/1" data-block-id="0aea497a" data-block-type="text" data-block-order="2">
+<div class="explainer-block" data-block="einstieg/1/1" data-block-id="013222ff" data-block-type="text" data-block-order="2">
 <div class="block-text"><p><strong>Frau Berg:</strong> Heute lassen wir den Computer durch alle Fächer gehen, egal wie viele es sind.</p>
 <p><strong>Selin:</strong> Woher weiß das Programm, wie viele Fächer es gibt?</p>
-<p><strong>Frau Berg:</strong> Es fragt nach der Länge des Feldes.</p></div>
+<p><strong>Frau Berg:</strong> Es fragt nach der Länge des Feldes. Probieren wir es mit einem Feld aus fünf Fächern.</p></div>
 </div>
 </div>
 </div>
-<div class="explainer-block" data-block="einstieg/2" data-block-id="eff4e22b" data-block-type="code" data-block-order="3">
+<div class="explainer-block" data-block="einstieg/2" data-block-id="c95a6d3a" data-block-type="code" data-block-order="3">
 <figure class="block-code"><pre role="region" aria-label="Code in python" tabindex="0"><code class="hljs language-python">feld = [<span class="hljs-number">4</span>, <span class="hljs-number">9</span>, <span class="hljs-number">2</span>, <span class="hljs-number">7</span>, <span class="hljs-number">5</span>]
 <span class="hljs-keyword">for</span> i <span class="hljs-keyword">in</span> <span class="hljs-built_in">range</span>(<span class="hljs-built_in">len</span>(feld)):
-    <span class="hljs-built_in">print</span>(feld[i])
-</code></pre><figcaption>len(feld) ist die Länge des Feldes. Die Schleife lässt i nacheinander die Werte 0, 1, 2 … bis Länge − 1 annehmen, also genau alle Indizes. print zeigt den Wert an.</figcaption></figure>
+    feld[i] = feld[i] + <span class="hljs-number">1</span>
+</code></pre><figcaption>Ein Programm, das in jedes Fach eins mehr legt. len(feld) ist die Länge des Feldes.</figcaption></figure>
 </div>
 <div class="explainer-block" data-block="einstieg/3" data-block-id="0c3261d4" data-block-type="number" data-block-order="4">
 <div class="explainer-exercise explainer-question" id="wie-oft">
@@ -113,38 +113,39 @@
 </section>
 <section class="explainer-section">
 <h2 id="idee">Die Schleife über ein Feld</h2>
-<div class="explainer-block" data-block="idee/1" data-block-id="cbb890c1" data-block-type="text" data-block-order="5">
-<div class="block-text"><p>Auf der Seite davor hast du einzelne Elemente mit feld[i] gelesen. Auf dieser Seite gehst du mit einer
-Zählschleife durch <strong>alle</strong> Elemente. Das klappt für jede Länge, weil die Schleife len(feld) benutzt statt
-einer festen Zahl.</p></div>
+<div class="explainer-block" data-block="idee/1" data-block-id="ba496f58" data-block-type="text" data-block-order="5">
+<div class="block-text"><p>Auf der Seite davor hast du mit feld[i] auf ein einzelnes Element zugegriffen. Auf dieser Seite gehst du mit
+einer Zählschleife durch <strong>alle</strong> Elemente. for i in range(len(feld)) lässt i nacheinander die Werte 0, 1, 2 …
+bis Länge − 1 annehmen, also genau alle Indizes. Das klappt für jede Länge, weil die Schleife len(feld)
+benutzt statt einer festen Zahl.</p></div>
 </div>
-<div class="explainer-block" data-block="idee/2" data-block-id="783b0ec4" data-block-type="note" data-block-order="6">
+<div class="explainer-block" data-block="idee/2" data-block-id="3932698e" data-block-type="note" data-block-order="6">
 <div class="explainer-box explainer-note">
 <h3 class="explainer-box-title">Merke</h3>
-<div class="explainer-block" data-block="idee/2/1" data-block-id="000cacee" data-block-type="text" data-block-order="7">
-<div class="block-text"><p>for i in range(len(feld)) geht durch die Indizes 0 bis Länge − 1. Ein Fach mit dem Index len(feld) gibt
-es nicht. feld[len(feld)] ist darum ein Fehler: Das letzte Fach ist feld[len(feld) - 1].</p></div>
+<div class="explainer-block" data-block="idee/2/1" data-block-id="2c2976a1" data-block-type="text" data-block-order="7">
+<div class="block-text"><p>Ein Fach mit dem Index len(feld) gibt es nicht. Das letzte Fach ist feld[len(feld) - 1].</p></div>
 </div>
 </div>
 </div>
 </section>
 <section class="explainer-section">
 <h2 id="werkstatt">In der Programmierwerkstatt</h2>
-<div class="explainer-block" data-block="werkstatt/1" data-block-id="b7324573" data-block-type="text" data-block-order="8">
+<div class="explainer-block" data-block="werkstatt/1" data-block-id="9c82aec1" data-block-type="text" data-block-order="8">
 <div class="block-text"><p>In der Programmierwerkstatt schreibst du dein Programm selbst. So gehst du bei jeder Aufgabe vor:</p>
 <ol>
 <li>Öffne die Aufgabe über ihren Link.</li>
 <li>Lies den Auftrag. Er sagt dir in Schritten, was am Ende in den Fächern oder in einer Variablen stehen soll.</li>
-<li>Schreib das Programm in das Textfeld. Eingerückt wird mit 4 Leerzeichen.</li>
+<li>Schreib das Programm in das Textfeld. Eingerückte Zeilen gehören zur Schleife; nach Enter rückt die Werkstatt
+selbst ein.</li>
 <li>Drück „Start“. Die Werkstatt probiert dein Programm an mehreren Rätseln aus, das sind Felder mit anderen
 Längen und Werten. Es muss bei allen „gelöst“ heißen.</li>
 </ol>
 <p>Die vier Aufgaben:</p>
 <ul>
 <li><a href="https://lernapps.net/coding/app/#feld-1" rel="noopener">Fächer füllen</a>: In Fach i soll i mal 2 liegen, im Programm i * 2.</li>
-<li><a href="https://lernapps.net/coding/app/#feld-2" rel="noopener">Die Summe</a>: Zähl alle Werte in der Variablen summe zusammen.</li>
-<li><a href="https://lernapps.net/coding/app/#feld-3" rel="noopener">Das Größte</a>: Merk dir die größte Zahl in groesste.</li>
-<li><a href="https://lernapps.net/coding/app/#feld-4" rel="noopener">Tauschen</a>: Das erste und das letzte Fach tauschen ihre Zahlen.</li>
+<li><a href="https://lernapps.net/coding/app/#feld-2" rel="noopener">Die Summe</a>: Zähl alle Werte in der Variablen summe zusammen (Summe).</li>
+<li><a href="https://lernapps.net/coding/app/#feld-3" rel="noopener">Das Größte</a>: Merk dir die größte Zahl in der Variablen groesste. Mit if feld[i] &gt; groesste: prüfst du, ob ein Fach eine größere Zahl hat.</li>
+<li><a href="https://lernapps.net/coding/app/#feld-4" rel="noopener">Tauschen</a>: Das erste und das letzte Fach tauschen ihre Zahlen; die Variable merk merkt sich eine Zahl.</li>
 </ul></div>
 </div>
 </section>
@@ -297,7 +298,7 @@ in einer Reihe, und der Index führt dich direkt zum Element.</p></div>
 <span class="explainer-feedback-local">Nur in diesem Browser gespeichert</span>
 <button type="button" class="explainer-feedback-off">Beenden</button>
 </div>
-<script type="application/json" class="explainer-feedback-data">{"storage":"informatik-datenstrukturen","app":"Netze und Reihen von Daten","root":"../../","repository":"lernapps/informatik-datenstrukturen","revision":"a7b2d4f","page":{"title":"Durch alle Fächer gehen","order":7}}</script>
+<script type="application/json" class="explainer-feedback-data">{"storage":"informatik-datenstrukturen","app":"Netze und Reihen von Daten","root":"../../","repository":"lernapps/informatik-datenstrukturen","revision":"1ea915a","page":{"title":"Durch alle Fächer gehen","order":7}}</script>
 </aside>
 </template>
 <footer class="page-footer"><p>Eine Erklär-App auf lernapps.net · <a href="https://lernapps.net/imprint/">Impressum</a> · <a href="https://lernapps.net/privacy/">Datenschutz</a></p></footer>

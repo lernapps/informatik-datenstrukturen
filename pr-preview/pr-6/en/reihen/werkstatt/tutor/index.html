@@ -46,42 +46,43 @@
 <li><code>rechnen-anschaulich</code>: Show numbers of the page as amounts, e.g. “37 is 3 tens and 7 ones”, but never the result of a task. One step per message, never time pressure.</li>
 </ul>
 <h2>Context: the page “Going through every locker”</h2>
-<p>Going through an array with a count-controlled loop: len(feld) and for i in range(len(feld)). Four tasks in the programming workshop.</p>
+<p>Going through an array with a count-controlled loop: len(feld) and for i in range(len(feld)). Four tasks in the coding workshop.</p>
 <h3>How often does the loop run?</h3>
 <p><strong>Remember: Class 9b chat</strong></p>
 <p><strong>Ms Berg:</strong> Today we&#39;ll have the computer go through every locker, however many there are.</p>
 <p><strong>Selin:</strong> How does the program know how many lockers there are?</p>
-<p><strong>Ms Berg:</strong> It asks for the length of the array.</p>
-<p>len(feld) is the length of the array. The loop makes i take the values 0, 1, 2 … up to length − 1, which is exactly every index. print shows the value.:</p>
+<p><strong>Ms Berg:</strong> It asks for the length of the array. Let&#39;s try it with an array of five lockers.</p>
+<p>A program that puts one more into each locker. len(feld) is the length of the array.:</p>
 <pre><code class="language-python">feld = [4, 9, 2, 7, 5]
 for i in range(len(feld)):
-    print(feld[i])
+    feld[i] = feld[i] + 1
 </code></pre>
 <ul>
 <li>Exercise <code>wie-oft</code> (below)</li>
 </ul>
 <h3>The loop over an array</h3>
-<p>On the page before, you read single elements with feld[i]. On this page you go through <strong>all</strong> elements
-with a count-controlled loop. This works for any length, because the loop uses len(feld) instead of a fixed
-number.</p>
+<p>On the page before, you used feld[i] to reach a single element. On this page you go through <strong>all</strong>
+elements with a count-controlled loop. for i in range(len(feld)) makes i take the values 0, 1, 2 … up to
+length − 1, which is exactly every index. This works for any length, because the loop uses len(feld) instead
+of a fixed number.</p>
 <p><strong>Remember: Remember</strong></p>
-<p>for i in range(len(feld)) goes through the indices 0 to length − 1. There is no locker with the index
-len(feld). So feld[len(feld)] is an error: the last locker is feld[len(feld) - 1].</p>
-<h3>In the programming workshop</h3>
-<p>In the programming workshop you write your program yourself. This is how you work on each task:</p>
+<p>There is no locker with the index len(feld). The last locker is feld[len(feld) - 1].</p>
+<h3>In the coding workshop</h3>
+<p>In the coding workshop you write your program yourself. This is how you work on each task:</p>
 <ol>
 <li>Open the task with its link.</li>
 <li>Read the task. It tells you in steps what should be in the lockers or in a variable at the end.</li>
-<li>Write the program in the text box. Indent with 4 spaces.</li>
+<li>Write the program in the text box. Indented lines belong to the loop; after Enter the workshop indents for
+you.</li>
 <li>Press “Run”. The workshop tries your program on several puzzles, which are arrays with other lengths and values. All
 of them have to say “solved”.</li>
 </ol>
 <p>The four tasks:</p>
 <ul>
 <li><a href="https://lernapps.net/coding/en/app/#feld-1">Filling lockers</a>: locker i should hold i times 2, in the program i * 2.</li>
-<li><a href="https://lernapps.net/coding/en/app/#feld-2">The sum</a>: add up all the values in the variable summe.</li>
-<li><a href="https://lernapps.net/coding/en/app/#feld-3">The largest</a>: remember the largest number in groesste.</li>
-<li><a href="https://lernapps.net/coding/en/app/#feld-4">Swapping</a>: the first and the last locker swap their numbers.</li>
+<li><a href="https://lernapps.net/coding/en/app/#feld-2">The sum</a>: add up all the values in the variable summe (German for sum).</li>
+<li><a href="https://lernapps.net/coding/en/app/#feld-3">The largest</a>: remember the largest number in the variable groesste (largest). With if feld[i] &gt; groesste: you check whether a locker holds a larger number.</li>
+<li><a href="https://lernapps.net/coding/en/app/#feld-4">Swapping</a>: the first and the last locker swap their numbers; the variable merk (remember) keeps one number.</li>
 </ul>
 <h3>Practice</h3>
 <ul>
