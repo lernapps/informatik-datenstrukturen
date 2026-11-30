@@ -200,9 +200,10 @@ Auftraggeber ist der Orchestrator (lernapps/apps#509), seine Worte vom 2026-11-3
 - [x] Wiederholung reihen/das-brauchst-du (recap variable, wiederholung-feste-anzahl): Figuren der 9b, klasse-9b.svg mit Herkunft, Galerie Stand 3; kein Sub-Agent
 - [x] Seite reihen/werkstatt (feld-array): for i in range(len(feld)) erklären, feld-1 bis feld-4 erklärt und verlinkt (de/en), Code lesen, Tauschen ordnen, feld[len(feld)] als Fehler, Galerie Stand 4, Rückblick; kein Sub-Agent
 <!-- tasks: slices (3 added): one per competency, as written in Plan -->
-- [ ] **Checkpoint:** the pattern page, after the first slice. A slice in a pattern the app already has: show it to
+- [x] **Checkpoint:** the pattern page, after the first slice. A slice in a pattern the app already has: show it to
       the creator and go on. A new pattern: load skill `lernapps-learner-check`, do its learner check, fix what it
       finds, then ask the creator whether the others may follow it, and wait.
+      Creator: Musterseite reihen/feld ist angenommen; das-brauchst-du und werkstatt folgen diesem Muster.
 - [ ] Update the content guide so that it describes the app as it is now (`app-content-matches`).
 - [ ] Run `npx --no -- lernapps check` until it passes.
 - [ ] Look at every changed screen, at 360 px and on a desktop, as "Look at the app" of skill `lernapps-cli` says.
