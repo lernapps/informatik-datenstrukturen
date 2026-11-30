@@ -25,13 +25,17 @@ blocks:
 
                 **Jona:** Hier ist der Busplan. Jede Linie ist eine direkte Fahrt ohne Halt dazwischen.
 
-                **Mia:** Sieht aus wie unser Zimmerbaum vom Seeberg!
+                **Mia:** Sieht aus wie Frau Bergs Zimmerbaum von der Klassenfahrt!
               en: |
                 **Selin:** Swimming pool on Saturday? Let's meet at the station.
 
                 **Jona:** Here is the bus map. Each line is a direct ride with no stop in between.
 
-                **Mia:** Looks like our room tree from Seeberg!
+                **Mia:** Looks like Ms Berg's room tree from the school trip!
+      - type: text
+        text:
+          de: Ein Baum ist ein Netz aus Knoten (den Kästchen) und Kanten (den Strichen), in dem von oben genau ein Weg zu jedem Knoten führt.
+          en: A tree is a network of nodes (the boxes) and edges (the lines) in which exactly one path leads from the top to each node.
       - type: true-false
         id: busnetz-baum
         text:
@@ -57,23 +61,54 @@ blocks:
           de: Kommst du vom Bahnhof zum Bahnhof zurück, ohne eine Linie zweimal zu fahren?
           en: Can you get from the station back to the station without using a line twice?
         explanation:
-          de: "Bahnhof, Markt, Schule, Park und wieder Bahnhof: Diese Fahrt führt im Kreis zurück. In einem Baum geht das nicht: Dort führt von der Wurzel genau ein Weg zu jedem Knoten."
-          en: "Station, Market, School, Park and back to Station: this ride goes round in a loop. That is not possible in a tree: there, exactly one path leads from the root to each node."
+          de: "Bahnhof, Markt, Schule, Park und wieder Bahnhof: Diese Fahrt führt zum Start zurück. In einem Baum geht das nicht: Dort führt von oben genau ein Weg zu jedem Knoten."
+          en: "Station, Market, School, Park and back to Station: this ride goes round in a loop. That is not possible in a tree: there, exactly one path leads from the top to each node."
   - type: section
     id: idee
     title:
       de: Knoten, Kanten, Wege
       en: Nodes, edges, paths
     blocks:
+      - type: labelled-figure
+        image: images/baum-zimmer.svg
+        alt:
+          de: "Ein Baum. Oben steht 6b. Drei Linien führen nach unten zu den Zimmern 13, 22 und 9. Unter Zimmer 13 stehen Jona und Tom, unter 22 Selin und Mia, unter 9 Ben und Ali. Die Kästchen ganz unten haben einen gestrichelten Rand."
+          en: "A tree. At the top it says 6b. Three lines lead down to the rooms 13, 22 and 9. Below room 13 are Jona and Tom, below 22 Selin and Mia, below 9 Ben and Ali. The boxes at the very bottom have a dashed border."
+        caption:
+          de: Frau Bergs Zimmerplan als Baum. Die Zahlen 1 bis 4 zeigen die Teile des Baums.
+          en: Ms Berg's room plan as a tree. The numbers 1 to 4 show the parts of the tree.
+        labels:
+          - x: 66
+            y: 12
+            text:
+              de: "Wurzel: der oberste Knoten, hellblau"
+              en: "root: the top node, light blue"
+          - x: 67
+            y: 27
+            text:
+              de: "Kante: eine Linie zwischen zwei Knoten"
+              en: "edge: a line between two nodes"
+          - x: 5
+            y: 38
+            text:
+              de: "Knoten: ein Kästchen im Baum"
+              en: "node: a box in the tree"
+          - x: 97
+            y: 69
+            text:
+              de: "Blatt: ein Knoten ohne Knoten darunter, gestrichelt"
+              en: "leaf: a node with no nodes below it, dashed"
+        source:
+          de: "eigene Zeichnung, Oliver Jägle (aus „Daten darstellen und codieren“)"
+          en: "own drawing, Oliver Jägle (from “Representing and encoding data”)"
+        licence: CC-BY-4.0
       - type: text
         text:
           de: |
-            Auf dieser Seite lernst du, Netze wie das Busnetz als **Graph** darzustellen. Den Baum kennst du schon: Er
-            hat Knoten und Kanten, und von der Wurzel führt genau ein Weg zu jedem Blatt. Im Busnetz gibt es keine
+            Netze wie das Busnetz heißen **Graph**. Im Busnetz gibt es keine
             Wurzel, und manche Fahrten führen zurück zum Start.
           en: |
-            On this page you will learn to show networks like the bus network as a **graph**. You already know the
-            tree: it has nodes and edges, and exactly one path leads from the root to each leaf. In the bus network
+            Networks like the bus network are called a **graph**. In the bus network
             there is no root, and some rides lead back to the start.
       - type: definition
         term:
@@ -139,10 +174,10 @@ blocks:
             text:
               de: |
                 Ein Baum ist ein Graph, in dem alle Knoten verbunden sind und es **keinen Kreis** gibt. Darum führt im Baum genau ein Weg zu jedem Knoten, im Graphen oft
-                mehrere. Achtung: Das Wort Graph meint hier kein Diagramm wie in Mathe, sondern ein Netz.
+                mehrere. Ein Baum mit n Knoten hat n − 1 Kanten. Achtung: Das Wort Graph meint hier kein Diagramm wie in Mathe, sondern ein Netz.
               en: |
                 A tree is a graph in which all nodes are joined up and there is **no cycle**. That is why in a tree exactly one path leads to each node, and in a
-                graph there are often several. Careful: the word graph here does not mean a chart like in maths, but a network.
+                graph there are often several. A tree with n nodes has n − 1 edges. Careful: the word graph here does not mean a chart like in maths, but a network.
   - type: section
     id: unplugged
     title:
@@ -322,8 +357,8 @@ blocks:
           en: A network with 5 nodes and 5 edges cannot be a tree.
         answer: true
         hint:
-          de: "Erinnere dich an den Zimmerbaum: Wie viele Kanten hat ein Baum im Vergleich zu seinen Knoten?"
-          en: "Remember the room tree: how many edges does a tree have compared with its nodes?"
+          de: "Lies noch einmal den Merke-Kasten: Wie viele Kanten hat ein Baum im Vergleich zu seinen Knoten?"
+          en: "Read the Remember box again: how many edges does a tree have compared with its nodes?"
         explanation:
           de: Ein Baum hat immer eine Kante weniger als Knoten, bei 5 Knoten also 4 Kanten. Mit einer fünften Kante entsteht ein Kreis.
           en: A tree always has one edge fewer than nodes, so 4 edges for 5 nodes. A fifth edge makes a cycle.
