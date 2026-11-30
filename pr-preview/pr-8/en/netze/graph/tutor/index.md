@@ -118,7 +118,7 @@ Next, Jona, Selin and Mia link their pages. A link only goes one way, like a one
 - Task: Mia is right. The bus network is a tree.
 - Answer format: choose “true” or “false”
 - Solution: The statement is false.
-- Explanation: Station, Market, School, Park and back to Station: this ride goes round in a loop. That is not possible in a tree: there, exactly one path leads from the root to each node.
+- Explanation: Station, Market, School, Park and back to Station: this ride goes round in a loop. That is not possible in a tree: there, exactly one path leads from the top to each node.
 - The app's hint: Can you get from the station back to the station without using a line twice?
 - Link: [../?via=tutor#busnetz-baum](../?via=tutor#busnetz-baum)
 

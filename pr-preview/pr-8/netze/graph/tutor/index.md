@@ -118,7 +118,7 @@ Als Nächstes verlinken Jona, Selin und Mia ihre Seiten. Ein Verweis (Link) füh
 - Aufgabe: Mia hat recht. Das Busnetz ist ein Baum.
 - Antwortformat: „Stimmt“ oder „Stimmt nicht“ wählen
 - Lösung: Die Aussage stimmt nicht.
-- Erklärung: Bahnhof, Markt, Schule, Park und wieder Bahnhof: Diese Fahrt führt im Kreis zurück. In einem Baum geht das nicht: Dort führt von der Wurzel genau ein Weg zu jedem Knoten.
+- Erklärung: Bahnhof, Markt, Schule, Park und wieder Bahnhof: Diese Fahrt führt zum Start zurück. In einem Baum geht das nicht: Dort führt von oben genau ein Weg zu jedem Knoten.
 - Tipp der App: Kommst du vom Bahnhof zum Bahnhof zurück, ohne eine Linie zweimal zu fahren?
 - Link: [../?via=tutor#busnetz-baum](../?via=tutor#busnetz-baum)
 
