@@ -57,8 +57,8 @@ blocks:
           de: Kommst du vom Bahnhof zum Bahnhof zurück, ohne eine Linie zweimal zu fahren?
           en: Can you get from the station back to the station without using a line twice?
         explanation:
-          de: "Bahnhof, Markt, Schule, Park und wieder Bahnhof: Diese Fahrt führt im Kreis zurück. In einem Baum geht das nicht: Dort führt von der Wurzel genau ein Weg zu jedem Knoten."
-          en: "Station, Market, School, Park and back to Station: this ride goes round in a loop. That is not possible in a tree: there, exactly one path leads from the root to each node."
+          de: "Bahnhof, Markt, Schule, Park und wieder Bahnhof: Diese Fahrt führt zum Start zurück. In einem Baum geht das nicht: Dort führt von oben genau ein Weg zu jedem Knoten."
+          en: "Station, Market, School, Park and back to Station: this ride goes round in a loop. That is not possible in a tree: there, exactly one path leads from the top to each node."
   - type: section
     id: idee
     title:
