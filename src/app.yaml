@@ -15,7 +15,7 @@ intro:
     Class 7b is making plans in the class chat: how do you get to the swimming pool by bus? Who knows whom? And how do
     you build a town guide where you click from page to page? For this you will get to know networks made of nodes
     and edges: the graph and the hypertext. Two years later, in 9b, the data stands in a row: in numbered lockers and
-    in an array that you go through in the programming workshop. You first lay out each structure without a computer,
+    in an array that you go through in the coding workshop. You first lay out each structure without a computer,
     then build it on the computer. For ages 12 to 16.
 languages: [de, en]
 tasks: { start: first }
