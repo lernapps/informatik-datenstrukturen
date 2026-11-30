@@ -5,4 +5,15 @@ title:
 summary:
   de: Eine Reihe nummerierter Schließfächer wird ein Feld. Der Index ist die Hausnummer des Elements.
   en: A row of numbered lockers becomes an array. The index is the house number of the element.
-pages: [das-brauchst-du, feld]
+pages: [das-brauchst-du, feld, werkstatt]
+selfAssessment:
+  pages:
+    - exercises:
+        - /reihen/feld/#wert-lesen
+        - /reihen/feld/#wert-lesen
+        - /reihen/feld/#letzter-index
+    - exercises:
+        - /reihen/feld/#index-von-5
+        - /reihen/werkstatt/#summe-lesen
+        - /reihen/werkstatt/#wie-oft
+        - /reihen/werkstatt/#tauschen-ordnen

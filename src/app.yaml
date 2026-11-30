@@ -8,13 +8,15 @@ intro:
   de: |
     Die Klasse 7b plant im Klassenchat: Wie kommt man mit dem Bus zum Schwimmbad? Wer kennt wen? Und wie baut man
     einen Stadtführer, in dem man von Seite zu Seite klickt? Dafür lernst du Netze aus Knoten und Kanten kennen: den
-    Graphen und den Hypertext. Du legst sie erst mit Fäden und Karten und baust sie dann am Rechner. Für die Klassen 7
-    und 8. Ein zweites Kapitel über Daten in einer Reihe kommt später dazu.
+    Graphen und den Hypertext. Zwei Jahre später, in der 9b, stehen die Daten in einer Reihe: in nummerierten
+    Schließfächern und in einem Feld, das du in der Programmierwerkstatt durchläufst. Jede Struktur legst du erst ohne
+    Rechner und baust sie dann am Rechner. Für die Klassen 7 bis 10.
   en: |
     Class 7b is making plans in the class chat: how do you get to the swimming pool by bus? Who knows whom? And how do
     you build a town guide where you click from page to page? For this you will get to know networks made of nodes
-    and edges: the graph and the hypertext. First you lay them out with string and cards, then you build them on the
-    computer. For ages 12 to 14. A second chapter about data in a row will follow later.
+    and edges: the graph and the hypertext. Two years later, in 9b, the data stands in a row: in numbered lockers and
+    in an array that you go through in the programming workshop. You first lay out each structure without a computer,
+    then build it on the computer. For ages 12 to 16.
 languages: [de, en]
 tasks: { start: first }
 chapters: [netze, reihen]

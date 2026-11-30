@@ -1,0 +1,259 @@
+# yaml-language-server: $schema=../../node_modules/@lernapps/app-templates/runtime/explainer/explainer.v2.schema.json
+title:
+  de: Durch alle Fächer gehen
+  en: Going through every locker
+description:
+  de: "Ein Feld mit einer Zählschleife durchlaufen: len(feld) und for i in range(len(feld)). Vier Aufgaben in der Programmierwerkstatt."
+  en: "Going through an array with a count-controlled loop: len(feld) and for i in range(len(feld)). Four tasks in the programming workshop."
+competencies: [feld-array]
+blocks:
+  - type: section
+    id: einstieg
+    title:
+      de: Wie oft läuft die Schleife?
+      en: How often does the loop run?
+    blocks:
+      - type: note
+        title:
+          de: Klassenchat 9b
+          en: Class 9b chat
+        blocks:
+          - type: text
+            text:
+              de: |
+                **Frau Berg:** Heute lassen wir den Computer durch alle Fächer gehen, egal wie viele es sind.
+
+                **Selin:** Woher weiß das Programm, wie viele Fächer es gibt?
+
+                **Frau Berg:** Es fragt nach der Länge des Feldes.
+              en: |
+                **Ms Berg:** Today we'll have the computer go through every locker, however many there are.
+
+                **Selin:** How does the program know how many lockers there are?
+
+                **Ms Berg:** It asks for the length of the array.
+      - type: code
+        language: python
+        code: |
+          feld = [4, 9, 2, 7, 5]
+          for i in range(len(feld)):
+              print(feld[i])
+        caption:
+          de: "len(feld) ist die Länge des Feldes. Die Schleife lässt i nacheinander die Werte 0, 1, 2 … bis Länge − 1 annehmen, also genau alle Indizes. print zeigt den Wert an."
+          en: "len(feld) is the length of the array. The loop makes i take the values 0, 1, 2 … up to length − 1, which is exactly every index. print shows the value."
+      - type: number
+        id: wie-oft
+        text:
+          de: "Das Feld ist feld = [4, 9, 2, 7, 5]. Wie oft läuft die Schleife for i in range(len(feld))?"
+          en: "The array is feld = [4, 9, 2, 7, 5]. How often does the loop for i in range(len(feld)) run?"
+        answer: 5
+        tolerance: 0
+        mistakes:
+          - answer: 4
+            message:
+              de: 4 ist der letzte Index. Die Schleife läuft für i = 0, 1, 2, 3 und 4, also einmal je Element.
+              en: 4 is the last index. The loop runs for i = 0, 1, 2, 3 and 4, so once for each element.
+          - answer: 6
+            message:
+              de: range(5) hört vor der 5 auf. Es gibt 5 Durchläufe, für i = 0 bis 4.
+              en: range(5) stops before 5. There are 5 runs, for i = 0 to 4.
+        explanation:
+          de: "len(feld) ist 5, also läuft die Schleife 5-mal: einmal für jedes Element."
+          en: "len(feld) is 5, so the loop runs 5 times: once for each element."
+  - type: section
+    id: idee
+    title:
+      de: Die Schleife über ein Feld
+      en: The loop over an array
+    blocks:
+      - type: text
+        text:
+          de: |
+            Auf der Seite davor hast du einzelne Elemente mit feld[i] gelesen. Auf dieser Seite gehst du mit einer
+            Zählschleife durch **alle** Elemente. Das klappt für jede Länge, weil die Schleife len(feld) benutzt statt
+            einer festen Zahl.
+          en: |
+            On the page before, you read single elements with feld[i]. On this page you go through **all** elements
+            with a count-controlled loop. This works for any length, because the loop uses len(feld) instead of a fixed
+            number.
+      - type: note
+        title:
+          de: Merke
+          en: Remember
+        blocks:
+          - type: text
+            text:
+              de: |
+                for i in range(len(feld)) geht durch die Indizes 0 bis Länge − 1. Ein Fach mit dem Index len(feld) gibt
+                es nicht. feld[len(feld)] ist darum ein Fehler: Das letzte Fach ist feld[len(feld) - 1].
+              en: |
+                for i in range(len(feld)) goes through the indices 0 to length − 1. There is no locker with the index
+                len(feld). So feld[len(feld)] is an error: the last locker is feld[len(feld) - 1].
+  - type: section
+    id: werkstatt
+    title:
+      de: In der Programmierwerkstatt
+      en: In the programming workshop
+    blocks:
+      - type: text
+        text:
+          de: |
+            In der Programmierwerkstatt schreibst du dein Programm selbst. So gehst du bei jeder Aufgabe vor:
+
+            1. Öffne die Aufgabe über ihren Link.
+            2. Lies den Auftrag. Er sagt dir in Schritten, was am Ende in den Fächern liegen soll.
+            3. Schreib das Programm in das Textfeld. Eingerückt wird mit 4 Leerzeichen.
+            4. Drück „Start“. Die Werkstatt probiert dein Programm an mehreren Rätseln aus, das sind Felder mit anderen
+               Längen. Es muss bei allen „gelöst“ heißen.
+
+            Die vier Aufgaben:
+
+            - [Fächer füllen](https://lernapps.net/coding/app/#feld-1): In Fach i soll i · 2 liegen.
+            - [Die Summe](https://lernapps.net/coding/app/#feld-2): Zähl alle Werte in der Variablen summe zusammen.
+            - [Das Größte](https://lernapps.net/coding/app/#feld-3): Merk dir die größte Zahl in groesste.
+            - [Tauschen](https://lernapps.net/coding/app/#feld-4): Das erste und das letzte Fach tauschen ihre Zahlen.
+          en: |
+            In the programming workshop you write your program yourself. This is how you work on each task:
+
+            1. Open the task with its link.
+            2. Read the task. It tells you in steps what should be in the lockers at the end.
+            3. Write the program in the text box. Indent with 4 spaces.
+            4. Press “Run”. The workshop tries your program on several puzzles, which are arrays of other lengths. All
+               of them have to say “solved”.
+
+            The four tasks:
+
+            - [Filling lockers](https://lernapps.net/coding/en/app/#feld-1): locker i should hold i · 2.
+            - [The sum](https://lernapps.net/coding/en/app/#feld-2): add up all the values in the variable summe.
+            - [The largest](https://lernapps.net/coding/en/app/#feld-3): remember the largest number in groesste.
+            - [Swapping](https://lernapps.net/coding/en/app/#feld-4): the first and the last locker swap their numbers.
+  - type: section
+    id: uebung
+    title:
+      de: Übung
+      en: Practice
+    blocks:
+      - type: number
+        id: summe-lesen
+        text:
+          de: Welchen Wert hat summe am Ende dieses Programms?
+          en: What value does summe have at the end of this program?
+        material:
+          - type: code
+            language: python
+            code: |
+              feld = [4, 1, 7]
+              summe = 0
+              for i in range(len(feld)):
+                  summe = summe + feld[i]
+            caption:
+              de: Ein Programm, das die Werte eines Feldes zusammenzählt.
+              en: A program that adds up the values of an array.
+        answer: 12
+        tolerance: 0
+        mistakes:
+          - answer: 5
+            message:
+              de: Du hast das letzte Element vergessen. Die Schleife läuft auch für i = 2, das ist die 7.
+              en: You forgot the last element. The loop also runs for i = 2, which is the 7.
+          - answer: 3
+            message:
+              de: Du hast die Indizes 0 + 1 + 2 addiert. Zur summe kommt feld[i] dazu, der Wert im Fach.
+              en: You added the indices 0 + 1 + 2. What is added to summe is feld[i], the value in the locker.
+        explanation:
+          de: "summe wird nacheinander 0 + 4 = 4, dann 4 + 1 = 5, dann 5 + 7 = 12."
+          en: "summe becomes 0 + 4 = 4, then 4 + 1 = 5, then 5 + 7 = 12."
+      - type: ordering
+        id: tauschen-ordnen
+        text:
+          de: Das erste und das letzte Fach sollen ihre Zahlen tauschen. Bring die Zeilen in die richtige Reihenfolge.
+          en: The first and the last locker should swap their numbers. Put the lines in the right order.
+        items:
+          - { de: "merk = feld[0]", en: "merk = feld[0]" }
+          - { de: "feld[0] = feld[len(feld) - 1]", en: "feld[0] = feld[len(feld) - 1]" }
+          - { de: "feld[len(feld) - 1] = merk", en: "feld[len(feld) - 1] = merk" }
+        hint:
+          de: Was passiert mit der Zahl aus Fach 0, wenn du zuerst etwas anderes hineinlegst?
+          en: What happens to the number from locker 0 if you put something else in first?
+        explanation:
+          de: Zuerst merkst du dir die Zahl aus Fach 0, sonst ist sie nach dem Überschreiben weg. Dann kommt die letzte Zahl nach vorn und merk nach hinten.
+          en: First you remember the number from locker 0, otherwise it is gone once you overwrite it. Then the last number moves to the front and merk to the back.
+      - type: single-choice
+        id: zu-weit
+        text:
+          de: "Das Feld ist feld = [5, 8, 1]. Was passiert bei feld[len(feld)]?"
+          en: "The array is feld = [5, 8, 1]. What happens with feld[len(feld)]?"
+        options:
+          - text:
+              de: Das Programm meldet einen Fehler.
+              en: The program reports an error.
+            correct: true
+            info:
+              de: len(feld) ist 3. Die Indizes gehen nur von 0 bis 2, ein Fach 3 gibt es nicht.
+              en: len(feld) is 3. The indices only go from 0 to 2; there is no locker 3.
+          - text:
+              de: Es liefert die 1.
+              en: It gives the 1.
+            correct: false
+            info:
+              de: Die 1 ist feld[2], das letzte Element. Dafür schreibt man feld[len(feld) - 1].
+              en: The 1 is feld[2], the last element. For that you write feld[len(feld) - 1].
+          - text:
+              de: Es liefert die 3.
+              en: It gives the 3.
+            correct: false
+            info:
+              de: 3 ist die Länge, kein Element. Im Feld steht keine 3.
+              en: 3 is the length, not an element. There is no 3 in the array.
+        explanation:
+          de: Ein Feld der Länge 3 hat die Indizes 0, 1 und 2. Wer feld[len(feld)] liest, greift ein Fach zu weit.
+          en: An array of length 3 has the indices 0, 1 and 2. Reading feld[len(feld)] reaches one locker too far.
+  - type: section
+    id: galerie
+    title:
+      de: Die Galerie ist voll
+      en: The gallery is complete
+    blocks:
+      - type: figure
+        image: images/galerie-4.svg
+        alt:
+          de: "Vier Bilderrahmen: ein Baum, ein Graph mit Kreisen, ein Hypertext aus drei Seiten mit Pfeilen und eine Reihe aus vier Fächern mit den Nummern 0 bis 3."
+          en: "Four picture frames: a tree, a graph with cycles, a hypertext of three pages with arrows, and a row of four lockers numbered 0 to 3."
+        caption:
+          de: Die Galerie der Datenstrukturen. Neu ist das Feld im vierten Rahmen.
+          en: The gallery of data structures. The array in the fourth frame is new.
+        source:
+          de: eigene Zeichnung, Oliver Jägle
+          en: own drawing, Oliver Jägle
+        licence: CC-BY-4.0
+      - type: table
+        caption:
+          de: Wie finde ich ein Element?
+          en: How do I find an element?
+        header:
+          - { de: Struktur, en: Structure }
+          - { de: So findest du ein Element, en: How you find an element }
+        rows:
+          - - { de: Baum, en: tree }
+            - {
+                de: "Von der Wurzel aus nach unten: Es gibt genau einen Weg.",
+                en: "From the root downwards: there is exactly one path.",
+              }
+          - - { de: Graph, en: graph }
+            - de: "Von einem Knoten aus den Kanten folgen und merken, wo du schon warst. Nimm den Weg mit den wenigsten Kanten."
+              en: "Follow the edges from a node and remember where you have been. Take the path with the fewest edges."
+          - - { de: Hypertext, en: hypertext }
+            - {
+                de: "Bei der Startseite beginnen und den Links in ihrer Richtung folgen.",
+                en: "Start at the home page and follow the links in their direction.",
+              }
+          - - { de: Feld, en: array }
+            - { de: "Direkt über den Index, ohne Weg: feld[i].", en: "Directly by the index, with no path: feld[i]." }
+      - type: text
+        text:
+          de: |
+            Rückblick: Im ersten Kapitel hast du Netze gebaut, in denen du Wegen folgst. In diesem Kapitel stehen die Daten
+            in einer Reihe, und der Index führt dich direkt zum Element.
+          en: |
+            Looking back: in the first chapter you built networks where you follow paths. In this chapter the data
+            stands in a row, and the index takes you straight to the element.
