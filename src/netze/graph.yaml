@@ -32,6 +32,10 @@ blocks:
                 **Jona:** Here is the bus map. Each line is a direct ride with no stop in between.
 
                 **Mia:** Looks like Ms Berg's room tree from the school trip!
+      - type: text
+        text:
+          de: Ein Baum ist ein Netz aus Knoten (den Kästchen) und Kanten (den Strichen), in dem von oben genau ein Weg zu jedem Knoten führt.
+          en: A tree is a network of nodes (the boxes) and edges (the lines) in which exactly one path leads from the top to each node.
       - type: true-false
         id: busnetz-baum
         text:
@@ -101,12 +105,10 @@ blocks:
       - type: text
         text:
           de: |
-            Auf dieser Seite lernst du, Netze wie das Busnetz als **Graph** darzustellen. Der Baum im Bild hat
-            Knoten und Kanten, und von der Wurzel führt genau ein Weg zu jedem Blatt. Im Busnetz gibt es keine
+            Netze wie das Busnetz heißen **Graph**. Im Busnetz gibt es keine
             Wurzel, und manche Fahrten führen zurück zum Start.
           en: |
-            On this page you will learn to show networks like the bus network as a **graph**. The tree in the
-            picture has nodes and edges, and exactly one path leads from the root to each leaf. In the bus network
+            Networks like the bus network are called a **graph**. In the bus network
             there is no root, and some rides lead back to the start.
       - type: definition
         term:
