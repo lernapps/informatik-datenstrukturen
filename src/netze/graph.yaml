@@ -25,13 +25,13 @@ blocks:
 
                 **Jona:** Hier ist der Busplan. Jede Linie ist eine direkte Fahrt ohne Halt dazwischen.
 
-                **Mia:** Wie Frau Bergs Zimmerplan von der Klassenfahrt!
+                **Mia:** Sieht aus wie Frau Bergs Zimmerbaum von der Klassenfahrt!
               en: |
                 **Selin:** Swimming pool on Saturday? Let's meet at the station.
 
                 **Jona:** Here is the bus map. Each line is a direct ride with no stop in between.
 
-                **Mia:** Looks like Ms Berg's room plan from the school trip!
+                **Mia:** Looks like Ms Berg's room tree from the school trip!
       - type: true-false
         id: busnetz-baum
         text:
@@ -65,16 +65,6 @@ blocks:
       de: Knoten, Kanten, Wege
       en: Nodes, edges, paths
     blocks:
-      - type: text
-        text:
-          de: |
-            Auf dieser Seite lernst du, Netze wie das Busnetz als **Graph** darzustellen. Den Baum kennst du schon: Er
-            hat Knoten und Kanten, und von der Wurzel führt genau ein Weg zu jedem Blatt. Im Busnetz gibt es keine
-            Wurzel, und manche Fahrten führen zurück zum Start.
-          en: |
-            On this page you will learn to show networks like the bus network as a **graph**. You already know the
-            tree: it has nodes and edges, and exactly one path leads from the root to each leaf. In the bus network
-            there is no root, and some rides lead back to the start.
       - type: labelled-figure
         image: images/baum-zimmer.svg
         alt:
@@ -108,6 +98,16 @@ blocks:
           de: "eigene Zeichnung, Oliver Jägle (aus „Daten darstellen und codieren“)"
           en: "own drawing, Oliver Jägle (from “Representing and encoding data”)"
         licence: CC-BY-4.0
+      - type: text
+        text:
+          de: |
+            Auf dieser Seite lernst du, Netze wie das Busnetz als **Graph** darzustellen. Der Baum im Bild hat
+            Knoten und Kanten, und von der Wurzel führt genau ein Weg zu jedem Blatt. Im Busnetz gibt es keine
+            Wurzel, und manche Fahrten führen zurück zum Start.
+          en: |
+            On this page you will learn to show networks like the bus network as a **graph**. The tree in the
+            picture has nodes and edges, and exactly one path leads from the root to each leaf. In the bus network
+            there is no root, and some rides lead back to the start.
       - type: definition
         term:
           de: Graph

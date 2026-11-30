@@ -6,17 +6,17 @@ title:
   en: Networks and rows of data
 intro:
   de: |
-    Jona, Selin und Mia aus der Klasse 7b planen im Klassenchat: Wie kommt man mit dem Bus zum Schwimmbad? Wer kennt
-    wen? Und wie baut man einen Stadtführer, in dem man von Seite zu Seite klickt? Ihre Lehrerin ist Frau Berg. Dafür lernst du Netze aus Knoten und Kanten kennen: den
-    Graphen und den Hypertext. Zwei Jahre später, in der 9b, stehen die Daten in einer Reihe: in nummerierten
-    Schließfächern und in einem Feld, das du in der Programmierwerkstatt durchläufst. Jede Struktur legst du erst ohne
-    Rechner und baust sie dann am Rechner. Für die Klassen 7 bis 10.
+    Jona, Selin und Mia aus der Klasse 7b planen im Klassenchat Busfahrten, Freundschaften und einen Stadtführer. Ihre
+    Lehrerin ist Frau Berg: Auf der Klassenfahrt hat sie die Zimmer als Zimmerbaum gezeichnet. Du lernst Netze aus
+    Knoten und Kanten kennen, den Graphen und den Hypertext. Zwei Jahre später, in der 9b, stehen die Daten in einer
+    Reihe: in Schließfächern und in einem Feld, das du in der Programmierwerkstatt durchläufst. Jede Struktur legst du
+    erst ohne Rechner aus und baust sie dann am Rechner (Klassen 7 bis 10).
   en: |
-    Jona, Selin and Mia from class 7b are making plans in the class chat: how do you get to the swimming pool by bus?
-    Who knows whom? And how do you build a town guide where you click from page to page? Their teacher is Ms Berg. For this you will get to know networks made of nodes
-    and edges: the graph and the hypertext. Two years later, in 9b, the data stands in a row: in numbered lockers and
-    in an array that you go through in the coding workshop. You first lay out each structure without a computer,
-    then build it on the computer. For ages 12 to 16.
+    Jona, Selin and Mia from class 7b make plans in the class chat for bus rides, friendships and a town guide. Their
+    teacher is Ms Berg: on the school trip she drew the rooms as a room tree. You get to know networks made of nodes
+    and edges, the graph and the hypertext. Two years later, in 9b, the data stands in a row: in lockers and in an
+    array that you go through in the coding workshop. You first lay out each structure without a computer, then build
+    it on the computer (grades 7 to 10).
 languages: [de, en]
 tasks: { start: first }
 chapters: [netze, reihen]
