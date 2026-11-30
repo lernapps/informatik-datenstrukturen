@@ -49,8 +49,10 @@ Nennt die Adresse dieser Seite `bedarf=`, gilt jeder Abschnitt, den sie nennt, m
 
 ### Kapitel „Daten in einer Reihe: das Feld“
 
-- keine Selbsteinschätzung
+- Selbsteinschätzung des Kapitels
+- „Das brauchst du hier“
 - „Fächer mit Nummern“
+- „Durch alle Fächer gehen“
 
 ## Die Aufgaben dieser Selbsteinschätzung
 

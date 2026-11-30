@@ -49,8 +49,10 @@ If the address of this page names `bedarf=`, each section it names holds, severa
 
 ### Chapter “Data in a row: the array”
 
-- no self-assessment
+- self-assessment of the chapter
+- “What you need here”
 - “Lockers with numbers”
+- “Going through every locker”
 
 ## The tasks of this self-assessment
 
