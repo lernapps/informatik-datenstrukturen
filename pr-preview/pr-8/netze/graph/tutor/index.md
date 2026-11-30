@@ -49,17 +49,17 @@ Der Graph als Netz aus Knoten und Kanten: Busnetz, Freundesnetz aus Fäden, Weg,
 
 **Jona:** Hier ist der Busplan. Jede Linie ist eine direkte Fahrt ohne Halt dazwischen.
 
-**Mia:** Wie Frau Bergs Zimmerplan von der Klassenfahrt!
+**Mia:** Sieht aus wie Frau Bergs Zimmerbaum von der Klassenfahrt!
 
 - Aufgabe `busnetz-baum` (unten)
 
 ### Knoten, Kanten, Wege
 
-Auf dieser Seite lernst du, Netze wie das Busnetz als **Graph** darzustellen. Den Baum kennst du schon: Er
-hat Knoten und Kanten, und von der Wurzel führt genau ein Weg zu jedem Blatt. Im Busnetz gibt es keine
-Wurzel, und manche Fahrten führen zurück zum Start.
-
 Bild: Ein Baum. Oben steht 6b. Drei Linien führen nach unten zu den Zimmern 13, 22 und 9. Unter Zimmer 13 stehen Jona und Tom, unter 22 Selin und Mia, unter 9 Ben und Ali. Die Kästchen ganz unten haben einen gestrichelten Rand. Bildunterschrift: Frau Bergs Zimmerplan als Baum. Die Zahlen 1 bis 4 zeigen die Teile des Baums. Beschriftungen: 1 Wurzel: der oberste Knoten, hellblau, 2 Kante: eine Linie zwischen zwei Knoten, 3 Knoten: ein Kästchen im Baum, 4 Blatt: ein Knoten ohne Knoten darunter, gestrichelt
+
+Auf dieser Seite lernst du, Netze wie das Busnetz als **Graph** darzustellen. Der Baum im Bild hat
+Knoten und Kanten, und von der Wurzel führt genau ein Weg zu jedem Blatt. Im Busnetz gibt es keine
+Wurzel, und manche Fahrten führen zurück zum Start.
 
 - **Graph**: Ein Graph besteht aus Knoten und Kanten. Eine Kante verbindet zwei Knoten. Jeder Knoten darf mit jedem anderen verbunden sein.
 

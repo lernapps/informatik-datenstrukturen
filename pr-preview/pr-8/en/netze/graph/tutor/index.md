@@ -49,17 +49,17 @@ The graph as a network of nodes and edges: a bus network, a friendship network m
 
 **Jona:** Here is the bus map. Each line is a direct ride with no stop in between.
 
-**Mia:** Looks like Ms Berg's room plan from the school trip!
+**Mia:** Looks like Ms Berg's room tree from the school trip!
 
 - Exercise `busnetz-baum` (below)
 
 ### Nodes, edges, paths
 
-On this page you will learn to show networks like the bus network as a **graph**. You already know the
-tree: it has nodes and edges, and exactly one path leads from the root to each leaf. In the bus network
-there is no root, and some rides lead back to the start.
-
 Picture: A tree. At the top it says 6b. Three lines lead down to the rooms 13, 22 and 9. Below room 13 are Jona and Tom, below 22 Selin and Mia, below 9 Ben and Ali. The boxes at the very bottom have a dashed border. Caption: Ms Berg's room plan as a tree. The numbers 1 to 4 show the parts of the tree. Labels: 1 root: the top node, light blue, 2 edge: a line between two nodes, 3 node: a box in the tree, 4 leaf: a node with no nodes below it, dashed
+
+On this page you will learn to show networks like the bus network as a **graph**. The tree in the
+picture has nodes and edges, and exactly one path leads from the root to each leaf. In the bus network
+there is no root, and some rides lead back to the start.
 
 - **graph**: A graph is made of nodes and edges. An edge connects two nodes. Any node may be connected to any other node.
 
