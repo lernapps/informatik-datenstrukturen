@@ -45,11 +45,12 @@ Das Feld (Array): gleichartige Daten in einer Reihe, Element, Index ab 0 und Lä
 
 **Merke: Klassenchat 9b**
 
-**Frau Berg:** Im Informatikraum stehen vier neue Schließfächer. Ich habe sie nummeriert, ab 0.
+**Frau Berg:** Im Informatikraum stehen vier neue Schließfächer. Ich habe sie so nummeriert, wie ein
+Computer zählt.
 
-**Jona:** Ab 0? Das erste Fach hat die Nummer 0?
+**Jona:** Und wie zählt ein Computer?
 
-**Frau Berg:** Genau. So zählt auch der Computer. In jedes Fach lege ich morgen einen Zettel mit einer Zahl.
+**Frau Berg:** Schau auf die Tür des ersten Fachs. Morgen lege ich in jedes Fach einen Zettel mit einer Zahl.
 
 - Aufgabe `viertes-fach` (unten)
 
@@ -58,34 +59,35 @@ Das Feld (Array): gleichartige Daten in einer Reihe, Element, Index ab 0 und Lä
 In der Galerie fehlt noch eine Struktur: Daten, die in einer Reihe stehen. Auf dieser Seite lernst du, wie
 ein Computer sie in einem **Feld** speichert und wie du jedes Element über seine Nummer findest.
 
-Bild: Vier Schließfächer nebeneinander. Über den Türen stehen die Nummern 0, 1, 2 und 3. In den Fächern liegen Zettel mit den Zahlen 3, 5, 2 und 6. Bildunterschrift: Frau Bergs Fächer am nächsten Tag. Die Marken 1 bis 3 zeigen die Teile eines Feldes. Beschriftungen: 1 Index: die Nummer eines Fachs, 2 Element: der Wert in einem Fach, 3 Feld: die ganze Reihe der Fächer
-
 - **Feld (Array)**: Ein Feld speichert gleichartige Daten in einer Reihe, zum Beispiel nur Zahlen. Jeder Wert darin heißt Element.
 
 - **Index**: Der Index ist die Nummer eines Elements im Feld, wie die Nummer eines Fachs. Er beginnt bei 0.
 
 - **Länge**: Die Länge eines Feldes ist die Anzahl seiner Elemente. Frau Bergs Feld hat die Länge 4.
 
+Bild: Vier Schließfächer nebeneinander. Über den Türen stehen die Nummern 0, 1, 2 und 3. In den Fächern liegen Zettel mit den Zahlen 3, 5, 2 und 6. Bildunterschrift: Frau Bergs Fächer am nächsten Tag. Die Marken 1 bis 3 zeigen die Teile eines Feldes; die Klammer unten fasst die ganze Reihe. Beschriftungen: 1 Index: die Nummer eines Fachs, 2 Element: der Wert in einem Fach, 3 Feld: die ganze Reihe der Fächer
+
 **Merke: Merke**
 
-Der Index ist die Hausnummer des Elements. Er zählt ab **0**, darum hat das letzte Element den Index
-**Länge − 1**. Index und Wert sind verschiedene Dinge: Im Fach mit dem Index 0 liegt die 3.
-
-- Aufgabe `index-von-5` (unten)
+Das letzte Element hat den Index **Länge − 1**, weil der Index bei 0 beginnt. Index und Wert sind
+verschiedene Dinge: Der Index ist die Hausnummer, der Wert liegt im Fach. Im Fach mit dem Index 0 liegt
+die 3.
 
 ### Das Feld im Programm
 
-In der Programmierwerkstatt schreibst du Programme in Python. Python nennt das Feld eine Liste. Wir benutzen
-die Liste wie ein Feld: gleichartige Werte, Zugriff über den Index. Fächer anbauen kannst du in der
-Werkstatt nicht, nur ihren Inhalt ändern.
+Auf der nächsten Seite programmierst du in der Werkstatt, einer Lern-App von lernapps.net, in Python. Python
+nennt das Feld eine Liste. Wir benutzen sie wie ein Feld: gleichartige Werte, Zugriff über den Index. Die
+Länge bleibt gleich, du änderst nur, was in den Fächern liegt.
 
-Frau Bergs Fächer als Feld. feld[1] liest das Element mit dem Index 1, die 5. feld[1] = 9 legt die 9 hinein; danach ist das Feld [3, 9, 2, 6].:
+Frau Bergs Fächer als Feld in eckigen Klammern. x = feld[1] liest das Element mit dem Index 1, also ist x danach 5. feld[1] = 9 legt die 9 hinein; danach ist das Feld [3, 9, 2, 6].:
 
 ```python
 feld = [3, 5, 2, 6]
 x = feld[1]
 feld[1] = 9
 ```
+
+- Aufgabe `index-von-5` (unten)
 
 ### Ein Feld aus Schachteln
 
@@ -111,13 +113,12 @@ Als Nächstes geht die 9b in die Programmierwerkstatt und lässt den Computer du
 
 ### Aufgabe viertes-fach
 
-- Aufgabe: Frau Berg nummeriert vier Schließfächer, das erste hat die Nummer 0. Welche Nummer hat das vierte Fach?
+- Aufgabe: Auf der Tür des ersten Fachs steht eine 0. Die Nummern gehen der Reihe nach weiter. Welche Nummer hat das vierte Fach?
 - Antwortformat: eine Zahl eintippen
 - Lösung: 3
 - Erklärung: Die Nummern sind 0, 1, 2 und 3. Das vierte Fach hat die Nummer 3.
-- Tipp der App: Zähle mit: erstes Fach 0, zweites Fach 1 …
 - Typische Fehler und was die App sagt:
-  - 4: So zählst du ab 1. Hier hat das erste Fach die Nummer 0, das zweite die 1.
+  - 4: So zählst du ab 1. Hier hat das erste Fach die Nummer 0.
 - Link: [../?via=tutor#viertes-fach](../?via=tutor#viertes-fach)
 
 ### Aufgabe index-von-5
@@ -125,11 +126,11 @@ Als Nächstes geht die 9b in die Programmierwerkstatt und lässt den Computer du
 - Aufgabe: Das Feld ist feld = [3, 5, 2, 6]. Welchen Index hat die 5?
 - Antwortformat: eine Antwort wählen
 - Antworten zur Wahl (✓ richtig, ✗ falsch, mit der Meldung der App):
-  - ✓ 1 – Die 5 steht an zweiter Stelle. Ab 0 gezählt ist das der Index 1.
+  - ✓ 1 – Zweite Stelle, ab 0 gezählt: Index 1.
   - ✗ 5 – 5 ist der Wert. Der Index ist die Nummer des Fachs, in dem die 5 liegt.
   - ✗ 2 – Die 5 ist das zweite Element, wenn man ab 1 zählt. Der Index zählt ab 0.
 - Lösung: 1
-- Erklärung: Die 5 ist der Wert, sie liegt im Fach mit dem Index 1.
+- Erklärung: Die 5 ist der Wert im Fach mit dem Index 1.
 - Link: [../?via=tutor#index-von-5](../?via=tutor#index-von-5)
 
 ### Aufgabe wert-lesen
@@ -142,39 +143,41 @@ Als Nächstes geht die 9b in die Programmierwerkstatt und lässt den Computer du
   - In feld = {e.feld} steht dort die {answer}.
 - Typische Fehler und was die App sagt:
   - F1: „Du hast ab 1 gezählt. Der Index {e.i} gehört zum {e.stelle}. Element von links.“
-  - F2: „Das ist der Index selbst. Gefragt ist der Wert, der an dieser Stelle steht.“
+  - F2: „Du bist ein Fach zu weit gegangen. Das ist feld[{e.i} + 1].“
+  - F3: „Das ist der Index selbst. Gefragt ist der Wert, der an dieser Stelle steht.“
 - Link zu Nummer n: `../?wert-lesen=n&via=tutor#wert-lesen`
 - Aufgaben nach Nummer: die Werte für `{…}`, die Lösung und was bei den Fehlern herauskommt. Ein Fehler ohne Spalte hat keinen festen Wert; die Meldung der App sagt, ob er vorliegt. `{answer}` ist die Lösung.
 
 ```
-Nr. | e.feld | e.i | e.stelle | Lösung | F1 | F2
-1 | [3, 10, 18, 4, 9, 13] | 1 | 2 | 10 | 3 | 1
-2 | [14, 3, 13, 7, 11] | 1 | 2 | 3 | 14 | 1
-3 | [13, 10, 1, 12, 5] | 2 | 3 | 1 | 10 | 2
-4 | [3, 14, 15, 5, 12] | 4 | 5 | 12 | 5 | 4
-5 | [14, 8, 4, 13, 9] | 3 | 4 | 13 | 4 | 3
-6 | [6, 15, 14, 19, 3, 4] | 1 | 2 | 15 | 6 | 1
-7 | [13, 18, 14, 16, 6] | 2 | 3 | 14 | 18 | 2
-8 | [7, 8, 14, 3, 13, 5] | 2 | 3 | 14 | 8 | 2
-9 | [5, 17, 3, 13, 16] | 1 | 2 | 17 | 5 | 1
-10 | [1, 14, 4, 7, 17, 8] | 3 | 4 | 7 | 4 | 3
-11 | [17, 15, 3, 11, 9, 10] | 1 | 2 | 15 | 17 | 1
-12 | [6, 4, 5, 1, 16, 15] | 4 | 5 | 16 | 1 | 4
-13 | [9, 11, 2, 7, 12, 1] | 4 | 5 | 12 | 7 | 4
-14 | [12, 9, 5, 6, 14, 11] | 1 | 2 | 9 | 12 | 1
-15 | [7, 13, 19, 1, 17, 18] | 5 | 6 | 18 | 17 | 5
-16 | [5, 18, 1, 3, 10] | 4 | 5 | 10 | 3 | 4
+Nr. | e.feld | e.i | e.stelle | Lösung | F1 | F2 | F3
+1 | [8, 14, 9, 13, 16, 15] | 2 | 3 | 9 | 14 | 13 | 2
+2 | [16, 2, 9, 5, 11] | 3 | 4 | 5 | 9 | 11 | 3
+3 | [15, 3, 13, 6, 14, 12] | 2 | 3 | 13 | 3 | 6 | 2
+4 | [19, 4, 2, 11, 9, 5] | 3 | 4 | 11 | 2 | 9 | 3
+5 | [5, 3, 4, 10, 18, 19] | 3 | 4 | 10 | 4 | 18 | 3
+6 | [11, 16, 13, 9, 1, 14] | 1 | 2 | 16 | 11 | 13 | 1
+7 | [5, 4, 13, 18, 3] | 1 | 2 | 4 | 5 | 13 | 1
+8 | [8, 19, 6, 3, 18, 13] | 4 | 5 | 18 | 3 | 13 | 4
+9 | [14, 12, 6, 2, 11] | 3 | 4 | 2 | 6 | 11 | 3
+10 | [19, 16, 10, 5, 9, 17] | 3 | 4 | 5 | 10 | 9 | 3
+11 | [2, 14, 18, 15, 1] | 2 | 3 | 18 | 14 | 15 | 2
+12 | [16, 8, 6, 17, 3, 14] | 4 | 5 | 3 | 17 | 14 | 4
+13 | [2, 10, 19, 9, 11, 5] | 1 | 2 | 10 | 2 | 19 | 1
+14 | [14, 19, 10, 16, 18] | 1 | 2 | 19 | 14 | 10 | 1
+15 | [1, 7, 12, 5, 15, 6] | 4 | 5 | 15 | 5 | 6 | 4
+16 | [8, 6, 13, 3, 14, 18] | 2 | 3 | 13 | 6 | 3 | 2
 ```
 
 ### Aufgabe letzter-index
 
-- Aufgabe: Das Feld ist feld = [7, 1, 4, 8, 2, 5]. Welchen Index hat das letzte Element?
+- Aufgabe: Das Feld ist feld = [7, 1, 4, 8, 2, 9]. Welchen Index hat das letzte Element?
 - Antwortformat: eine Zahl eintippen
 - Lösung: 5
-- Erklärung: Das Feld hat 6 Elemente, also die Indizes 0 bis 5. Das letzte Element, die 5, hat den Index 5.
+- Erklärung: 6 Elemente haben die Indizes 0 bis 5.
 - Typische Fehler und was die App sagt:
   - 6: 6 ist die Länge des Feldes. Weil der Index bei 0 beginnt, hat das letzte Element den Index Länge − 1.
   - 4: Das ist der Index des vorletzten Elements.
+  - 9: 9 ist der Wert des letzten Elements. Gefragt ist seine Nummer, der Index.
 - Link: [../?via=tutor#letzter-index](../?via=tutor#letzter-index)
 
 ### Aufgabe feld-laenger
@@ -182,14 +185,14 @@ Nr. | e.feld | e.i | e.stelle | Lösung | F1 | F2
 - Aufgabe: Das Feld ist feld = [3, 5, 2, 6]. Nach feld[1] = 9 hat das Feld fünf Elemente.
 - Antwortformat: „Stimmt“ oder „Stimmt nicht“ wählen
 - Lösung: Die Aussage stimmt nicht.
-- Erklärung: feld[1] = 9 ersetzt den Wert im Fach 1. Das Feld ist danach [3, 9, 2, 6] und hat weiter vier Elemente.
-- Tipp der App: Denk an die Schachteln: Kommt beim Hineinlegen eine neue Schachtel dazu?
+- Erklärung: feld[1] = 9 ersetzt den Wert im Fach 1: [3, 9, 2, 6], weiter vier Elemente.
+- Tipp der App: Bekommt das Feld ein neues Fach, oder ändert sich nur, was in Fach 1 liegt?
 - Link: [../?via=tutor#feld-laenger](../?via=tutor#feld-laenger)
 
 ### Aufgabe begriffe-feld
 
-- Aufgabe: Ordne jedem Begriff zu, was er beim Feld [3, 5, 2, 6] ist.
+- Aufgabe: Ordne jeder Angabe zum Feld [3, 5, 2, 6] die passende Antwort zu. Eine Antwort bleibt übrig.
 - Antwortformat: jedem Eintrag links den passenden rechts zuordnen
-- Lösung: ein Element – die 6; Index der 3 – Nummer 0; Länge – 4 Elemente; letzter Index – Nummer 3
+- Lösung: das letzte Element – die 6; Index der 3 – Nummer 0; Länge – 4 Elemente; letzter Index – Nummer 3
 - Erklärung: Die 3 steht vorn, also hat sie den Index 0. Das Feld hat 4 Elemente, also die Indizes 0 bis 3.
 - Link: [../?via=tutor#begriffe-feld](../?via=tutor#begriffe-feld)

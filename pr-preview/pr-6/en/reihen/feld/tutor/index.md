@@ -45,11 +45,12 @@ The array: data of the same kind in a row, element, index from 0 and length. Rea
 
 **Remember: Class 9b chat**
 
-**Ms Berg:** There are four new lockers in the computer room. I've numbered them, starting at 0.
+**Ms Berg:** There are four new lockers in the computer room. I've numbered them the way a computer
+counts.
 
-**Jona:** At 0? The first locker has the number 0?
+**Jona:** And how does a computer count?
 
-**Ms Berg:** Exactly. That's how the computer counts too. Tomorrow I'll put a note with a number in each locker.
+**Ms Berg:** Look at the door of the first locker. Tomorrow I'll put a note with a number in each locker.
 
 - Exercise `viertes-fach` (below)
 
@@ -58,34 +59,35 @@ The array: data of the same kind in a row, element, index from 0 and length. Rea
 One structure is still missing from the gallery: data that stands in a row. On this page you will learn how
 a computer stores it in an **array**, and how you find each element by its number.
 
-Picture: Four lockers side by side. Above the doors are the numbers 0, 1, 2 and 3. Inside the lockers are notes with the numbers 3, 5, 2 and 6. Caption: Ms Berg's lockers the next day. The marks 1 to 3 show the parts of an array. Labels: 1 index: the number of a locker, 2 element: the value in a locker, 3 array: the whole row of lockers
-
 - **array**: An array stores data of the same kind in a row, for example only numbers. Each value in it is called an element.
 
 - **index**: The index is the number of an element in the array, like the number of a locker. It starts at 0.
 
 - **length**: The length of an array is the number of its elements. Ms Berg's array has the length 4.
 
+Picture: Four lockers side by side. Above the doors are the numbers 0, 1, 2 and 3. Inside the lockers are notes with the numbers 3, 5, 2 and 6. Caption: Ms Berg's lockers the next day. The marks 1 to 3 show the parts of an array; the bracket at the bottom spans the whole row. Labels: 1 index: the number of a locker, 2 element: the value in a locker, 3 array: the whole row of lockers
+
 **Remember: Remember**
 
-The index is the house number of the element. It counts from **0**, so the last element has the index
-**length − 1**. Index and value are different things: the locker with index 0 holds the 3.
-
-- Exercise `index-von-5` (below)
+The last element has the index **length − 1**, because the index starts at 0. Index and value are
+different things: the index is the house number, the value is in the locker. The locker with index 0
+holds the 3.
 
 ### The array in a program
 
-In the programming workshop you write programs in Python. In Python, an array is written as a list. We use
-the list like an array: values of the same kind, accessed by the index. In the workshop you cannot add
-lockers, only change what is in them.
+On the next page you program in Python in the workshop, a learning app on lernapps.net. Python calls an
+array a list. We use it like an array: values of the same kind, accessed by the index. The length stays the
+same; you only change what is in the lockers. The array is called feld, the German word for array.
 
-Ms Berg's lockers as an array. feld[1] reads the element with index 1, the 5. feld[1] = 9 puts the 9 in; after that the array is [3, 9, 2, 6].:
+Ms Berg's lockers as an array in square brackets. x = feld[1] reads the element with index 1, so x is 5 afterwards. feld[1] = 9 puts the 9 in; after that the array is [3, 9, 2, 6].:
 
 ```python
 feld = [3, 5, 2, 6]
 x = feld[1]
 feld[1] = 9
 ```
+
+- Exercise `index-von-5` (below)
 
 ### An array made of boxes
 
@@ -111,13 +113,12 @@ Next, class 9b goes to the programming workshop and has the computer go through 
 
 ### Exercise viertes-fach
 
-- Task: Ms Berg numbers four lockers; the first one has the number 0. What number does the fourth locker have?
+- Task: The door of the first locker says 0. The numbers go on in order. What number does the fourth locker have?
 - Answer format: type a number
 - Solution: 3
 - Explanation: The numbers are 0, 1, 2 and 3. The fourth locker has the number 3.
-- The app's hint: Count along: first locker 0, second locker 1 …
 - Typical mistakes and what the app says:
-  - 4: That is counting from 1. Here the first locker has the number 0, the second one 1.
+  - 4: That is counting from 1. Here the first locker has the number 0.
 - Link: [../?via=tutor#viertes-fach](../?via=tutor#viertes-fach)
 
 ### Exercise index-von-5
@@ -125,11 +126,11 @@ Next, class 9b goes to the programming workshop and has the computer go through 
 - Task: The array is feld = [3, 5, 2, 6]. What index does the 5 have?
 - Answer format: choose one answer
 - Choices (✓ right, ✗ wrong, with the app's message):
-  - ✓ 1 – The 5 is in second place. Counting from 0, that is index 1.
+  - ✓ 1 – Second place, counting from 0: index 1.
   - ✗ 5 – 5 is the value. The index is the number of the locker the 5 is in.
   - ✗ 2 – The 5 is the second element if you count from 1. The index counts from 0.
 - Solution: 1
-- Explanation: The 5 is the value; it is in the locker with index 1.
+- Explanation: The 5 is the value in the locker with index 1.
 - Link: [../?via=tutor#index-von-5](../?via=tutor#index-von-5)
 
 ### Exercise wert-lesen
@@ -142,39 +143,41 @@ Next, class 9b goes to the programming workshop and has the computer go through 
   - In feld = {e.feld} that is the {answer}.
 - Typical mistakes and what the app says:
   - F1: „You counted from 1. Index {e.i} belongs to element number {e.stelle} from the left.“
-  - F2: „That is the index itself. The question asks for the value at that place.“
+  - F2: „You went one locker too far. That is feld[{e.i} + 1].“
+  - F3: „That is the index itself. The question asks for the value at that place.“
 - Link to number n: `../?wert-lesen=n&via=tutor#wert-lesen`
 - Tasks by number: the values for `{…}`, the solution and what the mistakes give. A mistake without a column has no fixed value; the app's message says whether it is there. `{answer}` is the solution.
 
 ```
-No. | e.feld | e.i | e.stelle | Solution | F1 | F2
-1 | [3, 10, 18, 4, 9, 13] | 1 | 2 | 10 | 3 | 1
-2 | [14, 3, 13, 7, 11] | 1 | 2 | 3 | 14 | 1
-3 | [13, 10, 1, 12, 5] | 2 | 3 | 1 | 10 | 2
-4 | [3, 14, 15, 5, 12] | 4 | 5 | 12 | 5 | 4
-5 | [14, 8, 4, 13, 9] | 3 | 4 | 13 | 4 | 3
-6 | [6, 15, 14, 19, 3, 4] | 1 | 2 | 15 | 6 | 1
-7 | [13, 18, 14, 16, 6] | 2 | 3 | 14 | 18 | 2
-8 | [7, 8, 14, 3, 13, 5] | 2 | 3 | 14 | 8 | 2
-9 | [5, 17, 3, 13, 16] | 1 | 2 | 17 | 5 | 1
-10 | [1, 14, 4, 7, 17, 8] | 3 | 4 | 7 | 4 | 3
-11 | [17, 15, 3, 11, 9, 10] | 1 | 2 | 15 | 17 | 1
-12 | [6, 4, 5, 1, 16, 15] | 4 | 5 | 16 | 1 | 4
-13 | [9, 11, 2, 7, 12, 1] | 4 | 5 | 12 | 7 | 4
-14 | [12, 9, 5, 6, 14, 11] | 1 | 2 | 9 | 12 | 1
-15 | [7, 13, 19, 1, 17, 18] | 5 | 6 | 18 | 17 | 5
-16 | [5, 18, 1, 3, 10] | 4 | 5 | 10 | 3 | 4
+No. | e.feld | e.i | e.stelle | Solution | F1 | F2 | F3
+1 | [8, 14, 9, 13, 16, 15] | 2 | 3 | 9 | 14 | 13 | 2
+2 | [16, 2, 9, 5, 11] | 3 | 4 | 5 | 9 | 11 | 3
+3 | [15, 3, 13, 6, 14, 12] | 2 | 3 | 13 | 3 | 6 | 2
+4 | [19, 4, 2, 11, 9, 5] | 3 | 4 | 11 | 2 | 9 | 3
+5 | [5, 3, 4, 10, 18, 19] | 3 | 4 | 10 | 4 | 18 | 3
+6 | [11, 16, 13, 9, 1, 14] | 1 | 2 | 16 | 11 | 13 | 1
+7 | [5, 4, 13, 18, 3] | 1 | 2 | 4 | 5 | 13 | 1
+8 | [8, 19, 6, 3, 18, 13] | 4 | 5 | 18 | 3 | 13 | 4
+9 | [14, 12, 6, 2, 11] | 3 | 4 | 2 | 6 | 11 | 3
+10 | [19, 16, 10, 5, 9, 17] | 3 | 4 | 5 | 10 | 9 | 3
+11 | [2, 14, 18, 15, 1] | 2 | 3 | 18 | 14 | 15 | 2
+12 | [16, 8, 6, 17, 3, 14] | 4 | 5 | 3 | 17 | 14 | 4
+13 | [2, 10, 19, 9, 11, 5] | 1 | 2 | 10 | 2 | 19 | 1
+14 | [14, 19, 10, 16, 18] | 1 | 2 | 19 | 14 | 10 | 1
+15 | [1, 7, 12, 5, 15, 6] | 4 | 5 | 15 | 5 | 6 | 4
+16 | [8, 6, 13, 3, 14, 18] | 2 | 3 | 13 | 6 | 3 | 2
 ```
 
 ### Exercise letzter-index
 
-- Task: The array is feld = [7, 1, 4, 8, 2, 5]. What index does the last element have?
+- Task: The array is feld = [7, 1, 4, 8, 2, 9]. What index does the last element have?
 - Answer format: type a number
 - Solution: 5
-- Explanation: The array has 6 elements, so the indices 0 to 5. The last element, the 5, has the index 5.
+- Explanation: 6 elements have the indices 0 to 5.
 - Typical mistakes and what the app says:
   - 6: 6 is the length of the array. Because the index starts at 0, the last element has the index length − 1.
   - 4: That is the index of the second to last element.
+  - 9: 9 is the value of the last element. The question asks for its number, the index.
 - Link: [../?via=tutor#letzter-index](../?via=tutor#letzter-index)
 
 ### Exercise feld-laenger
@@ -182,14 +185,14 @@ No. | e.feld | e.i | e.stelle | Solution | F1 | F2
 - Task: The array is feld = [3, 5, 2, 6]. After feld[1] = 9, the array has five elements.
 - Answer format: choose “true” or “false”
 - Solution: The statement is false.
-- Explanation: feld[1] = 9 replaces the value in locker 1. Afterwards the array is [3, 9, 2, 6] and still has four elements.
-- The app's hint: Think of the boxes: does a new box appear when you put something in?
+- Explanation: feld[1] = 9 replaces the value in locker 1: [3, 9, 2, 6], still four elements.
+- The app's hint: Does the array get a new locker, or does only what is in locker 1 change?
 - Link: [../?via=tutor#feld-laenger](../?via=tutor#feld-laenger)
 
 ### Exercise begriffe-feld
 
-- Task: Match each term to what it is in the array [3, 5, 2, 6].
+- Task: Match each item about the array [3, 5, 2, 6] to the right answer. One answer is left over.
 - Answer format: match each item on the left with one on the right
-- Solution: an element – the 6; index of the 3 – number 0; length – 4 elements; last index – number 3
+- Solution: the last element – the 6; index of the 3 – number 0; length – 4 elements; last index – number 3
 - Explanation: The 3 is at the front, so it has index 0. The array has 4 elements, so the indices 0 to 3.
 - Link: [../?via=tutor#begriffe-feld](../?via=tutor#begriffe-feld)
