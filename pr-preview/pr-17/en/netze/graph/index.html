@@ -3,7 +3,7 @@
   <head>
     <meta charset="utf-8" />
     <meta name="viewport" content="width=device-width, initial-scale=1" />
-    <script type="module" crossorigin src="../../../assets/index-D90Bb-wr.js"></script>
+    <script type="module" crossorigin src="../../../assets/index-DxKb_s5g.js"></script>
     <link rel="modulepreload" crossorigin href="../../../assets/tasks-CBGadfPz-g2Z2Af0S.js">
     <link rel="stylesheet" crossorigin href="../../../assets/index-BzMyfTGG.css">
     <title>From tree to graph – Networks and rows of data</title>
@@ -15,7 +15,7 @@
     <meta name="robots" content="noindex" />
   </head>
   <body>
-    <p class="explainer-diff-banner" role="status"><strong>Changes view: preview of this version against the base</strong> (base 25a6aad) <button type="button" class="explainer-diff-toggle" data-off="View without marks" data-on="View with marks" hidden>View without marks</button></p>
+    <p class="explainer-diff-banner" role="status"><strong>Changes view: preview of this version against the base</strong> (base a732c1f) <button type="button" class="explainer-diff-toggle" data-off="View without marks" data-on="View with marks" hidden>View without marks</button></p>
 <aside class="explainer-diff-bar" aria-labelledby="diff-bar-title">
 <h2 id="diff-bar-title">Changes</h2>
 <div class="explainer-diff-counts" aria-label="Changes on this page"></div>
@@ -188,18 +188,18 @@ graph there are often several. A tree with n nodes has n − 1 edges. Careful: t
 <legend class="question-text">There is exactly one cycle in the friendship network. Who is on it?</legend>
 <div class="question-material"><figure class="block-figure"><div class="block-image-credit block-image-fill"><img src="../../../images/freunde.svg" alt="Six names: Jona, Selin, Mia, Tom, Lea and Ben. Lines connect Jona with Selin, Mia and Tom, Selin with Mia, Mia with Lea and Tom with Ben." loading="lazy" decoding="async"><span class="block-credit" tabindex="0" role="img" data-info="Source: own drawing, Oliver Jägle. Licence: CC-BY-4.0." aria-label="Source: own drawing, Oliver Jägle. Licence: CC-BY-4.0.">© CC-BY-4.0</span></div><figcaption><p>This is what part of your network might look like. Tom, Lea and Ben are in class 7b too. Each piece of string is a line here.</p></figcaption></figure></div>
 <label class="question-option"><input type="checkbox" name="frage-kreis-freunde" value="0"> <span>Jona</span></label>
-<label class="question-option"><input type="checkbox" name="frage-kreis-freunde" value="1"> <span>Selin</span></label>
 <label class="question-option"><input type="checkbox" name="frage-kreis-freunde" value="2"> <span>Mia</span></label>
 <label class="question-option"><input type="checkbox" name="frage-kreis-freunde" value="3"> <span>Tom</span></label>
+<label class="question-option"><input type="checkbox" name="frage-kreis-freunde" value="1"> <span>Selin</span></label>
 <label class="question-option"><input type="checkbox" name="frage-kreis-freunde" value="4"> <span>Lea</span></label>
 </fieldset>
 <div class="question-feedback-row"><div class="question-feedback" role="status"></div></div>
 <div class="question-reveal" hidden>
 <ul class="question-infos">
 <li class="question-info question-info-right" data-option="0"><p class="question-info-head"><strong>Jona</strong> <span class="question-badge question-badge-right">right answer</span></p><p>One string leads from Jona to Selin and one to Mia.</p></li>
-<li class="question-info question-info-right" data-option="1"><p class="question-info-head"><strong>Selin</strong> <span class="question-badge question-badge-right">right answer</span></p><p>Selin is joined to Jona and to Mia.</p></li>
 <li class="question-info question-info-right" data-option="2"><p class="question-info-head"><strong>Mia</strong> <span class="question-badge question-badge-right">right answer</span></p><p>From Mia the way leads back to Jona.</p></li>
 <li class="question-info" data-option="3"><p class="question-info-head"><strong>Tom</strong></p><p>From Tom the only way back to Jona is the same edge.</p></li>
+<li class="question-info question-info-right" data-option="1"><p class="question-info-head"><strong>Selin</strong> <span class="question-badge question-badge-right">right answer</span></p><p>Selin is joined to Jona and to Mia.</p></li>
 <li class="question-info" data-option="4"><p class="question-info-head"><strong>Lea</strong></p><p>Lea has only one edge. A cycle needs two at each node.</p></li>
 </ul>
 <p class="question-explanation">Jona – Selin – Mia – Jona ends where the path starts and uses no edge twice.</p>
@@ -210,9 +210,9 @@ graph there are often several. A tree with n nodes has n − 1 edges. Careful: t
 <details class="explainer-solution"><summary>Solution</summary>
 <ul class="question-infos">
 <li class="question-info question-info-right" data-option="0"><p class="question-info-head"><strong>Jona</strong> <span class="question-badge question-badge-right">right answer</span></p><p>One string leads from Jona to Selin and one to Mia.</p></li>
-<li class="question-info question-info-right" data-option="1"><p class="question-info-head"><strong>Selin</strong> <span class="question-badge question-badge-right">right answer</span></p><p>Selin is joined to Jona and to Mia.</p></li>
 <li class="question-info question-info-right" data-option="2"><p class="question-info-head"><strong>Mia</strong> <span class="question-badge question-badge-right">right answer</span></p><p>From Mia the way leads back to Jona.</p></li>
 <li class="question-info" data-option="3"><p class="question-info-head"><strong>Tom</strong></p><p>From Tom the only way back to Jona is the same edge.</p></li>
+<li class="question-info question-info-right" data-option="1"><p class="question-info-head"><strong>Selin</strong> <span class="question-badge question-badge-right">right answer</span></p><p>Selin is joined to Jona and to Mia.</p></li>
 <li class="question-info" data-option="4"><p class="question-info-head"><strong>Lea</strong></p><p>Lea has only one edge. A cycle needs two at each node.</p></li>
 </ul>
 <p class="question-explanation">Jona – Selin – Mia – Jona ends where the path starts and uses no edge twice.</p>
@@ -308,15 +308,15 @@ the other. Where two lines cross there is no node: only the names are nodes.</p>
 <fieldset>
 <legend class="question-text">Which network is not a tree?</legend>
 <div class="question-material"><figure class="block-figure"><div class="block-image-credit block-image-fill"><img src="../../../images/drei-netze.svg" alt="Three networks of empty boxes. A branches out from top to bottom. B is a zigzag chain. In C, four boxes form a square, and a fifth hangs from one of them." loading="lazy" decoding="async"><span class="block-credit" tabindex="0" role="img" data-info="Source: own drawing, Oliver Jägle. Licence: CC-BY-4.0." aria-label="Source: own drawing, Oliver Jägle. Licence: CC-BY-4.0.">© CC-BY-4.0</span></div><figcaption><p>Three networks A, B and C.</p></figcaption></figure></div>
-<label class="question-option"><input type="radio" name="frage-kein-baum" value="0"> <span>A</span></label>
 <label class="question-option"><input type="radio" name="frage-kein-baum" value="1"> <span>B</span></label>
+<label class="question-option"><input type="radio" name="frage-kein-baum" value="0"> <span>A</span></label>
 <label class="question-option"><input type="radio" name="frage-kein-baum" value="2"> <span>C</span></label>
 </fieldset>
 <div class="question-feedback-row"><div class="question-feedback" role="status"></div></div>
 <div class="question-reveal" hidden>
 <ul class="question-infos">
-<li class="question-info" data-option="0"><p class="question-info-head"><strong>A</strong></p><p>A branches out from top to bottom and has no cycle.</p></li>
 <li class="question-info" data-option="1"><p class="question-info-head"><strong>B</strong></p><p>B is a chain with no cycle, so a tree without branches.</p></li>
+<li class="question-info" data-option="0"><p class="question-info-head"><strong>A</strong></p><p>A branches out from top to bottom and has no cycle.</p></li>
 <li class="question-info question-info-right" data-option="2"><p class="question-info-head"><strong>C</strong> <span class="question-badge question-badge-right">right answer</span></p><p>In C, a path leads round the square back to the start. That is a cycle.</p></li>
 </ul>
 <p class="question-explanation">What counts is not the drawing but the edges. Only C has a cycle.</p>
@@ -326,8 +326,8 @@ the other. Where two lines cross there is no node: only the names are nodes.</p>
 </div>
 <details class="explainer-solution"><summary>Solution</summary>
 <ul class="question-infos">
-<li class="question-info" data-option="0"><p class="question-info-head"><strong>A</strong></p><p>A branches out from top to bottom and has no cycle.</p></li>
 <li class="question-info" data-option="1"><p class="question-info-head"><strong>B</strong></p><p>B is a chain with no cycle, so a tree without branches.</p></li>
+<li class="question-info" data-option="0"><p class="question-info-head"><strong>A</strong></p><p>A branches out from top to bottom and has no cycle.</p></li>
 <li class="question-info question-info-right" data-option="2"><p class="question-info-head"><strong>C</strong> <span class="question-badge question-badge-right">right answer</span></p><p>In C, a path leads round the square back to the start. That is a cycle.</p></li>
 </ul>
 <p class="question-explanation">What counts is not the drawing but the edges. Only C has a cycle.</p>
@@ -393,7 +393,7 @@ find an element, that is, a certain node, for example a stop?</p></div>
 <span class="explainer-feedback-local">Kept in this browser only</span>
 <button type="button" class="explainer-feedback-off">End</button>
 </div>
-<script type="application/json" class="explainer-feedback-data">{"storage":"informatik-datenstrukturen","app":"Networks and rows of data","root":"../../../en/","repository":"lernapps/informatik-datenstrukturen","revision":"25a6aad","page":{"title":"From tree to graph","order":1}}</script>
+<script type="application/json" class="explainer-feedback-data">{"storage":"informatik-datenstrukturen","app":"Networks and rows of data","root":"../../../en/","repository":"lernapps/informatik-datenstrukturen","revision":"a732c1f","page":{"title":"From tree to graph","order":1}}</script>
 </aside>
 </template>
 <footer class="page-footer"><p>An explainer on lernapps.net · <a href="https://lernapps.net/imprint/">Imprint</a> · <a href="https://lernapps.net/privacy/">Privacy</a></p></footer>
